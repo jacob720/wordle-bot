@@ -1,0 +1,2318 @@
+{"1": 0, "2": 60, "3": 976, "4": 1201, "5": 76, "6": 2}
+mean: 3.56
+
+{"ABACK": {"guesses": ["OLATE", "CHURN", "ABACK"], "n": 3}}
+{"ABASE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "ABASE"], "n": 4}}
+{"ABATE": {"guesses": ["OLATE", "STRIG", "ABATE"], "n": 3}}
+{"ABBEY": {"guesses": ["OLATE", "APGAR", "ASHEN", "ABBEY"], "n": 4}}
+{"ABBOT": {"guesses": ["OLATE", "BORGO", "ABOUT", "ABBOT"], "n": 4}}
+{"ABHOR": {"guesses": ["OLATE", "MARON", "ARDOR", "ABHOR"], "n": 4}}
+{"ABIDE": {"guesses": ["OLATE", "MURGI", "NAILS", "ABIDE"], "n": 4}}
+{"ABLED": {"guesses": ["OLATE", "GENAL", "BALER", "ABLED"], "n": 4}}
+{"ABODE": {"guesses": ["OLATE", "BAWDS", "ABODE"], "n": 3}}
+{"ABORT": {"guesses": ["OLATE", "BORGO", "ABORT"], "n": 3}}
+{"ABOUT": {"guesses": ["OLATE", "BORGO", "ABOUT"], "n": 3}}
+{"ABOVE": {"guesses": ["OLATE", "BAWDS", "ABOVE"], "n": 3}}
+{"ABUSE": {"guesses": ["OLATE", "MURGI", "SAUCE", "ABUSE"], "n": 4}}
+{"ABYSS": {"guesses": ["OLATE", "RYNDS", "ABYSS"], "n": 3}}
+{"ACORN": {"guesses": ["OLATE", "MARON", "ADORN", "ACORN"], "n": 4}}
+{"ACRID": {"guesses": ["OLATE", "RYNDS", "ACRID"], "n": 3}}
+{"ACTOR": {"guesses": ["OLATE", "BORGO", "ACTOR"], "n": 3}}
+{"ACUTE": {"guesses": ["OLATE", "BUCHU", "ACUTE"], "n": 3}}
+{"ADAGE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "ADAGE"], "n": 4}}
+{"ADAPT": {"guesses": ["OLATE", "FRISK", "ADAPT"], "n": 3}}
+{"ADEPT": {"guesses": ["OLATE", "TWEET", "CARAP", "ADEPT"], "n": 4}}
+{"ADMIN": {"guesses": ["OLATE", "RYNDS", "ADMIN"], "n": 3}}
+{"ADMIT": {"guesses": ["OLATE", "TACIT", "ADMIT"], "n": 3}}
+{"ADOBE": {"guesses": ["OLATE", "BAWDS", "ADOBE"], "n": 3}}
+{"ADOPT": {"guesses": ["OLATE", "BORGO", "ADOPT"], "n": 3}}
+{"ADORE": {"guesses": ["OLATE", "BAWDS", "ADORE"], "n": 3}}
+{"ADORN": {"guesses": ["OLATE", "MARON", "ADORN"], "n": 3}}
+{"ADULT": {"guesses": ["OLATE", "FAULT", "ADULT"], "n": 3}}
+{"AFFIX": {"guesses": ["OLATE", "RYNDS", "MAMMA", "AFFIX"], "n": 4}}
+{"AFIRE": {"guesses": ["OLATE", "MURGI", "AFIRE"], "n": 3}}
+{"AFOOT": {"guesses": ["OLATE", "BORGO", "AFOOT"], "n": 3}}
+{"AFOUL": {"guesses": ["OLATE", "SCRAM", "VIOLA", "AFOUL"], "n": 4}}
+{"AFTER": {"guesses": ["OLATE", "TWEET", "CARAP", "AFTER"], "n": 4}}
+{"AGAIN": {"guesses": ["OLATE", "CHURN", "AGAIN"], "n": 3}}
+{"AGAPE": {"guesses": ["OLATE", "CRIPS", "AGAPE"], "n": 3}}
+{"AGATE": {"guesses": ["OLATE", "STRIG", "AGATE"], "n": 3}}
+{"AGENT": {"guesses": ["OLATE", "TWEET", "CARAP", "AGENT"], "n": 4}}
+{"AGILE": {"guesses": ["OLATE", "BANGS", "AGILE"], "n": 3}}
+{"AGING": {"guesses": ["OLATE", "RYNDS", "AGING"], "n": 3}}
+{"AGLOW": {"guesses": ["OLATE", "SCRAM", "VIOLA", "AGLOW"], "n": 4}}
+{"AGONY": {"guesses": ["OLATE", "MARON", "AGONY"], "n": 3}}
+{"AGORA": {"guesses": ["OLATE", "MARON", "COBRA", "AGORA"], "n": 4}}
+{"AGREE": {"guesses": ["OLATE", "MURGI", "AGREE"], "n": 3}}
+{"AHEAD": {"guesses": ["OLATE", "APGAR", "AHEAD"], "n": 3}}
+{"AIDER": {"guesses": ["OLATE", "APGAR", "AIDER"], "n": 3}}
+{"AISLE": {"guesses": ["OLATE", "BANGS", "AISLE"], "n": 3}}
+{"ALARM": {"guesses": ["OLATE", "NICKS", "ALARM"], "n": 3}}
+{"ALBUM": {"guesses": ["OLATE", "AALII", "ALBUM"], "n": 3}}
+{"ALERT": {"guesses": ["OLATE", "ABCEE", "ALERT"], "n": 3}}
+{"ALGAE": {"guesses": ["OLATE", "ALIVE", "ALGAE"], "n": 3}}
+{"ALIBI": {"guesses": ["OLATE", "AALII", "ALIBI"], "n": 3}}
+{"ALIEN": {"guesses": ["OLATE", "KRENG", "ALIEN"], "n": 3}}
+{"ALIGN": {"guesses": ["OLATE", "AALII", "ALIGN"], "n": 3}}
+{"ALIKE": {"guesses": ["OLATE", "ALIVE", "ALIKE"], "n": 3}}
+{"ALIVE": {"guesses": ["OLATE", "ALIVE"], "n": 2}}
+{"ALLAY": {"guesses": ["OLATE", "AALII", "ALLAY"], "n": 3}}
+{"ALLEY": {"guesses": ["OLATE", "KRENG", "ALLEY"], "n": 3}}
+{"ALLOT": {"guesses": ["OLATE", "ABAFT", "ALLOT"], "n": 3}}
+{"ALLOW": {"guesses": ["OLATE", "FUNKY", "ALLOW"], "n": 3}}
+{"ALLOY": {"guesses": ["OLATE", "FUNKY", "ALLOY"], "n": 3}}
+{"ALOFT": {"guesses": ["OLATE", "ABAFT", "ALOFT"], "n": 3}}
+{"ALONE": {"guesses": ["OLATE", "ALONE"], "n": 2}}
+{"ALONG": {"guesses": ["OLATE", "FUNKY", "ALONG"], "n": 3}}
+{"ALOOF": {"guesses": ["OLATE", "FUNKY", "ALOOF"], "n": 3}}
+{"ALOUD": {"guesses": ["OLATE", "FUNKY", "ALOUD"], "n": 3}}
+{"ALPHA": {"guesses": ["OLATE", "AALII", "ALPHA"], "n": 3}}
+{"ALTAR": {"guesses": ["OLATE", "ULTRA", "ALTAR"], "n": 3}}
+{"ALTER": {"guesses": ["OLATE", "ABCEE", "ALTER"], "n": 3}}
+{"AMASS": {"guesses": ["OLATE", "CHURN", "SWAMI", "AMASS"], "n": 4}}
+{"AMAZE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "AMAZE"], "n": 4}}
+{"AMBER": {"guesses": ["OLATE", "APGAR", "AIDER", "AMBER"], "n": 4}}
+{"AMBLE": {"guesses": ["OLATE", "BANGS", "AMBLE"], "n": 3}}
+{"AMEND": {"guesses": ["OLATE", "APGAR", "ASHEN", "AMEND"], "n": 4}}
+{"AMISS": {"guesses": ["OLATE", "RYNDS", "BASIS", "AMISS"], "n": 4}}
+{"AMITY": {"guesses": ["OLATE", "PIRNS", "FAITH", "AMITY"], "n": 4}}
+{"AMONG": {"guesses": ["OLATE", "MARON", "NOMAD", "AMONG"], "n": 4}}
+{"AMPLE": {"guesses": ["OLATE", "BANGS", "AMPLE"], "n": 3}}
+{"AMPLY": {"guesses": ["OLATE", "NAILS", "APPLY", "AMPLY"], "n": 4}}
+{"AMUSE": {"guesses": ["OLATE", "MURGI", "AMUSE"], "n": 3}}
+{"ANGEL": {"guesses": ["OLATE", "GENAL", "ANGEL"], "n": 3}}
+{"ANGER": {"guesses": ["OLATE", "APGAR", "ANGER"], "n": 3}}
+{"ANGLE": {"guesses": ["OLATE", "BANGS", "ANGLE"], "n": 3}}
+{"ANGRY": {"guesses": ["OLATE", "RYNDS", "ANGRY"], "n": 3}}
+{"ANGST": {"guesses": ["OLATE", "TACIT", "SQUAT", "ANGST"], "n": 4}}
+{"ANIME": {"guesses": ["OLATE", "MURGI", "ANIME"], "n": 3}}
+{"ANKLE": {"guesses": ["OLATE", "BANGS", "ANKLE"], "n": 3}}
+{"ANNEX": {"guesses": ["OLATE", "APGAR", "ASHEN", "ANNEX"], "n": 4}}
+{"ANNOY": {"guesses": ["OLATE", "MARON", "ANNOY"], "n": 3}}
+{"ANNUL": {"guesses": ["OLATE", "NAILS", "LUNAR", "ANNUL"], "n": 4}}
+{"ANODE": {"guesses": ["OLATE", "BAWDS", "ANODE"], "n": 3}}
+{"ANTIC": {"guesses": ["OLATE", "TACIT", "ANTIC"], "n": 3}}
+{"ANVIL": {"guesses": ["OLATE", "NAILS", "ANVIL"], "n": 3}}
+{"AORTA": {"guesses": ["OLATE", "AORTA"], "n": 2}}
+{"APART": {"guesses": ["OLATE", "FRISK", "SAUCE", "APART"], "n": 4}}
+{"APHID": {"guesses": ["OLATE", "RYNDS", "APHID"], "n": 3}}
+{"APING": {"guesses": ["OLATE", "RYNDS", "AGING", "APING"], "n": 4}}
+{"APNEA": {"guesses": ["OLATE", "APGAR", "APNEA"], "n": 3}}
+{"APPLE": {"guesses": ["OLATE", "BANGS", "AMPLE", "APPLE"], "n": 4}}
+{"APPLY": {"guesses": ["OLATE", "NAILS", "APPLY"], "n": 3}}
+{"APRON": {"guesses": ["OLATE", "MARON", "APRON"], "n": 3}}
+{"APTLY": {"guesses": ["OLATE", "FAULT", "APTLY"], "n": 3}}
+{"ARBOR": {"guesses": ["OLATE", "MARON", "ARDOR", "ARBOR"], "n": 4}}
+{"ARDOR": {"guesses": ["OLATE", "MARON", "ARDOR"], "n": 3}}
+{"ARENA": {"guesses": ["OLATE", "APGAR", "ARENA"], "n": 3}}
+{"ARGUE": {"guesses": ["OLATE", "MURGI", "ARGUE"], "n": 3}}
+{"ARISE": {"guesses": ["OLATE", "MURGI", "AFIRE", "ARISE"], "n": 4}}
+{"ARMOR": {"guesses": ["OLATE", "MARON", "ARMOR"], "n": 3}}
+{"AROMA": {"guesses": ["OLATE", "MARON", "AROMA"], "n": 3}}
+{"AROSE": {"guesses": ["OLATE", "BAWDS", "AROSE"], "n": 3}}
+{"ARRAY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "ARRAY"], "n": 4}}
+{"ARROW": {"guesses": ["OLATE", "MARON", "ARROW"], "n": 3}}
+{"ARSON": {"guesses": ["OLATE", "MARON", "ARSON"], "n": 3}}
+{"ARTSY": {"guesses": ["OLATE", "TACIT", "WARTY", "ARTSY"], "n": 4}}
+{"ASCOT": {"guesses": ["OLATE", "BORGO", "ADOPT", "ASCOT"], "n": 4}}
+{"ASHEN": {"guesses": ["OLATE", "APGAR", "ASHEN"], "n": 3}}
+{"ASIDE": {"guesses": ["OLATE", "MURGI", "NAILS", "ASIDE"], "n": 4}}
+{"ASKEW": {"guesses": ["OLATE", "APGAR", "ASHEN", "ASKEW"], "n": 4}}
+{"ASSAY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "ASSAY"], "n": 4}}
+{"ASSET": {"guesses": ["OLATE", "TWEET", "CADET", "ASSET"], "n": 4}}
+{"ATOLL": {"guesses": ["OLATE", "TOTAL", "ATOLL"], "n": 3}}
+{"ATONE": {"guesses": ["OLATE", "ATONE"], "n": 2}}
+{"ATTIC": {"guesses": ["OLATE", "TACIT", "ATTIC"], "n": 3}}
+{"AUDIO": {"guesses": ["OLATE", "MARON", "VODKA", "AUDIO"], "n": 4}}
+{"AUDIT": {"guesses": ["OLATE", "TACIT", "ADMIT", "AUDIT"], "n": 4}}
+{"AUGUR": {"guesses": ["OLATE", "RYNDS", "CRUMB", "AUGUR"], "n": 4}}
+{"AUNTY": {"guesses": ["OLATE", "PIRNS", "JUNTA", "AUNTY"], "n": 4}}
+{"AVAIL": {"guesses": ["OLATE", "CRIPS", "SAUCE", "AVAIL"], "n": 4}}
+{"AVERT": {"guesses": ["OLATE", "TWEET", "CARAP", "AVERT"], "n": 4}}
+{"AVIAN": {"guesses": ["OLATE", "RYNDS", "AGING", "AVIAN"], "n": 4}}
+{"AVOID": {"guesses": ["OLATE", "MARON", "VODKA", "AVOID"], "n": 4}}
+{"AWAIT": {"guesses": ["OLATE", "FRISK", "GIANT", "AWAIT"], "n": 4}}
+{"AWAKE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "AWAKE"], "n": 4}}
+{"AWARD": {"guesses": ["OLATE", "CHURN", "DWARF", "AWARD"], "n": 4}}
+{"AWARE": {"guesses": ["OLATE", "CRIPS", "AWARE"], "n": 3}}
+{"AWASH": {"guesses": ["OLATE", "CHURN", "SMASH", "AWASH"], "n": 4}}
+{"AWFUL": {"guesses": ["OLATE", "NAILS", "RURAL", "AWFUL"], "n": 4}}
+{"AWOKE": {"guesses": ["OLATE", "BAWDS", "AWOKE"], "n": 3}}
+{"AXIAL": {"guesses": ["OLATE", "NAILS", "AXIAL"], "n": 3}}
+{"AXIOM": {"guesses": ["OLATE", "MARON", "AXIOM"], "n": 3}}
+{"AXION": {"guesses": ["OLATE", "MARON", "AXION"], "n": 3}}
+{"AZURE": {"guesses": ["OLATE", "MURGI", "AZURE"], "n": 3}}
+{"BACON": {"guesses": ["OLATE", "MARON", "BACON"], "n": 3}}
+{"BADGE": {"guesses": ["OLATE", "MURGI", "BADGE"], "n": 3}}
+{"BADLY": {"guesses": ["OLATE", "NAILS", "BALDY", "BADLY"], "n": 4}}
+{"BAGEL": {"guesses": ["OLATE", "GENAL", "BAGEL"], "n": 3}}
+{"BAGGY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "BAGGY"], "n": 4}}
+{"BAKER": {"guesses": ["OLATE", "APGAR", "ROCKS", "MAKER", "BAKER"], "n": 5}}
+{"BALER": {"guesses": ["OLATE", "GENAL", "BALER"], "n": 3}}
+{"BALMY": {"guesses": ["OLATE", "NAILS", "RALPH", "BALMY"], "n": 4}}
+{"BANAL": {"guesses": ["OLATE", "NAILS", "CANAL", "BANAL"], "n": 4}}
+{"BANJO": {"guesses": ["OLATE", "MARON", "BANJO"], "n": 3}}
+{"BARGE": {"guesses": ["OLATE", "MURGI", "BARGE"], "n": 3}}
+{"BARON": {"guesses": ["OLATE", "MARON", "BARON"], "n": 3}}
+{"BASAL": {"guesses": ["OLATE", "NAILS", "SALAD", "BASAL"], "n": 4}}
+{"BASIC": {"guesses": ["OLATE", "RYNDS", "SUMAC", "BASIC"], "n": 4}}
+{"BASIL": {"guesses": ["OLATE", "NAILS", "BASIL"], "n": 3}}
+{"BASIN": {"guesses": ["OLATE", "RYNDS", "BASIN"], "n": 3}}
+{"BASIS": {"guesses": ["OLATE", "RYNDS", "BASIS"], "n": 3}}
+{"BASTE": {"guesses": ["OLATE", "BUCHU", "BASTE"], "n": 3}}
+{"BATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "BAWDS", "BATCH"], "n": 5}}
+{"BATHE": {"guesses": ["OLATE", "BATHE"], "n": 2}}
+{"BATON": {"guesses": ["OLATE", "BORGO", "BATON"], "n": 3}}
+{"BATTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "BALER", "BATTY"], "n": 5}}
+{"BAWDY": {"guesses": ["OLATE", "RYNDS", "DUPED", "BAWDY"], "n": 4}}
+{"BAYOU": {"guesses": ["OLATE", "MARON", "BAYOU"], "n": 3}}
+{"BEACH": {"guesses": ["OLATE", "DERBY", "BEACH"], "n": 3}}
+{"BEADY": {"guesses": ["OLATE", "DERBY", "BEADY"], "n": 3}}
+{"BEARD": {"guesses": ["OLATE", "DERBY", "BEARD"], "n": 3}}
+{"BEAST": {"guesses": ["OLATE", "MERCY", "BALER", "BEAST"], "n": 4}}
+{"BEECH": {"guesses": ["OLATE", "CIDER", "BEECH"], "n": 3}}
+{"BEEFY": {"guesses": ["OLATE", "CIDER", "BANGS", "BEEFY"], "n": 4}}
+{"BEFIT": {"guesses": ["OLATE", "SEFER", "BEFIT"], "n": 3}}
+{"BEGAN": {"guesses": ["OLATE", "APGAR", "BEGAN"], "n": 3}}
+{"BEGAT": {"guesses": ["OLATE", "TWEET", "BEGAT"], "n": 3}}
+{"BEGET": {"guesses": ["OLATE", "SEFER", "BEGET"], "n": 3}}
+{"BEGIN": {"guesses": ["OLATE", "CIDER", "EKING", "BEGIN"], "n": 4}}
+{"BEGUN": {"guesses": ["OLATE", "CIDER", "BANGS", "BEGUN"], "n": 4}}
+{"BEING": {"guesses": ["OLATE", "CIDER", "EKING", "BEING"], "n": 4}}
+{"BELCH": {"guesses": ["OLATE", "REBEL", "BELLY", "BELCH"], "n": 4}}
+{"BELIE": {"guesses": ["OLATE", "GILDS", "BELIE"], "n": 3}}
+{"BELLE": {"guesses": ["OLATE", "GILDS", "MELEE", "BELLE"], "n": 4}}
+{"BELLY": {"guesses": ["OLATE", "REBEL", "BELLY"], "n": 3}}
+{"BELOW": {"guesses": ["OLATE", "LOWND", "BELOW"], "n": 3}}
+{"BENCH": {"guesses": ["OLATE", "CIDER", "BEECH", "BENCH"], "n": 4}}
+{"BERET": {"guesses": ["OLATE", "SEFER", "BERET"], "n": 3}}
+{"BERRY": {"guesses": ["OLATE", "CIDER", "FURRS", "MARON", "BERRY"], "n": 5}}
+{"BERTH": {"guesses": ["OLATE", "TENTH", "DEPTH", "BERTH"], "n": 4}}
+{"BESET": {"guesses": ["OLATE", "SEFER", "BESET"], "n": 3}}
+{"BETEL": {"guesses": ["OLATE", "MIDST", "BETEL"], "n": 3}}
+{"BEVEL": {"guesses": ["OLATE", "REBEL", "BEVEL"], "n": 3}}
+{"BEZEL": {"guesses": ["OLATE", "REBEL", "BEVEL", "BEZEL"], "n": 4}}
+{"BIBLE": {"guesses": ["OLATE", "GILDS", "RIFLE", "BIBLE"], "n": 4}}
+{"BICEP": {"guesses": ["OLATE", "CIDER", "BICEP"], "n": 3}}
+{"BIDDY": {"guesses": ["OLATE", "PIRNS", "VIFDA", "BIDDY"], "n": 4}}
+{"BIGOT": {"guesses": ["OLATE", "SHIRT", "BIGOT"], "n": 3}}
+{"BILGE": {"guesses": ["OLATE", "GILDS", "BILGE"], "n": 3}}
+{"BILLY": {"guesses": ["OLATE", "SILLY", "BANDH", "BILLY"], "n": 4}}
+{"BINGE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "BINGE"], "n": 4}}
+{"BINGO": {"guesses": ["OLATE", "CRONY", "BINGO"], "n": 3}}
+{"BIOME": {"guesses": ["OLATE", "CORPS", "BIOME"], "n": 3}}
+{"BIRCH": {"guesses": ["OLATE", "PIRNS", "BIRCH"], "n": 3}}
+{"BIRTH": {"guesses": ["OLATE", "HINDS", "ABRAM", "BIRTH"], "n": 4}}
+{"BISON": {"guesses": ["OLATE", "CRONY", "BINGO", "BISON"], "n": 4}}
+{"BITTY": {"guesses": ["OLATE", "HINDS", "BATIK", "BITTY"], "n": 4}}
+{"BLACK": {"guesses": ["OLATE", "NICKS", "ABAFT", "BLACK"], "n": 4}}
+{"BLADE": {"guesses": ["OLATE", "BRING", "BADAM", "BLADE"], "n": 4}}
+{"BLAME": {"guesses": ["OLATE", "BRING", "BADAM", "BLAME"], "n": 4}}
+{"BLAND": {"guesses": ["OLATE", "NICKS", "GLAND", "BLAND"], "n": 4}}
+{"BLANK": {"guesses": ["OLATE", "NICKS", "ABAFT", "BLANK"], "n": 4}}
+{"BLARE": {"guesses": ["OLATE", "BRING", "BLARE"], "n": 3}}
+{"BLAST": {"guesses": ["OLATE", "PLANT", "BLAST"], "n": 3}}
+{"BLAZE": {"guesses": ["OLATE", "BRING", "BADAM", "BLAZE"], "n": 4}}
+{"BLEAK": {"guesses": ["OLATE", "KRENG", "BLEAK"], "n": 3}}
+{"BLEAT": {"guesses": ["OLATE", "ABCEE", "BLEAT"], "n": 3}}
+{"BLEED": {"guesses": ["OLATE", "FUSED", "PLIED", "BLEED"], "n": 4}}
+{"BLEEP": {"guesses": ["OLATE", "FUSED", "BLEEP"], "n": 3}}
+{"BLEND": {"guesses": ["OLATE", "FUSED", "BLEND"], "n": 3}}
+{"BLESS": {"guesses": ["OLATE", "FUSED", "BLESS"], "n": 3}}
+{"BLIMP": {"guesses": ["OLATE", "SNUCK", "MARON", "BLIMP"], "n": 4}}
+{"BLIND": {"guesses": ["OLATE", "SNUCK", "BALER", "BLIND"], "n": 4}}
+{"BLINK": {"guesses": ["OLATE", "SNUCK", "BLINK"], "n": 3}}
+{"BLISS": {"guesses": ["OLATE", "SNUCK", "BLISS"], "n": 3}}
+{"BLITZ": {"guesses": ["OLATE", "BLITZ"], "n": 2}}
+{"BLOAT": {"guesses": ["OLATE", "ABAFT", "BLOAT"], "n": 3}}
+{"BLOCK": {"guesses": ["OLATE", "BUFOS", "BLOWN", "BLOCK"], "n": 4}}
+{"BLOKE": {"guesses": ["OLATE", "BANGS", "BLOKE"], "n": 3}}
+{"BLOND": {"guesses": ["OLATE", "BUFOS", "BLOWN", "BLOND"], "n": 4}}
+{"BLOOD": {"guesses": ["OLATE", "BUFOS", "BLOOD"], "n": 3}}
+{"BLOOM": {"guesses": ["OLATE", "BUFOS", "BLOOD", "BLOOM"], "n": 4}}
+{"BLOWN": {"guesses": ["OLATE", "BUFOS", "BLOWN"], "n": 3}}
+{"BLUER": {"guesses": ["OLATE", "FUSED", "ULCER", "BLUER"], "n": 4}}
+{"BLUFF": {"guesses": ["OLATE", "SNUCK", "BLUFF"], "n": 3}}
+{"BLUNT": {"guesses": ["OLATE", "FLINT", "BLUNT"], "n": 3}}
+{"BLURB": {"guesses": ["OLATE", "SNUCK", "BLUFF", "BLURB"], "n": 4}}
+{"BLURT": {"guesses": ["OLATE", "FLINT", "BLURT"], "n": 3}}
+{"BLUSH": {"guesses": ["OLATE", "SNUCK", "ABAFT", "BLUSH"], "n": 4}}
+{"BOARD": {"guesses": ["OLATE", "CHIRP", "BOARD"], "n": 3}}
+{"BOAST": {"guesses": ["OLATE", "ACERB", "BOAST"], "n": 3}}
+{"BOBBY": {"guesses": ["OLATE", "CRONY", "BAWDS", "BOBBY"], "n": 4}}
+{"BONEY": {"guesses": ["OLATE", "RYNDS", "BANDH", "BONEY"], "n": 4}}
+{"BONGO": {"guesses": ["OLATE", "CRONY", "BINGO", "BONGO"], "n": 4}}
+{"BONUS": {"guesses": ["OLATE", "CRONY", "BINGO", "BONUS"], "n": 4}}
+{"BOOBY": {"guesses": ["OLATE", "CRONY", "BAWDS", "BOOZY", "BOOBY"], "n": 5}}
+{"BOOST": {"guesses": ["OLATE", "SHIRT", "BALER", "BOOST"], "n": 4}}
+{"BOOTH": {"guesses": ["OLATE", "SHORN", "TOOTH", "BOOTH"], "n": 4}}
+{"BOOTY": {"guesses": ["OLATE", "SHORN", "BOOTY"], "n": 3}}
+{"BOOZE": {"guesses": ["OLATE", "CORPS", "VOGUE", "BOOZE"], "n": 4}}
+{"BOOZY": {"guesses": ["OLATE", "CRONY", "BAWDS", "BOOZY"], "n": 4}}
+{"BORAX": {"guesses": ["OLATE", "MARON", "FORAY", "BORAX"], "n": 4}}
+{"BORNE": {"guesses": ["OLATE", "CORPS", "GENAL", "BORNE"], "n": 4}}
+{"BOSOM": {"guesses": ["OLATE", "CRONY", "JUMBO", "BOSOM"], "n": 4}}
+{"BOSSY": {"guesses": ["OLATE", "CRONY", "BAWDS", "BOSSY"], "n": 4}}
+{"BOTCH": {"guesses": ["OLATE", "SHIRT", "BANGS", "BOTCH"], "n": 4}}
+{"BOUGH": {"guesses": ["OLATE", "CRONY", "JUMBO", "BOUGH"], "n": 4}}
+{"BOULE": {"guesses": ["OLATE", "LOUSE", "BOULE"], "n": 3}}
+{"BOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "BOUND"], "n": 4}}
+{"BOWEL": {"guesses": ["OLATE", "LOWND", "VOWEL", "BOWEL"], "n": 4}}
+{"BOXER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MOVER", "BOXER"], "n": 5}}
+{"BRACE": {"guesses": ["OLATE", "CRIPS", "GRACE", "BRACE"], "n": 4}}
+{"BRAID": {"guesses": ["OLATE", "CHURN", "BANGS", "BRAID"], "n": 4}}
+{"BRAIN": {"guesses": ["OLATE", "CHURN", "BAWDS", "BRAIN"], "n": 4}}
+{"BRAKE": {"guesses": ["OLATE", "CRIPS", "BADGE", "BRAKE"], "n": 4}}
+{"BRAND": {"guesses": ["OLATE", "CHURN", "BIFID", "BRAND"], "n": 4}}
+{"BRASH": {"guesses": ["OLATE", "CHURN", "GRAPH", "BRASH"], "n": 4}}
+{"BRASS": {"guesses": ["OLATE", "CHURN", "BANGS", "BRASS"], "n": 4}}
+{"BRAVE": {"guesses": ["OLATE", "CRIPS", "BADGE", "BRAKE", "BRAVE"], "n": 5}}
+{"BRAVO": {"guesses": ["OLATE", "CHIRP", "BRAVO"], "n": 3}}
+{"BRAWL": {"guesses": ["OLATE", "CRIPS", "DRAWL", "BRAWL"], "n": 4}}
+{"BRAWN": {"guesses": ["OLATE", "CHURN", "BAWDS", "BRAWN"], "n": 4}}
+{"BREAD": {"guesses": ["OLATE", "APGAR", "BADAM", "BREAD"], "n": 4}}
+{"BREAK": {"guesses": ["OLATE", "APGAR", "BADAM", "BREAK"], "n": 4}}
+{"BREED": {"guesses": ["OLATE", "CIDER", "BANGS", "BREED"], "n": 4}}
+{"BRIAR": {"guesses": ["OLATE", "RYNDS", "CRUMB", "BRIAR"], "n": 4}}
+{"BRIBE": {"guesses": ["OLATE", "SIRUP", "BANDH", "BRIBE"], "n": 4}}
+{"BRICK": {"guesses": ["OLATE", "PIRNS", "CRICK", "BRICK"], "n": 4}}
+{"BRIDE": {"guesses": ["OLATE", "SIRUP", "BANDH", "BRIDE"], "n": 4}}
+{"BRIEF": {"guesses": ["OLATE", "CIDER", "BRIEF"], "n": 3}}
+{"BRINE": {"guesses": ["OLATE", "SIRUP", "BANDH", "BRINE"], "n": 4}}
+{"BRING": {"guesses": ["OLATE", "PIRNS", "BODGY", "BRING"], "n": 4}}
+{"BRINK": {"guesses": ["OLATE", "PIRNS", "BODGY", "BRINK"], "n": 4}}
+{"BRINY": {"guesses": ["OLATE", "PIRNS", "BODGY", "BRINY"], "n": 4}}
+{"BRISK": {"guesses": ["OLATE", "PIRNS", "ABASH", "BRISK"], "n": 4}}
+{"BROAD": {"guesses": ["OLATE", "MARON", "COBRA", "BROAD"], "n": 4}}
+{"BROIL": {"guesses": ["OLATE", "GILLY", "SPOIL", "BROIL"], "n": 4}}
+{"BROKE": {"guesses": ["OLATE", "CORPS", "VIFDA", "BROKE"], "n": 4}}
+{"BROOD": {"guesses": ["OLATE", "CRONY", "DUMBS", "BROOD"], "n": 4}}
+{"BROOK": {"guesses": ["OLATE", "CRONY", "DUMBS", "BROOK"], "n": 4}}
+{"BROOM": {"guesses": ["OLATE", "CRONY", "DUMBS", "BROOM"], "n": 4}}
+{"BROTH": {"guesses": ["OLATE", "SHORN", "BALER", "BROTH"], "n": 4}}
+{"BROWN": {"guesses": ["OLATE", "CRONY", "BIFID", "BROWN"], "n": 4}}
+{"BRUNT": {"guesses": ["OLATE", "SHIRT", "DERBY", "BRUNT"], "n": 4}}
+{"BRUSH": {"guesses": ["OLATE", "PIRNS", "CRUSH", "BRUSH"], "n": 4}}
+{"BRUTE": {"guesses": ["OLATE", "BUMPH", "BRUTE"], "n": 3}}
+{"BUDDY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "BUDDY"], "n": 4}}
+{"BUDGE": {"guesses": ["OLATE", "SIRUP", "BENJI", "BUDGE"], "n": 4}}
+{"BUGGY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "BUGGY"], "n": 4}}
+{"BUGLE": {"guesses": ["OLATE", "GILDS", "LUNGE", "BUGLE"], "n": 4}}
+{"BUILD": {"guesses": ["OLATE", "SILLY", "BUILD"], "n": 3}}
+{"BUILT": {"guesses": ["OLATE", "GUILT", "QUILT", "BUILT"], "n": 4}}
+{"BULGE": {"guesses": ["OLATE", "GILDS", "BULGE"], "n": 3}}
+{"BULKY": {"guesses": ["OLATE", "SILLY", "PULPY", "BULKY"], "n": 4}}
+{"BULLY": {"guesses": ["OLATE", "SILLY", "BADGE", "BULLY"], "n": 4}}
+{"BUNCH": {"guesses": ["OLATE", "PIRNS", "BIMAH", "BUNCH"], "n": 4}}
+{"BUNNY": {"guesses": ["OLATE", "PIRNS", "BUNNY"], "n": 3}}
+{"BURLY": {"guesses": ["OLATE", "SILLY", "BAWDS", "BURLY"], "n": 4}}
+{"BURNT": {"guesses": ["OLATE", "SHIRT", "DERBY", "BURNT"], "n": 4}}
+{"BURST": {"guesses": ["OLATE", "SHIRT", "CRUST", "BURST"], "n": 4}}
+{"BUSED": {"guesses": ["OLATE", "CIDER", "BUFOS", "BUSED"], "n": 4}}
+{"BUSHY": {"guesses": ["OLATE", "PIRNS", "CHASM", "HUSKY", "BUSHY"], "n": 5}}
+{"BUTCH": {"guesses": ["OLATE", "SHIRT", "BALDY", "BUTCH"], "n": 4}}
+{"BUTTE": {"guesses": ["OLATE", "BUMPH", "BUTTE"], "n": 3}}
+{"BUXOM": {"guesses": ["OLATE", "CRONY", "JUMBO", "BUXOM"], "n": 4}}
+{"BUYER": {"guesses": ["OLATE", "CIDER", "SEFER", "HYPER", "BUYER"], "n": 5}}
+{"BYLAW": {"guesses": ["OLATE", "NAILS", "RURAL", "BYLAW"], "n": 4}}
+{"CABAL": {"guesses": ["OLATE", "NAILS", "RALPH", "CABAL"], "n": 4}}
+{"CABBY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "CABBY"], "n": 4}}
+{"CABIN": {"guesses": ["OLATE", "RYNDS", "AGING", "CABIN"], "n": 4}}
+{"CABLE": {"guesses": ["OLATE", "BANGS", "SAUCE", "CABLE"], "n": 4}}
+{"CACAO": {"guesses": ["OLATE", "MARON", "CACAO"], "n": 3}}
+{"CACHE": {"guesses": ["OLATE", "MURGI", "DANCE", "CACHE"], "n": 4}}
+{"CACTI": {"guesses": ["OLATE", "PIRNS", "FAITH", "CACTI"], "n": 4}}
+{"CADDY": {"guesses": ["OLATE", "RYNDS", "DUPED", "CADDY"], "n": 4}}
+{"CADET": {"guesses": ["OLATE", "TWEET", "CADET"], "n": 3}}
+{"CAGEY": {"guesses": ["OLATE", "APGAR", "CAGEY"], "n": 3}}
+{"CAIRN": {"guesses": ["OLATE", "RYNDS", "URBAN", "CAIRN"], "n": 4}}
+{"CAMEL": {"guesses": ["OLATE", "GENAL", "BACHS", "CAMEL"], "n": 4}}
+{"CAMEO": {"guesses": ["OLATE", "CAMEO"], "n": 2}}
+{"CANAL": {"guesses": ["OLATE", "NAILS", "CANAL"], "n": 3}}
+{"CANDY": {"guesses": ["OLATE", "RYNDS", "CADDY", "CANDY"], "n": 4}}
+{"CANNY": {"guesses": ["OLATE", "RYNDS", "AFANC", "CANNY"], "n": 4}}
+{"CANOE": {"guesses": ["OLATE", "BAWDS", "CANOE"], "n": 3}}
+{"CANON": {"guesses": ["OLATE", "MARON", "BACON", "CANON"], "n": 4}}
+{"CAPER": {"guesses": ["OLATE", "APGAR", "ACRYL", "CAPER"], "n": 4}}
+{"CAPUT": {"guesses": ["OLATE", "TACIT", "CARAT", "CAPUT"], "n": 4}}
+{"CARAT": {"guesses": ["OLATE", "TACIT", "CARAT"], "n": 3}}
+{"CARGO": {"guesses": ["OLATE", "MARON", "CARGO"], "n": 3}}
+{"CAROL": {"guesses": ["OLATE", "SCRAM", "CAROL"], "n": 3}}
+{"CARRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "CARRY"], "n": 4}}
+{"CARVE": {"guesses": ["OLATE", "MURGI", "CARVE"], "n": 3}}
+{"CASTE": {"guesses": ["OLATE", "BUCHU", "CASTE"], "n": 3}}
+{"CATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "CATCH"], "n": 4}}
+{"CATER": {"guesses": ["OLATE", "TWEET", "CARAP", "CATER"], "n": 4}}
+{"CATTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "CATTY"], "n": 4}}
+{"CAULK": {"guesses": ["OLATE", "NAILS", "BALDY", "CAULK"], "n": 4}}
+{"CAUSE": {"guesses": ["OLATE", "MURGI", "SAUCE", "CAUSE"], "n": 4}}
+{"CAVIL": {"guesses": ["OLATE", "NAILS", "CAVIL"], "n": 3}}
+{"CEASE": {"guesses": ["OLATE", "CRIPS", "CHASE", "CEASE"], "n": 4}}
+{"CEDAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "CEDAR"], "n": 4}}
+{"CELLO": {"guesses": ["OLATE", "LOWND", "HELLO", "CELLO"], "n": 4}}
+{"CHAFE": {"guesses": ["OLATE", "CRIPS", "CHAFE"], "n": 3}}
+{"CHAFF": {"guesses": ["OLATE", "CHURN", "CHAMP", "CHAFF"], "n": 4}}
+{"CHAIN": {"guesses": ["OLATE", "CHURN", "CHAIN"], "n": 3}}
+{"CHAIR": {"guesses": ["OLATE", "CHURN", "CHAIR"], "n": 3}}
+{"CHALK": {"guesses": ["OLATE", "CRIPS", "CHALK"], "n": 3}}
+{"CHAMP": {"guesses": ["OLATE", "CHURN", "CHAMP"], "n": 3}}
+{"CHANT": {"guesses": ["OLATE", "FRISK", "ADAPT", "CHANT"], "n": 4}}
+{"CHAOS": {"guesses": ["OLATE", "CHIRP", "CHAOS"], "n": 3}}
+{"CHARD": {"guesses": ["OLATE", "CHURN", "CHARM", "CHARD"], "n": 4}}
+{"CHARM": {"guesses": ["OLATE", "CHURN", "CHARM"], "n": 3}}
+{"CHART": {"guesses": ["OLATE", "FRISK", "SAUCE", "CHART"], "n": 4}}
+{"CHASE": {"guesses": ["OLATE", "CRIPS", "CHASE"], "n": 3}}
+{"CHASM": {"guesses": ["OLATE", "CHURN", "CHAMP", "CHASM"], "n": 4}}
+{"CHEAP": {"guesses": ["OLATE", "APGAR", "PECAN", "CHEAP"], "n": 4}}
+{"CHEAT": {"guesses": ["OLATE", "TWEET", "CARAP", "CHEAT"], "n": 4}}
+{"CHECK": {"guesses": ["OLATE", "CIDER", "SAUCE", "CHECK"], "n": 4}}
+{"CHEEK": {"guesses": ["OLATE", "CIDER", "CHEEK"], "n": 3}}
+{"CHEER": {"guesses": ["OLATE", "CIDER", "CHEER"], "n": 3}}
+{"CHESS": {"guesses": ["OLATE", "CIDER", "SAUCE", "CHESS"], "n": 4}}
+{"CHEST": {"guesses": ["OLATE", "SEFER", "GUEST", "CHEST"], "n": 4}}
+{"CHICK": {"guesses": ["OLATE", "PIRNS", "CHICK"], "n": 3}}
+{"CHIDE": {"guesses": ["OLATE", "SIRUP", "CHIDE"], "n": 3}}
+{"CHIEF": {"guesses": ["OLATE", "CIDER", "CHIEF"], "n": 3}}
+{"CHILD": {"guesses": ["OLATE", "SILLY", "BUILD", "CHILD"], "n": 4}}
+{"CHILI": {"guesses": ["OLATE", "SILLY", "BUILD", "CHILI"], "n": 4}}
+{"CHILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "CHILL"], "n": 4}}
+{"CHIME": {"guesses": ["OLATE", "SIRUP", "CHIDE", "CHIME"], "n": 4}}
+{"CHINA": {"guesses": ["OLATE", "RYNDS", "AGING", "CHINA"], "n": 4}}
+{"CHIRP": {"guesses": ["OLATE", "PIRNS", "CHIRP"], "n": 3}}
+{"CHOCK": {"guesses": ["OLATE", "CRONY", "CHOCK"], "n": 3}}
+{"CHOIR": {"guesses": ["OLATE", "CRONY", "CHORD", "CHOIR"], "n": 4}}
+{"CHOKE": {"guesses": ["OLATE", "CORPS", "CHOKE"], "n": 3}}
+{"CHORD": {"guesses": ["OLATE", "CRONY", "CHORD"], "n": 3}}
+{"CHORE": {"guesses": ["OLATE", "CORPS", "CHORE"], "n": 3}}
+{"CHOSE": {"guesses": ["OLATE", "CORPS", "CHOSE"], "n": 3}}
+{"CHUCK": {"guesses": ["OLATE", "PIRNS", "MEDIC", "CHUCK"], "n": 4}}
+{"CHUMP": {"guesses": ["OLATE", "PIRNS", "JUMPY", "CHUMP"], "n": 4}}
+{"CHUNK": {"guesses": ["OLATE", "PIRNS", "BUNNY", "CHUNK"], "n": 4}}
+{"CHURN": {"guesses": ["OLATE", "PIRNS", "CHURN"], "n": 3}}
+{"CHUTE": {"guesses": ["OLATE", "BUMPH", "CHUTE"], "n": 3}}
+{"CIDER": {"guesses": ["OLATE", "CIDER"], "n": 2}}
+{"CIGAR": {"guesses": ["OLATE", "RYNDS", "CRUMB", "CIRCA", "CIGAR"], "n": 5}}
+{"CINCH": {"guesses": ["OLATE", "PIRNS", "CADDY", "CINCH"], "n": 4}}
+{"CIRCA": {"guesses": ["OLATE", "RYNDS", "CRUMB", "CIRCA"], "n": 4}}
+{"CIVIC": {"guesses": ["OLATE", "PIRNS", "VIFDA", "CIVIC"], "n": 4}}
+{"CIVIL": {"guesses": ["OLATE", "SILLY", "VIGIL", "CIVIL"], "n": 4}}
+{"CLACK": {"guesses": ["OLATE", "NICKS", "ABAFT", "CLACK"], "n": 4}}
+{"CLAIM": {"guesses": ["OLATE", "NICKS", "CLAIM"], "n": 3}}
+{"CLAMP": {"guesses": ["OLATE", "NICKS", "CLAMP"], "n": 3}}
+{"CLANG": {"guesses": ["OLATE", "NICKS", "CLANG"], "n": 3}}
+{"CLANK": {"guesses": ["OLATE", "NICKS", "CLANK"], "n": 3}}
+{"CLASH": {"guesses": ["OLATE", "NICKS", "CLASH"], "n": 3}}
+{"CLASP": {"guesses": ["OLATE", "NICKS", "CLASH", "CLASP"], "n": 4}}
+{"CLASS": {"guesses": ["OLATE", "NICKS", "CLASS"], "n": 3}}
+{"CLEAN": {"guesses": ["OLATE", "KRENG", "CLEAN"], "n": 3}}
+{"CLEAR": {"guesses": ["OLATE", "KRENG", "CLEAR"], "n": 3}}
+{"CLEAT": {"guesses": ["OLATE", "ABCEE", "CLEAT"], "n": 3}}
+{"CLEFT": {"guesses": ["OLATE", "FLEET", "CLEFT"], "n": 3}}
+{"CLERK": {"guesses": ["OLATE", "FUSED", "CLERK"], "n": 3}}
+{"CLICK": {"guesses": ["OLATE", "SNUCK", "FLICK", "CLICK"], "n": 4}}
+{"CLIFF": {"guesses": ["OLATE", "SNUCK", "CLIMB", "CLIFF"], "n": 4}}
+{"CLIMB": {"guesses": ["OLATE", "SNUCK", "CLIMB"], "n": 3}}
+{"CLING": {"guesses": ["OLATE", "SNUCK", "CLING"], "n": 3}}
+{"CLINK": {"guesses": ["OLATE", "SNUCK", "CLINK"], "n": 3}}
+{"CLOAK": {"guesses": ["OLATE", "FUNKY", "CLOAK"], "n": 3}}
+{"CLOCK": {"guesses": ["OLATE", "BUFOS", "CLOWN", "CLOCK"], "n": 4}}
+{"CLONE": {"guesses": ["OLATE", "BANGS", "CLONE"], "n": 3}}
+{"CLOSE": {"guesses": ["OLATE", "BANGS", "SAUCE", "CLOSE"], "n": 4}}
+{"CLOTH": {"guesses": ["OLATE", "CLOTH"], "n": 2}}
+{"CLOUD": {"guesses": ["OLATE", "BUFOS", "CLOUD"], "n": 3}}
+{"CLOUT": {"guesses": ["OLATE", "CLOUT"], "n": 2}}
+{"CLOVE": {"guesses": ["OLATE", "BANGS", "CLOVE"], "n": 3}}
+{"CLOWN": {"guesses": ["OLATE", "BUFOS", "CLOWN"], "n": 3}}
+{"CLUCK": {"guesses": ["OLATE", "SNUCK", "CARAP", "CLUCK"], "n": 4}}
+{"CLUED": {"guesses": ["OLATE", "FUSED", "CLUED"], "n": 3}}
+{"CLUMP": {"guesses": ["OLATE", "SNUCK", "CLUMP"], "n": 3}}
+{"CLUNG": {"guesses": ["OLATE", "SNUCK", "CLUNG"], "n": 3}}
+{"COACH": {"guesses": ["OLATE", "CHIRP", "COACH"], "n": 3}}
+{"COAST": {"guesses": ["OLATE", "ACERB", "COAST"], "n": 3}}
+{"COBRA": {"guesses": ["OLATE", "MARON", "COBRA"], "n": 3}}
+{"COCOA": {"guesses": ["OLATE", "MARON", "COCOA"], "n": 3}}
+{"COLON": {"guesses": ["OLATE", "GILLY", "COLON"], "n": 3}}
+{"COLOR": {"guesses": ["OLATE", "GILLY", "COLON", "COLOR"], "n": 4}}
+{"COMET": {"guesses": ["OLATE", "TOTEM", "COMET"], "n": 3}}
+{"COMFY": {"guesses": ["OLATE", "CRONY", "COMFY"], "n": 3}}
+{"COMIC": {"guesses": ["OLATE", "CRONY", "COUCH", "COMIC"], "n": 4}}
+{"COMMA": {"guesses": ["OLATE", "MARON", "COMMA"], "n": 3}}
+{"CONCH": {"guesses": ["OLATE", "CRONY", "CONCH"], "n": 3}}
+{"CONDO": {"guesses": ["OLATE", "CRONY", "CONCH", "CONDO"], "n": 4}}
+{"CONIC": {"guesses": ["OLATE", "CRONY", "CONCH", "CONIC"], "n": 4}}
+{"COPSE": {"guesses": ["OLATE", "CORPS", "COPSE"], "n": 3}}
+{"CORAL": {"guesses": ["OLATE", "SCRAM", "CORAL"], "n": 3}}
+{"CORER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MARON", "CORER"], "n": 5}}
+{"CORNY": {"guesses": ["OLATE", "CRONY", "CORNY"], "n": 3}}
+{"COUCH": {"guesses": ["OLATE", "CRONY", "COUCH"], "n": 3}}
+{"COUGH": {"guesses": ["OLATE", "CRONY", "COUCH", "COUGH"], "n": 4}}
+{"COULD": {"guesses": ["OLATE", "GILLY", "WOULD", "COULD"], "n": 4}}
+{"COUNT": {"guesses": ["OLATE", "SHIRT", "MOUNT", "COUNT"], "n": 4}}
+{"COUPE": {"guesses": ["OLATE", "CORPS", "COUPE"], "n": 3}}
+{"COURT": {"guesses": ["OLATE", "SHIRT", "COURT"], "n": 3}}
+{"COVEN": {"guesses": ["OLATE", "RYNDS", "COVEN"], "n": 3}}
+{"COVER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MARON", "COVER"], "n": 5}}
+{"COVET": {"guesses": ["OLATE", "TOTEM", "COVET"], "n": 3}}
+{"COVEY": {"guesses": ["OLATE", "RYNDS", "CARAP", "COVEY"], "n": 4}}
+{"COWER": {"guesses": ["OLATE", "RYNDS", "WRECK", "COWER"], "n": 4}}
+{"COYLY": {"guesses": ["OLATE", "GILLY", "CANAL", "COYLY"], "n": 4}}
+{"CRACK": {"guesses": ["OLATE", "CHURN", "ABYSM", "CRACK"], "n": 4}}
+{"CRAFT": {"guesses": ["OLATE", "FRISK", "BADGE", "CRAFT"], "n": 4}}
+{"CRAMP": {"guesses": ["OLATE", "CHURN", "ABYSM", "CRAMP"], "n": 4}}
+{"CRANE": {"guesses": ["OLATE", "CRIPS", "DAVEN", "CRANE"], "n": 4}}
+{"CRANK": {"guesses": ["OLATE", "CHURN", "CRANK"], "n": 3}}
+{"CRASH": {"guesses": ["OLATE", "CHURN", "CRASH"], "n": 3}}
+{"CRASS": {"guesses": ["OLATE", "CHURN", "ABYSM", "CRASS"], "n": 4}}
+{"CRATE": {"guesses": ["OLATE", "STRIG", "CRATE"], "n": 3}}
+{"CRAVE": {"guesses": ["OLATE", "CRIPS", "DAVEN", "CRAVE"], "n": 4}}
+{"CRAWL": {"guesses": ["OLATE", "CRIPS", "CRAWL"], "n": 3}}
+{"CRAZE": {"guesses": ["OLATE", "CRIPS", "DAVEN", "CRAZE"], "n": 4}}
+{"CRAZY": {"guesses": ["OLATE", "CHURN", "ABYSM", "CRAZY"], "n": 4}}
+{"CREAK": {"guesses": ["OLATE", "APGAR", "BADAM", "CAHOW", "CREAK"], "n": 5}}
+{"CREAM": {"guesses": ["OLATE", "APGAR", "BADAM", "CREAM"], "n": 4}}
+{"CREDO": {"guesses": ["OLATE", "RYNDS", "CREDO"], "n": 3}}
+{"CREED": {"guesses": ["OLATE", "CIDER", "CREED"], "n": 3}}
+{"CREEK": {"guesses": ["OLATE", "CIDER", "CREEK"], "n": 3}}
+{"CREEP": {"guesses": ["OLATE", "CIDER", "CREEK", "CREEP"], "n": 4}}
+{"CREME": {"guesses": ["OLATE", "SIRUP", "RHYME", "CREME"], "n": 4}}
+{"CREPE": {"guesses": ["OLATE", "SIRUP", "CREPE"], "n": 3}}
+{"CREPT": {"guesses": ["OLATE", "SEFER", "INERT", "CREPT"], "n": 4}}
+{"CRESS": {"guesses": ["OLATE", "CIDER", "CRESS"], "n": 3}}
+{"CREST": {"guesses": ["OLATE", "SEFER", "CREST"], "n": 3}}
+{"CRICK": {"guesses": ["OLATE", "PIRNS", "CRICK"], "n": 3}}
+{"CRIED": {"guesses": ["OLATE", "CIDER", "CRIED"], "n": 3}}
+{"CRIER": {"guesses": ["OLATE", "CIDER", "CRIER"], "n": 3}}
+{"CRIME": {"guesses": ["OLATE", "SIRUP", "BANDH", "GRIME", "CRIME"], "n": 5}}
+{"CRIMP": {"guesses": ["OLATE", "PIRNS", "CHIRP", "CRIMP"], "n": 4}}
+{"CRISP": {"guesses": ["OLATE", "PIRNS", "CRISP"], "n": 3}}
+{"CROAK": {"guesses": ["OLATE", "MARON", "COBRA", "CROAK"], "n": 4}}
+{"CROCK": {"guesses": ["OLATE", "CRONY", "SNUCK", "CROCK"], "n": 4}}
+{"CRONE": {"guesses": ["OLATE", "CORPS", "CHORE", "CRONE"], "n": 4}}
+{"CRONY": {"guesses": ["OLATE", "CRONY"], "n": 2}}
+{"CROOK": {"guesses": ["OLATE", "CRONY", "SNUCK", "CROOK"], "n": 4}}
+{"CROSS": {"guesses": ["OLATE", "CRONY", "SNUCK", "CROSS"], "n": 4}}
+{"CROUP": {"guesses": ["OLATE", "CRONY", "SNUCK", "CROUP"], "n": 4}}
+{"CROWD": {"guesses": ["OLATE", "CRONY", "SNUCK", "CROWD"], "n": 4}}
+{"CROWN": {"guesses": ["OLATE", "CRONY", "CROWN"], "n": 3}}
+{"CRUDE": {"guesses": ["OLATE", "SIRUP", "CRUDE"], "n": 3}}
+{"CRUEL": {"guesses": ["OLATE", "REBEL", "GRUEL", "CRUEL"], "n": 4}}
+{"CRUMB": {"guesses": ["OLATE", "PIRNS", "CRUMB"], "n": 3}}
+{"CRUMP": {"guesses": ["OLATE", "PIRNS", "CRUMP"], "n": 3}}
+{"CRUSH": {"guesses": ["OLATE", "PIRNS", "CRUSH"], "n": 3}}
+{"CRUST": {"guesses": ["OLATE", "SHIRT", "CRUST"], "n": 3}}
+{"CRYPT": {"guesses": ["OLATE", "SHIRT", "DERBY", "CRYPT"], "n": 4}}
+{"CUBIC": {"guesses": ["OLATE", "PIRNS", "CHICK", "CUBIC"], "n": 4}}
+{"CUMIN": {"guesses": ["OLATE", "PIRNS", "UNIFY", "CUMIN"], "n": 4}}
+{"CURIO": {"guesses": ["OLATE", "CRONY", "CURIO"], "n": 3}}
+{"CURLY": {"guesses": ["OLATE", "SILLY", "BAWDS", "CURLY"], "n": 4}}
+{"CURRY": {"guesses": ["OLATE", "PIRNS", "CHURN", "CURRY"], "n": 4}}
+{"CURSE": {"guesses": ["OLATE", "SIRUP", "NURSE", "CURSE"], "n": 4}}
+{"CURVE": {"guesses": ["OLATE", "SIRUP", "CURVE"], "n": 3}}
+{"CURVY": {"guesses": ["OLATE", "PIRNS", "CHURN", "CURVY"], "n": 4}}
+{"CUTIE": {"guesses": ["OLATE", "CHIRP", "CUTIE"], "n": 3}}
+{"CYBER": {"guesses": ["OLATE", "CIDER", "CHEER", "CYBER"], "n": 4}}
+{"CYCLE": {"guesses": ["OLATE", "GILDS", "UNCLE", "CYCLE"], "n": 4}}
+{"CYNIC": {"guesses": ["OLATE", "PIRNS", "UNIFY", "CYNIC"], "n": 4}}
+{"DADDY": {"guesses": ["OLATE", "RYNDS", "DUPED", "DADDY"], "n": 4}}
+{"DAILY": {"guesses": ["OLATE", "NAILS", "DAILY"], "n": 3}}
+{"DAIRY": {"guesses": ["OLATE", "RYNDS", "DAIRY"], "n": 3}}
+{"DAISY": {"guesses": ["OLATE", "RYNDS", "DAISY"], "n": 3}}
+{"DALLY": {"guesses": ["OLATE", "NAILS", "BALDY", "DALLY"], "n": 4}}
+{"DANCE": {"guesses": ["OLATE", "MURGI", "DANCE"], "n": 3}}
+{"DANDY": {"guesses": ["OLATE", "RYNDS", "CADDY", "DANDY"], "n": 4}}
+{"DATUM": {"guesses": ["OLATE", "TACIT", "SATYR", "DATUM"], "n": 4}}
+{"DAUNT": {"guesses": ["OLATE", "TACIT", "DIGHT", "DAUNT"], "n": 4}}
+{"DEALT": {"guesses": ["OLATE", "BENDS", "DEALT"], "n": 3}}
+{"DEATH": {"guesses": ["OLATE", "DEATH"], "n": 2}}
+{"DEBAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "DEBAR"], "n": 4}}
+{"DEBIT": {"guesses": ["OLATE", "SEFER", "TEPID", "DEBIT"], "n": 4}}
+{"DEBUG": {"guesses": ["OLATE", "CIDER", "BANGS", "DEBUG"], "n": 4}}
+{"DEBUT": {"guesses": ["OLATE", "SEFER", "TEPID", "DEBUT"], "n": 4}}
+{"DECAL": {"guesses": ["OLATE", "GENAL", "CAPED", "DECAL"], "n": 4}}
+{"DECAY": {"guesses": ["OLATE", "APGAR", "SNEAK", "DECAY"], "n": 4}}
+{"DECOR": {"guesses": ["OLATE", "RYNDS", "DECOR"], "n": 3}}
+{"DECOY": {"guesses": ["OLATE", "RYNDS", "DOPEY", "DECOY"], "n": 4}}
+{"DECRY": {"guesses": ["OLATE", "CIDER", "DECRY"], "n": 3}}
+{"DEFER": {"guesses": ["OLATE", "CIDER", "FAITH", "DEFER"], "n": 4}}
+{"DEIGN": {"guesses": ["OLATE", "CIDER", "DEIGN"], "n": 3}}
+{"DEITY": {"guesses": ["OLATE", "TENTH", "ZESTY", "DEITY"], "n": 4}}
+{"DELAY": {"guesses": ["OLATE", "GENAL", "RELAY", "DELAY"], "n": 4}}
+{"DELTA": {"guesses": ["OLATE", "DELTA"], "n": 2}}
+{"DELVE": {"guesses": ["OLATE", "GILDS", "DELVE"], "n": 3}}
+{"DEMON": {"guesses": ["OLATE", "RYNDS", "MARON", "DEMON"], "n": 4}}
+{"DEMUR": {"guesses": ["OLATE", "CIDER", "DEMUR"], "n": 3}}
+{"DENIM": {"guesses": ["OLATE", "CIDER", "DEIGN", "DENIM"], "n": 4}}
+{"DENSE": {"guesses": ["OLATE", "SIRUP", "DENSE"], "n": 3}}
+{"DEPOT": {"guesses": ["OLATE", "TOTEM", "ETHOS", "DEPOT"], "n": 4}}
+{"DEPTH": {"guesses": ["OLATE", "TENTH", "DEPTH"], "n": 3}}
+{"DERBY": {"guesses": ["OLATE", "CIDER", "DERBY"], "n": 3}}
+{"DETER": {"guesses": ["OLATE", "SEFER", "DETER"], "n": 3}}
+{"DETOX": {"guesses": ["OLATE", "TOTEM", "RETRO", "DETOX"], "n": 4}}
+{"DEUCE": {"guesses": ["OLATE", "SIRUP", "BENJI", "DEUCE"], "n": 4}}
+{"DEVIL": {"guesses": ["OLATE", "REBEL", "DEVIL"], "n": 3}}
+{"DIARY": {"guesses": ["OLATE", "CHURN", "DWARF", "DIARY"], "n": 4}}
+{"DICEY": {"guesses": ["OLATE", "CIDER", "DICEY"], "n": 3}}
+{"DIGIT": {"guesses": ["OLATE", "SHIRT", "UNFIT", "DIGIT"], "n": 4}}
+{"DILLY": {"guesses": ["OLATE", "SILLY", "BANDH", "DILLY"], "n": 4}}
+{"DIMLY": {"guesses": ["OLATE", "SILLY", "DIMLY"], "n": 3}}
+{"DINER": {"guesses": ["OLATE", "CIDER", "MARON", "DINER"], "n": 4}}
+{"DINGO": {"guesses": ["OLATE", "CRONY", "BINGO", "DINGO"], "n": 4}}
+{"DINGY": {"guesses": ["OLATE", "PIRNS", "CADDY", "DINGY"], "n": 4}}
+{"DIODE": {"guesses": ["OLATE", "CORPS", "BIOME", "DIODE"], "n": 4}}
+{"DIRGE": {"guesses": ["OLATE", "SIRUP", "DIRGE"], "n": 3}}
+{"DIRTY": {"guesses": ["OLATE", "HINDS", "DIRTY"], "n": 3}}
+{"DISCO": {"guesses": ["OLATE", "CRONY", "VOUCH", "DISCO"], "n": 4}}
+{"DITCH": {"guesses": ["OLATE", "SHIRT", "DEPTH", "DITCH"], "n": 4}}
+{"DITTO": {"guesses": ["OLATE", "SHORN", "DITTO"], "n": 3}}
+{"DITTY": {"guesses": ["OLATE", "HINDS", "DIRTY", "DITTY"], "n": 4}}
+{"DIVER": {"guesses": ["OLATE", "CIDER", "MARON", "DIVER"], "n": 4}}
+{"DIZZY": {"guesses": ["OLATE", "PIRNS", "VIFDA", "DIZZY"], "n": 4}}
+{"DODGE": {"guesses": ["OLATE", "CORPS", "VOGUE", "DODGE"], "n": 4}}
+{"DODGY": {"guesses": ["OLATE", "CRONY", "BAWDS", "DODGY"], "n": 4}}
+{"DOGMA": {"guesses": ["OLATE", "MARON", "COMMA", "DOGMA"], "n": 4}}
+{"DOING": {"guesses": ["OLATE", "CRONY", "BUMPH", "GOING", "DOING"], "n": 5}}
+{"DOLLY": {"guesses": ["OLATE", "GILLY", "FJELD", "DOLLY"], "n": 4}}
+{"DONOR": {"guesses": ["OLATE", "CRONY", "BIDON", "DONOR"], "n": 4}}
+{"DONUT": {"guesses": ["OLATE", "SHIRT", "MOUNT", "DONUT"], "n": 4}}
+{"DOPEY": {"guesses": ["OLATE", "RYNDS", "DOPEY"], "n": 3}}
+{"DOUBT": {"guesses": ["OLATE", "SHIRT", "MOUNT", "DOUBT"], "n": 4}}
+{"DOUGH": {"guesses": ["OLATE", "CRONY", "JUMBO", "DOUGH"], "n": 4}}
+{"DOWDY": {"guesses": ["OLATE", "CRONY", "BAWDS", "HOWDY", "DOWDY"], "n": 5}}
+{"DOWEL": {"guesses": ["OLATE", "LOWND", "DOWEL"], "n": 3}}
+{"DOWNY": {"guesses": ["OLATE", "CRONY", "DOWNY"], "n": 3}}
+{"DOWRY": {"guesses": ["OLATE", "CRONY", "DOWRY"], "n": 3}}
+{"DOZEN": {"guesses": ["OLATE", "RYNDS", "MARON", "DOZEN"], "n": 4}}
+{"DRAFT": {"guesses": ["OLATE", "FRISK", "BADGE", "DRAFT"], "n": 4}}
+{"DRAIN": {"guesses": ["OLATE", "CHURN", "BAWDS", "DRAIN"], "n": 4}}
+{"DRAKE": {"guesses": ["OLATE", "CRIPS", "BADGE", "DRAKE"], "n": 4}}
+{"DRAMA": {"guesses": ["OLATE", "CHURN", "BANGS", "DRAMA"], "n": 4}}
+{"DRANK": {"guesses": ["OLATE", "CHURN", "BIFID", "DRANK"], "n": 4}}
+{"DRAPE": {"guesses": ["OLATE", "CRIPS", "GRAPE", "DRAPE"], "n": 4}}
+{"DRAWL": {"guesses": ["OLATE", "CRIPS", "DRAWL"], "n": 3}}
+{"DRAWN": {"guesses": ["OLATE", "CHURN", "BAWDS", "DRAWN"], "n": 4}}
+{"DREAD": {"guesses": ["OLATE", "APGAR", "BADAM", "DREAD"], "n": 4}}
+{"DREAM": {"guesses": ["OLATE", "APGAR", "BADAM", "DREAM"], "n": 4}}
+{"DRESS": {"guesses": ["OLATE", "CIDER", "DERBY", "DRESS"], "n": 4}}
+{"DRIED": {"guesses": ["OLATE", "CIDER", "DEPTH", "DRIED"], "n": 4}}
+{"DRIER": {"guesses": ["OLATE", "CIDER", "DRIER"], "n": 3}}
+{"DRIFT": {"guesses": ["OLATE", "SHIRT", "MARON", "DRIFT"], "n": 4}}
+{"DRILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "DRILL"], "n": 4}}
+{"DRINK": {"guesses": ["OLATE", "PIRNS", "BODGY", "DRINK"], "n": 4}}
+{"DRIVE": {"guesses": ["OLATE", "SIRUP", "BANDH", "DRIVE"], "n": 4}}
+{"DROIT": {"guesses": ["OLATE", "SHIRT", "DROIT"], "n": 3}}
+{"DROLL": {"guesses": ["OLATE", "GILLY", "KNOLL", "DROLL"], "n": 4}}
+{"DRONE": {"guesses": ["OLATE", "CORPS", "VIFDA", "DRONE"], "n": 4}}
+{"DROOL": {"guesses": ["OLATE", "GILLY", "SPOOL", "DROOL"], "n": 4}}
+{"DROOP": {"guesses": ["OLATE", "CRONY", "DUMBS", "DROOP"], "n": 4}}
+{"DROSS": {"guesses": ["OLATE", "CRONY", "DUMBS", "DROSS"], "n": 4}}
+{"DROVE": {"guesses": ["OLATE", "CORPS", "VIFDA", "DROVE"], "n": 4}}
+{"DROWN": {"guesses": ["OLATE", "CRONY", "BIFID", "DROWN"], "n": 4}}
+{"DRUID": {"guesses": ["OLATE", "PIRNS", "CRICK", "DRUID"], "n": 4}}
+{"DRUNK": {"guesses": ["OLATE", "PIRNS", "DRUNK"], "n": 3}}
+{"DRYER": {"guesses": ["OLATE", "CIDER", "FAITH", "DRYER"], "n": 4}}
+{"DRYLY": {"guesses": ["OLATE", "SILLY", "BAWDS", "DRYLY"], "n": 4}}
+{"DUCHY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "DUCHY"], "n": 4}}
+{"DULLY": {"guesses": ["OLATE", "SILLY", "BADGE", "DULLY"], "n": 4}}
+{"DUMMY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "DUMMY"], "n": 4}}
+{"DUMPY": {"guesses": ["OLATE", "PIRNS", "JUMPY", "DUMPY"], "n": 4}}
+{"DUNCE": {"guesses": ["OLATE", "SIRUP", "BENJI", "DUNCE"], "n": 4}}
+{"DUSKY": {"guesses": ["OLATE", "PIRNS", "CHASM", "DUSKY"], "n": 4}}
+{"DUSTY": {"guesses": ["OLATE", "HINDS", "DUSTY"], "n": 3}}
+{"DUTCH": {"guesses": ["OLATE", "SHIRT", "BALDY", "DUTCH"], "n": 4}}
+{"DUVET": {"guesses": ["OLATE", "SEFER", "DUVET"], "n": 3}}
+{"DWARF": {"guesses": ["OLATE", "CHURN", "DWARF"], "n": 3}}
+{"DWELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "DWELL"], "n": 4}}
+{"DWELT": {"guesses": ["OLATE", "MIDST", "DWELT"], "n": 3}}
+{"DYING": {"guesses": ["OLATE", "PIRNS", "DYING"], "n": 3}}
+{"EAGER": {"guesses": ["OLATE", "APGAR", "WAGER", "EAGER"], "n": 4}}
+{"EAGLE": {"guesses": ["OLATE", "BANGS", "EAGLE"], "n": 3}}
+{"EARLY": {"guesses": ["OLATE", "GENAL", "BALER", "EARLY"], "n": 4}}
+{"EARTH": {"guesses": ["OLATE", "EARTH"], "n": 2}}
+{"EASEL": {"guesses": ["OLATE", "GENAL", "BACHS", "EASEL"], "n": 4}}
+{"EATEN": {"guesses": ["OLATE", "TWEET", "MARON", "EATEN"], "n": 4}}
+{"EATER": {"guesses": ["OLATE", "TWEET", "MARON", "EATER"], "n": 4}}
+{"EBONY": {"guesses": ["OLATE", "RYNDS", "ENVOY", "EBONY"], "n": 4}}
+{"ECLAT": {"guesses": ["OLATE", "PALMS", "ECLAT"], "n": 3}}
+{"EDICT": {"guesses": ["OLATE", "SEFER", "EDICT"], "n": 3}}
+{"EDIFY": {"guesses": ["OLATE", "CIDER", "DEIGN", "EDIFY"], "n": 4}}
+{"EERIE": {"guesses": ["OLATE", "SIRUP", "EERIE"], "n": 3}}
+{"EGRET": {"guesses": ["OLATE", "SEFER", "EGRET"], "n": 3}}
+{"EIGHT": {"guesses": ["OLATE", "SEFER", "EDICT", "EIGHT"], "n": 4}}
+{"EJECT": {"guesses": ["OLATE", "SEFER", "EVENT", "EJECT"], "n": 4}}
+{"EKING": {"guesses": ["OLATE", "CIDER", "EKING"], "n": 3}}
+{"ELATE": {"guesses": ["OLATE", "CAMPS", "ELATE"], "n": 3}}
+{"ELBOW": {"guesses": ["OLATE", "ELBOW"], "n": 2}}
+{"ELDER": {"guesses": ["OLATE", "FUSED", "ELDER"], "n": 3}}
+{"ELECT": {"guesses": ["OLATE", "FLEET", "ELECT"], "n": 3}}
+{"ELEGY": {"guesses": ["OLATE", "FUSED", "CLERK", "ELEGY"], "n": 4}}
+{"ELFIN": {"guesses": ["OLATE", "FUSED", "ELFIN"], "n": 3}}
+{"ELIDE": {"guesses": ["OLATE", "MIDST", "GLIDE", "ELIDE"], "n": 4}}
+{"ELITE": {"guesses": ["OLATE", "ELITE"], "n": 2}}
+{"ELOPE": {"guesses": ["OLATE", "BANGS", "CLOVE", "ELOPE"], "n": 4}}
+{"ELUDE": {"guesses": ["OLATE", "MIDST", "ELUDE"], "n": 3}}
+{"EMAIL": {"guesses": ["OLATE", "MERCY", "EMAIL"], "n": 3}}
+{"EMBED": {"guesses": ["OLATE", "CIDER", "BUFOS", "EMBED"], "n": 4}}
+{"EMBER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "EMBER"], "n": 5}}
+{"EMCEE": {"guesses": ["OLATE", "SIRUP", "ACHED", "EMCEE"], "n": 4}}
+{"EMPTY": {"guesses": ["OLATE", "TENTH", "EMPTY"], "n": 3}}
+{"ENACT": {"guesses": ["OLATE", "MERCY", "EXACT", "ENACT"], "n": 4}}
+{"ENDOW": {"guesses": ["OLATE", "RYNDS", "MARON", "ENDOW"], "n": 4}}
+{"ENEMA": {"guesses": ["OLATE", "APGAR", "BANDH", "ENEMA"], "n": 4}}
+{"ENEMY": {"guesses": ["OLATE", "CIDER", "BANGS", "ENEMY"], "n": 4}}
+{"ENJOY": {"guesses": ["OLATE", "RYNDS", "ENVOY", "ENJOY"], "n": 4}}
+{"ENNUI": {"guesses": ["OLATE", "CIDER", "EKING", "ENNUI"], "n": 4}}
+{"ENSUE": {"guesses": ["OLATE", "SIRUP", "ENSUE"], "n": 3}}
+{"ENTER": {"guesses": ["OLATE", "SEFER", "ENTER"], "n": 3}}
+{"ENTRY": {"guesses": ["OLATE", "SEFER", "INERT", "ENTRY"], "n": 4}}
+{"ENVOY": {"guesses": ["OLATE", "RYNDS", "ENVOY"], "n": 3}}
+{"EPOCH": {"guesses": ["OLATE", "RYNDS", "SAUCE", "EPOCH"], "n": 4}}
+{"EPOXY": {"guesses": ["OLATE", "RYNDS", "CARAP", "EPOXY"], "n": 4}}
+{"EQUAL": {"guesses": ["OLATE", "GENAL", "EQUAL"], "n": 3}}
+{"EQUIP": {"guesses": ["OLATE", "CIDER", "EKING", "EQUIP"], "n": 4}}
+{"ERASE": {"guesses": ["OLATE", "CRIPS", "ERASE"], "n": 3}}
+{"ERECT": {"guesses": ["OLATE", "SEFER", "ERECT"], "n": 3}}
+{"ERODE": {"guesses": ["OLATE", "CORPS", "VIFDA", "ERODE"], "n": 4}}
+{"ERROR": {"guesses": ["OLATE", "RYNDS", "WRECK", "ERROR"], "n": 4}}
+{"ERUPT": {"guesses": ["OLATE", "SEFER", "INERT", "ERUPT"], "n": 4}}
+{"ESSAY": {"guesses": ["OLATE", "APGAR", "SNEAK", "ESSAY"], "n": 4}}
+{"ESTER": {"guesses": ["OLATE", "SEFER", "ESTER"], "n": 3}}
+{"ETHER": {"guesses": ["OLATE", "SEFER", "ENTER", "ETHER"], "n": 4}}
+{"ETHIC": {"guesses": ["OLATE", "SEFER", "EDICT", "ETHIC"], "n": 4}}
+{"ETHOS": {"guesses": ["OLATE", "TOTEM", "ETHOS"], "n": 3}}
+{"ETUDE": {"guesses": ["OLATE", "CHIRP", "TENSE", "ETUDE"], "n": 4}}
+{"EVADE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "EVADE"], "n": 4}}
+{"EVENT": {"guesses": ["OLATE", "SEFER", "EVENT"], "n": 3}}
+{"EVERY": {"guesses": ["OLATE", "CIDER", "FURRS", "EVERY"], "n": 4}}
+{"EVICT": {"guesses": ["OLATE", "SEFER", "EDICT", "EVICT"], "n": 4}}
+{"EVOKE": {"guesses": ["OLATE", "CORPS", "BIOME", "EVOKE"], "n": 4}}
+{"EXACT": {"guesses": ["OLATE", "MERCY", "EXACT"], "n": 3}}
+{"EXALT": {"guesses": ["OLATE", "BENDS", "EXALT"], "n": 3}}
+{"EXCEL": {"guesses": ["OLATE", "REBEL", "WACKY", "EXCEL"], "n": 4}}
+{"EXERT": {"guesses": ["OLATE", "SEFER", "ERECT", "EXERT"], "n": 4}}
+{"EXILE": {"guesses": ["OLATE", "GILDS", "EXILE"], "n": 3}}
+{"EXIST": {"guesses": ["OLATE", "SEFER", "GUEST", "EXIST"], "n": 4}}
+{"EXPEL": {"guesses": ["OLATE", "REBEL", "WACKY", "EXPEL"], "n": 4}}
+{"EXTOL": {"guesses": ["OLATE", "MOTEL", "EXTOL"], "n": 3}}
+{"EXTRA": {"guesses": ["OLATE", "TWEET", "EXTRA"], "n": 3}}
+{"EXULT": {"guesses": ["OLATE", "MIDST", "MARON", "EXULT"], "n": 4}}
+{"EYING": {"guesses": ["OLATE", "CIDER", "EKING", "EYING"], "n": 4}}
+{"FABLE": {"guesses": ["OLATE", "BANGS", "SAUCE", "FABLE"], "n": 4}}
+{"FACET": {"guesses": ["OLATE", "TWEET", "CADET", "FACET"], "n": 4}}
+{"FAINT": {"guesses": ["OLATE", "TACIT", "PAINS", "FAINT"], "n": 4}}
+{"FAIRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "FAIRY"], "n": 4}}
+{"FAITH": {"guesses": ["OLATE", "PIRNS", "FAITH"], "n": 3}}
+{"FALSE": {"guesses": ["OLATE", "BANGS", "SALVE", "FALSE"], "n": 4}}
+{"FANCY": {"guesses": ["OLATE", "RYNDS", "AFANC", "FANCY"], "n": 4}}
+{"FANNY": {"guesses": ["OLATE", "RYNDS", "AFANC", "FANNY"], "n": 4}}
+{"FARCE": {"guesses": ["OLATE", "MURGI", "CARVE", "FARCE"], "n": 4}}
+{"FATAL": {"guesses": ["OLATE", "FAULT", "FATAL"], "n": 3}}
+{"FATTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "BALER", "FATTY"], "n": 5}}
+{"FAULT": {"guesses": ["OLATE", "FAULT"], "n": 2}}
+{"FAUNA": {"guesses": ["OLATE", "RYNDS", "AGING", "FAUNA"], "n": 4}}
+{"FAVOR": {"guesses": ["OLATE", "MARON", "SAVOR", "FAVOR"], "n": 4}}
+{"FEAST": {"guesses": ["OLATE", "MERCY", "BALER", "FEAST"], "n": 4}}
+{"FECAL": {"guesses": ["OLATE", "GENAL", "CAPED", "FECAL"], "n": 4}}
+{"FEIGN": {"guesses": ["OLATE", "CIDER", "EKING", "MARON", "FEIGN"], "n": 5}}
+{"FELLA": {"guesses": ["OLATE", "GENAL", "FELLA"], "n": 3}}
+{"FELON": {"guesses": ["OLATE", "LOWND", "MELON", "FELON"], "n": 4}}
+{"FEMME": {"guesses": ["OLATE", "SIRUP", "ACHED", "FEMME"], "n": 4}}
+{"FEMUR": {"guesses": ["OLATE", "CIDER", "FEMUR"], "n": 3}}
+{"FENCE": {"guesses": ["OLATE", "SIRUP", "ACHED", "FENCE"], "n": 4}}
+{"FERAL": {"guesses": ["OLATE", "GENAL", "CAPED", "FERAL"], "n": 4}}
+{"FERRY": {"guesses": ["OLATE", "CIDER", "FURRS", "FERRY"], "n": 4}}
+{"FETAL": {"guesses": ["OLATE", "PALMS", "FETAL"], "n": 3}}
+{"FETCH": {"guesses": ["OLATE", "SEFER", "FETCH"], "n": 3}}
+{"FETID": {"guesses": ["OLATE", "SEFER", "FETCH", "FETID"], "n": 4}}
+{"FETUS": {"guesses": ["OLATE", "SEFER", "FETUS"], "n": 3}}
+{"FEVER": {"guesses": ["OLATE", "CIDER", "SEFER", "FEVER"], "n": 4}}
+{"FEWER": {"guesses": ["OLATE", "CIDER", "SEFER", "FEVER", "FEWER"], "n": 5}}
+{"FIBER": {"guesses": ["OLATE", "CIDER", "PAINS", "FIBER"], "n": 4}}
+{"FIBRE": {"guesses": ["OLATE", "SIRUP", "RIDGE", "FIBRE"], "n": 4}}
+{"FICUS": {"guesses": ["OLATE", "PIRNS", "FICUS"], "n": 3}}
+{"FIELD": {"guesses": ["OLATE", "REBEL", "BAWDY", "FIELD"], "n": 4}}
+{"FIEND": {"guesses": ["OLATE", "CIDER", "FIEND"], "n": 3}}
+{"FIERY": {"guesses": ["OLATE", "CIDER", "FIERY"], "n": 3}}
+{"FIFTH": {"guesses": ["OLATE", "HINDS", "ABRAM", "FIFTH"], "n": 4}}
+{"FIFTY": {"guesses": ["OLATE", "HINDS", "BATIK", "FIFTY"], "n": 4}}
+{"FIGHT": {"guesses": ["OLATE", "SHIRT", "FLOWN", "FIGHT"], "n": 4}}
+{"FILER": {"guesses": ["OLATE", "REBEL", "LIVER", "FILER"], "n": 4}}
+{"FILET": {"guesses": ["OLATE", "MIDST", "FILET"], "n": 3}}
+{"FILLY": {"guesses": ["OLATE", "SILLY", "BANDH", "WILLY", "FILLY"], "n": 5}}
+{"FILMY": {"guesses": ["OLATE", "SILLY", "FILMY"], "n": 3}}
+{"FILTH": {"guesses": ["OLATE", "LUSTY", "FILTH"], "n": 3}}
+{"FINAL": {"guesses": ["OLATE", "NAILS", "ANVIL", "FINAL"], "n": 4}}
+{"FINCH": {"guesses": ["OLATE", "PIRNS", "CADDY", "FINCH"], "n": 4}}
+{"FINER": {"guesses": ["OLATE", "CIDER", "PAINS", "MINER", "FINER"], "n": 5}}
+{"FIRST": {"guesses": ["OLATE", "SHIRT", "FIRST"], "n": 3}}
+{"FISHY": {"guesses": ["OLATE", "PIRNS", "SISSY", "FISHY"], "n": 4}}
+{"FIXER": {"guesses": ["OLATE", "CIDER", "PAINS", "FIBER", "FIXER"], "n": 5}}
+{"FIZZY": {"guesses": ["OLATE", "PIRNS", "VIFDA", "FIZZY"], "n": 4}}
+{"FJORD": {"guesses": ["OLATE", "CRONY", "SWORD", "FJORD"], "n": 4}}
+{"FLACK": {"guesses": ["OLATE", "NICKS", "ABAFT", "FLACK"], "n": 4}}
+{"FLAIL": {"guesses": ["OLATE", "NICKS", "FLAIR", "FLAIL"], "n": 4}}
+{"FLAIR": {"guesses": ["OLATE", "NICKS", "FLAIR"], "n": 3}}
+{"FLAKE": {"guesses": ["OLATE", "BRING", "CAMPS", "FLAKE"], "n": 4}}
+{"FLAKY": {"guesses": ["OLATE", "NICKS", "FLAKY"], "n": 3}}
+{"FLAME": {"guesses": ["OLATE", "BRING", "CAMPS", "FLAME"], "n": 4}}
+{"FLANK": {"guesses": ["OLATE", "NICKS", "ABAFT", "FLANK"], "n": 4}}
+{"FLARE": {"guesses": ["OLATE", "BRING", "FLARE"], "n": 3}}
+{"FLASH": {"guesses": ["OLATE", "NICKS", "SLASH", "FLASH"], "n": 4}}
+{"FLASK": {"guesses": ["OLATE", "NICKS", "FLASK"], "n": 3}}
+{"FLECK": {"guesses": ["OLATE", "FUSED", "FLECK"], "n": 3}}
+{"FLEET": {"guesses": ["OLATE", "FLEET"], "n": 2}}
+{"FLESH": {"guesses": ["OLATE", "FUSED", "FLESH"], "n": 3}}
+{"FLICK": {"guesses": ["OLATE", "SNUCK", "FLICK"], "n": 3}}
+{"FLIER": {"guesses": ["OLATE", "FUSED", "FLYER", "FLIER"], "n": 4}}
+{"FLING": {"guesses": ["OLATE", "SNUCK", "BALER", "FLING"], "n": 4}}
+{"FLINT": {"guesses": ["OLATE", "FLINT"], "n": 2}}
+{"FLIRT": {"guesses": ["OLATE", "FLINT", "FLIRT"], "n": 3}}
+{"FLOAT": {"guesses": ["OLATE", "ABAFT", "FLOAT"], "n": 3}}
+{"FLOCK": {"guesses": ["OLATE", "BUFOS", "FLOWN", "FLOCK"], "n": 4}}
+{"FLOOD": {"guesses": ["OLATE", "BUFOS", "FLOOR", "FLOOD"], "n": 4}}
+{"FLOOR": {"guesses": ["OLATE", "BUFOS", "FLOOR"], "n": 3}}
+{"FLORA": {"guesses": ["OLATE", "FUNKY", "FLORA"], "n": 3}}
+{"FLOSS": {"guesses": ["OLATE", "BUFOS", "FLOSS"], "n": 3}}
+{"FLOUR": {"guesses": ["OLATE", "BUFOS", "FLOUR"], "n": 3}}
+{"FLOUT": {"guesses": ["OLATE", "CLOUT", "FLOUT"], "n": 3}}
+{"FLOWN": {"guesses": ["OLATE", "BUFOS", "FLOWN"], "n": 3}}
+{"FLUFF": {"guesses": ["OLATE", "SNUCK", "BLUFF", "FLUFF"], "n": 4}}
+{"FLUID": {"guesses": ["OLATE", "SNUCK", "BLUFF", "FLUID"], "n": 4}}
+{"FLUKE": {"guesses": ["OLATE", "MIDST", "FLUKE"], "n": 3}}
+{"FLUME": {"guesses": ["OLATE", "MIDST", "FLUME"], "n": 3}}
+{"FLUNG": {"guesses": ["OLATE", "SNUCK", "FLUNG"], "n": 3}}
+{"FLUNK": {"guesses": ["OLATE", "SNUCK", "CARAP", "FLUNK"], "n": 4}}
+{"FLUSH": {"guesses": ["OLATE", "SNUCK", "ABAFT", "FLUSH"], "n": 4}}
+{"FLUTE": {"guesses": ["OLATE", "ELITE", "FLUTE"], "n": 3}}
+{"FLYER": {"guesses": ["OLATE", "FUSED", "FLYER"], "n": 3}}
+{"FOAMY": {"guesses": ["OLATE", "CHIRP", "FOAMY"], "n": 3}}
+{"FOCAL": {"guesses": ["OLATE", "SCRAM", "FALLS", "FOCAL"], "n": 4}}
+{"FOCUS": {"guesses": ["OLATE", "CRONY", "VOUCH", "FOCUS"], "n": 4}}
+{"FOGGY": {"guesses": ["OLATE", "CRONY", "BAWDS", "FOGGY"], "n": 4}}
+{"FOIST": {"guesses": ["OLATE", "SHIRT", "MAJOR", "FOIST"], "n": 4}}
+{"FOLIO": {"guesses": ["OLATE", "GILLY", "SOLID", "FOLIO"], "n": 4}}
+{"FOLLY": {"guesses": ["OLATE", "GILLY", "FJELD", "FOLLY"], "n": 4}}
+{"FORAY": {"guesses": ["OLATE", "MARON", "FORAY"], "n": 3}}
+{"FORCE": {"guesses": ["OLATE", "CORPS", "FORCE"], "n": 3}}
+{"FORGE": {"guesses": ["OLATE", "CORPS", "GENAL", "FORGE"], "n": 4}}
+{"FORGO": {"guesses": ["OLATE", "CRONY", "FURRS", "FORGO"], "n": 4}}
+{"FORTE": {"guesses": ["OLATE", "ROUTE", "FORTE"], "n": 3}}
+{"FORTH": {"guesses": ["OLATE", "SHORN", "FAITH", "FORTH"], "n": 4}}
+{"FORTY": {"guesses": ["OLATE", "SHORN", "FORTY"], "n": 3}}
+{"FORUM": {"guesses": ["OLATE", "CRONY", "FURRS", "FORUM"], "n": 4}}
+{"FOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "BAWDS", "FOUND"], "n": 5}}
+{"FOYER": {"guesses": ["OLATE", "RYNDS", "FOYER"], "n": 3}}
+{"FRAIL": {"guesses": ["OLATE", "CRIPS", "GRAIL", "FRAIL"], "n": 4}}
+{"FRAME": {"guesses": ["OLATE", "CRIPS", "BADGE", "FRAME"], "n": 4}}
+{"FRANK": {"guesses": ["OLATE", "CHURN", "BIFID", "FRANK"], "n": 4}}
+{"FRAUD": {"guesses": ["OLATE", "CHURN", "FRAUD"], "n": 3}}
+{"FREAK": {"guesses": ["OLATE", "APGAR", "BADAM", "CAHOW", "FREAK"], "n": 5}}
+{"FREED": {"guesses": ["OLATE", "CIDER", "BANGS", "FREED"], "n": 4}}
+{"FREER": {"guesses": ["OLATE", "CIDER", "SEFER", "FREER"], "n": 4}}
+{"FRESH": {"guesses": ["OLATE", "CIDER", "FURRS", "FRESH"], "n": 4}}
+{"FRIAR": {"guesses": ["OLATE", "RYNDS", "CRUMB", "FRIAR"], "n": 4}}
+{"FRIED": {"guesses": ["OLATE", "CIDER", "DEPTH", "FRIED"], "n": 4}}
+{"FRILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "GRILL", "FRILL"], "n": 5}}
+{"FRISK": {"guesses": ["OLATE", "PIRNS", "ABASH", "FRISK"], "n": 4}}
+{"FRITZ": {"guesses": ["OLATE", "HINDS", "FRITZ"], "n": 3}}
+{"FROCK": {"guesses": ["OLATE", "CRONY", "FROCK"], "n": 3}}
+{"FROND": {"guesses": ["OLATE", "CRONY", "WRONG", "FROND"], "n": 4}}
+{"FRONT": {"guesses": ["OLATE", "SHIRT", "BANGS", "FRONT"], "n": 4}}
+{"FROST": {"guesses": ["OLATE", "SHIRT", "ROOST", "FROST"], "n": 4}}
+{"FROTH": {"guesses": ["OLATE", "SHORN", "BALER", "FROTH"], "n": 4}}
+{"FROWN": {"guesses": ["OLATE", "CRONY", "BIFID", "FROWN"], "n": 4}}
+{"FROZE": {"guesses": ["OLATE", "CORPS", "VIFDA", "FROZE"], "n": 4}}
+{"FRUIT": {"guesses": ["OLATE", "SHIRT", "FRUIT"], "n": 3}}
+{"FUDGE": {"guesses": ["OLATE", "SIRUP", "BENJI", "FUDGE"], "n": 4}}
+{"FUGUE": {"guesses": ["OLATE", "SIRUP", "FUGUE"], "n": 3}}
+{"FULLY": {"guesses": ["OLATE", "SILLY", "BADGE", "FULLY"], "n": 4}}
+{"FUNGI": {"guesses": ["OLATE", "PIRNS", "UNIFY", "FUNGI"], "n": 4}}
+{"FUNKY": {"guesses": ["OLATE", "PIRNS", "BIMAH", "FUNKY"], "n": 4}}
+{"FUNNY": {"guesses": ["OLATE", "PIRNS", "BUNNY", "FUNNY"], "n": 4}}
+{"FUROR": {"guesses": ["OLATE", "CRONY", "FURRS", "FUROR"], "n": 4}}
+{"FURRY": {"guesses": ["OLATE", "PIRNS", "CHURN", "FURRY"], "n": 4}}
+{"FUSSY": {"guesses": ["OLATE", "PIRNS", "CHASM", "FUSSY"], "n": 4}}
+{"FUZZY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "BUGGY", "FUZZY"], "n": 5}}
+{"GAFFE": {"guesses": ["OLATE", "MURGI", "GAFFE"], "n": 3}}
+{"GAILY": {"guesses": ["OLATE", "NAILS", "DAILY", "GAILY"], "n": 4}}
+{"GAMER": {"guesses": ["OLATE", "APGAR", "MATEY", "GAMER"], "n": 4}}
+{"GAMMA": {"guesses": ["OLATE", "RYNDS", "MAMMA", "GAMMA"], "n": 4}}
+{"GAMUT": {"guesses": ["OLATE", "TACIT", "DIGHT", "GAMUT"], "n": 4}}
+{"GASSY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "GASSY"], "n": 4}}
+{"GAUDY": {"guesses": ["OLATE", "RYNDS", "DUPED", "GAUDY"], "n": 4}}
+{"GAUGE": {"guesses": ["OLATE", "MURGI", "GAUGE"], "n": 3}}
+{"GAUNT": {"guesses": ["OLATE", "TACIT", "DIGHT", "GAMUT", "GAUNT"], "n": 5}}
+{"GAUZE": {"guesses": ["OLATE", "MURGI", "VAGUE", "GAUZE"], "n": 4}}
+{"GAVEL": {"guesses": ["OLATE", "GENAL", "GAVEL"], "n": 3}}
+{"GAWKY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "WACKY", "GAWKY"], "n": 5}}
+{"GAYER": {"guesses": ["OLATE", "APGAR", "MATEY", "GAYER"], "n": 4}}
+{"GAYLY": {"guesses": ["OLATE", "NAILS", "BALDY", "GAYLY"], "n": 4}}
+{"GAZER": {"guesses": ["OLATE", "APGAR", "MATEY", "GAZER"], "n": 4}}
+{"GECKO": {"guesses": ["OLATE", "RYNDS", "SAUCE", "GECKO"], "n": 4}}
+{"GEEKY": {"guesses": ["OLATE", "CIDER", "BANGS", "GEEKY"], "n": 4}}
+{"GEESE": {"guesses": ["OLATE", "SIRUP", "DENSE", "GEESE"], "n": 4}}
+{"GENIE": {"guesses": ["OLATE", "SIRUP", "CHIDE", "GENIE"], "n": 4}}
+{"GENRE": {"guesses": ["OLATE", "SIRUP", "RHYME", "GENRE"], "n": 4}}
+{"GHOST": {"guesses": ["OLATE", "SHIRT", "GHOST"], "n": 3}}
+{"GHOUL": {"guesses": ["OLATE", "GILLY", "GROWL", "GHOUL"], "n": 4}}
+{"GIANT": {"guesses": ["OLATE", "FRISK", "GIANT"], "n": 3}}
+{"GIDDY": {"guesses": ["OLATE", "PIRNS", "VIFDA", "BIDDY", "GIDDY"], "n": 5}}
+{"GIPSY": {"guesses": ["OLATE", "PIRNS", "WISPY", "GIPSY"], "n": 4}}
+{"GIRLY": {"guesses": ["OLATE", "SILLY", "DIMLY", "GIRLY"], "n": 4}}
+{"GIRTH": {"guesses": ["OLATE", "HINDS", "ABRAM", "GIRTH"], "n": 4}}
+{"GIVEN": {"guesses": ["OLATE", "CIDER", "PAGAN", "GIVEN"], "n": 4}}
+{"GIVER": {"guesses": ["OLATE", "CIDER", "PAINS", "FIBER", "PAGAN", "GIVER"], "n": 6}}
+{"GLADE": {"guesses": ["OLATE", "BRING", "AAHED", "GLADE"], "n": 4}}
+{"GLAND": {"guesses": ["OLATE", "NICKS", "GLAND"], "n": 3}}
+{"GLARE": {"guesses": ["OLATE", "BRING", "GLARE"], "n": 3}}
+{"GLASS": {"guesses": ["OLATE", "NICKS", "GLASS"], "n": 3}}
+{"GLAZE": {"guesses": ["OLATE", "BRING", "AAHED", "GLAZE"], "n": 4}}
+{"GLEAM": {"guesses": ["OLATE", "KRENG", "GLEAM"], "n": 3}}
+{"GLEAN": {"guesses": ["OLATE", "KRENG", "GLEAN"], "n": 3}}
+{"GLIDE": {"guesses": ["OLATE", "MIDST", "GLIDE"], "n": 3}}
+{"GLINT": {"guesses": ["OLATE", "FLINT", "GLINT"], "n": 3}}
+{"GLOAT": {"guesses": ["OLATE", "ABAFT", "GLOAT"], "n": 3}}
+{"GLOBE": {"guesses": ["OLATE", "BANGS", "GLOBE"], "n": 3}}
+{"GLOOM": {"guesses": ["OLATE", "BUFOS", "GLOOM"], "n": 3}}
+{"GLORY": {"guesses": ["OLATE", "BUFOS", "CLOWN", "GLORY"], "n": 4}}
+{"GLOSS": {"guesses": ["OLATE", "BUFOS", "GLOSS"], "n": 3}}
+{"GLOVE": {"guesses": ["OLATE", "BANGS", "GLOVE"], "n": 3}}
+{"GLYPH": {"guesses": ["OLATE", "SNUCK", "MARON", "GLYPH"], "n": 4}}
+{"GNASH": {"guesses": ["OLATE", "CHURN", "GNASH"], "n": 3}}
+{"GNOME": {"guesses": ["OLATE", "CORPS", "BIOME", "GNOME"], "n": 4}}
+{"GODLY": {"guesses": ["OLATE", "GILLY", "GODLY"], "n": 3}}
+{"GOING": {"guesses": ["OLATE", "CRONY", "BUMPH", "GOING"], "n": 4}}
+{"GOLEM": {"guesses": ["OLATE", "LOWND", "GOLEM"], "n": 3}}
+{"GOLLY": {"guesses": ["OLATE", "GILLY", "GOLLY"], "n": 3}}
+{"GONAD": {"guesses": ["OLATE", "MARON", "AGONY", "GONAD"], "n": 4}}
+{"GONER": {"guesses": ["OLATE", "RYNDS", "GONER"], "n": 3}}
+{"GOODY": {"guesses": ["OLATE", "CRONY", "BAWDS", "GOODY"], "n": 4}}
+{"GOOEY": {"guesses": ["OLATE", "RYNDS", "CARAP", "GOOEY"], "n": 4}}
+{"GOOFY": {"guesses": ["OLATE", "CRONY", "BAWDS", "GOOFY"], "n": 4}}
+{"GOOSE": {"guesses": ["OLATE", "CORPS", "AMONG", "GOOSE"], "n": 4}}
+{"GORGE": {"guesses": ["OLATE", "CORPS", "GENAL", "GORGE"], "n": 4}}
+{"GOUGE": {"guesses": ["OLATE", "CORPS", "VOGUE", "GOUGE"], "n": 4}}
+{"GOURD": {"guesses": ["OLATE", "CRONY", "FURRS", "GOURD"], "n": 4}}
+{"GRACE": {"guesses": ["OLATE", "CRIPS", "GRACE"], "n": 3}}
+{"GRADE": {"guesses": ["OLATE", "CRIPS", "BADGE", "GRADE"], "n": 4}}
+{"GRAFT": {"guesses": ["OLATE", "FRISK", "BADGE", "GRAFT"], "n": 4}}
+{"GRAIL": {"guesses": ["OLATE", "CRIPS", "GRAIL"], "n": 3}}
+{"GRAIN": {"guesses": ["OLATE", "CHURN", "BAWDS", "GRAIN"], "n": 4}}
+{"GRAND": {"guesses": ["OLATE", "CHURN", "BIFID", "GRAND"], "n": 4}}
+{"GRANT": {"guesses": ["OLATE", "FRISK", "TRACT", "GRANT"], "n": 4}}
+{"GRAPE": {"guesses": ["OLATE", "CRIPS", "GRAPE"], "n": 3}}
+{"GRAPH": {"guesses": ["OLATE", "CHURN", "GRAPH"], "n": 3}}
+{"GRASP": {"guesses": ["OLATE", "CHURN", "BANGS", "GRASP"], "n": 4}}
+{"GRASS": {"guesses": ["OLATE", "CHURN", "BANGS", "GRASS"], "n": 4}}
+{"GRATE": {"guesses": ["OLATE", "STRIG", "GRATE"], "n": 3}}
+{"GRAVE": {"guesses": ["OLATE", "CRIPS", "BADGE", "GRAZE", "GRAVE"], "n": 5}}
+{"GRAVY": {"guesses": ["OLATE", "CHURN", "BANGS", "GRAVY"], "n": 4}}
+{"GRAZE": {"guesses": ["OLATE", "CRIPS", "BADGE", "GRAZE"], "n": 4}}
+{"GREAT": {"guesses": ["OLATE", "TWEET", "CARAP", "GREAT"], "n": 4}}
+{"GREED": {"guesses": ["OLATE", "CIDER", "BANGS", "GREED"], "n": 4}}
+{"GREEN": {"guesses": ["OLATE", "CIDER", "PAGAN", "GREEN"], "n": 4}}
+{"GREET": {"guesses": ["OLATE", "SEFER", "EGRET", "GREET"], "n": 4}}
+{"GRIEF": {"guesses": ["OLATE", "CIDER", "BRIEF", "GRIEF"], "n": 4}}
+{"GRILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "GRILL"], "n": 4}}
+{"GRIME": {"guesses": ["OLATE", "SIRUP", "BANDH", "GRIME"], "n": 4}}
+{"GRIMY": {"guesses": ["OLATE", "PIRNS", "CRICK", "GRIMY"], "n": 4}}
+{"GRIND": {"guesses": ["OLATE", "PIRNS", "BODGY", "GRIND"], "n": 4}}
+{"GRIPE": {"guesses": ["OLATE", "SIRUP", "CADGE", "GRIPE"], "n": 4}}
+{"GROAN": {"guesses": ["OLATE", "MARON", "ADORN", "GROAN"], "n": 4}}
+{"GROIN": {"guesses": ["OLATE", "CRONY", "BIFID", "GROIN"], "n": 4}}
+{"GROOM": {"guesses": ["OLATE", "CRONY", "DUMBS", "GROOM"], "n": 4}}
+{"GROPE": {"guesses": ["OLATE", "CORPS", "GROPE"], "n": 3}}
+{"GROSS": {"guesses": ["OLATE", "CRONY", "DUMBS", "GROSS"], "n": 4}}
+{"GROUP": {"guesses": ["OLATE", "CRONY", "DUMBS", "GROUP"], "n": 4}}
+{"GROUT": {"guesses": ["OLATE", "SHIRT", "BANGS", "GROUT"], "n": 4}}
+{"GROVE": {"guesses": ["OLATE", "CORPS", "VIFDA", "GROVE"], "n": 4}}
+{"GROWL": {"guesses": ["OLATE", "GILLY", "GROWL"], "n": 3}}
+{"GROWN": {"guesses": ["OLATE", "CRONY", "BIFID", "GROWN"], "n": 4}}
+{"GRUEL": {"guesses": ["OLATE", "REBEL", "GRUEL"], "n": 3}}
+{"GRUFF": {"guesses": ["OLATE", "PIRNS", "CRUMB", "GRUFF"], "n": 4}}
+{"GRUNT": {"guesses": ["OLATE", "SHIRT", "DERBY", "GRUNT"], "n": 4}}
+{"GUARD": {"guesses": ["OLATE", "CHURN", "GUARD"], "n": 3}}
+{"GUAVA": {"guesses": ["OLATE", "CHURN", "QUASI", "GUAVA"], "n": 4}}
+{"GUESS": {"guesses": ["OLATE", "CIDER", "BANGS", "GUESS"], "n": 4}}
+{"GUEST": {"guesses": ["OLATE", "SEFER", "GUEST"], "n": 3}}
+{"GUIDE": {"guesses": ["OLATE", "SIRUP", "JUICE", "GUIDE"], "n": 4}}
+{"GUILD": {"guesses": ["OLATE", "SILLY", "BUILD", "GUILD"], "n": 4}}
+{"GUILE": {"guesses": ["OLATE", "GILDS", "GUILE"], "n": 3}}
+{"GUILT": {"guesses": ["OLATE", "GUILT"], "n": 2}}
+{"GUISE": {"guesses": ["OLATE", "SIRUP", "GUISE"], "n": 3}}
+{"GULCH": {"guesses": ["OLATE", "SILLY", "MULCH", "GULCH"], "n": 4}}
+{"GULLY": {"guesses": ["OLATE", "SILLY", "BADGE", "GULLY"], "n": 4}}
+{"GUMBO": {"guesses": ["OLATE", "CRONY", "JUMBO", "GUMBO"], "n": 4}}
+{"GUMMY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "GUMMY"], "n": 4}}
+{"GUPPY": {"guesses": ["OLATE", "PIRNS", "JUMPY", "GUPPY"], "n": 4}}
+{"GUSTO": {"guesses": ["OLATE", "SHORN", "GUSTO"], "n": 3}}
+{"GUSTY": {"guesses": ["OLATE", "HINDS", "MARON", "GUSTY"], "n": 4}}
+{"GYPSY": {"guesses": ["OLATE", "PIRNS", "GYPSY"], "n": 3}}
+{"HABIT": {"guesses": ["OLATE", "TACIT", "HABIT"], "n": 3}}
+{"HAIRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "HAIRY"], "n": 4}}
+{"HALVE": {"guesses": ["OLATE", "BANGS", "MULCH", "HALVE"], "n": 4}}
+{"HANDY": {"guesses": ["OLATE", "RYNDS", "CADDY", "HANDY"], "n": 4}}
+{"HAPPY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "HAPPY"], "n": 4}}
+{"HARDY": {"guesses": ["OLATE", "RYNDS", "HARDY"], "n": 3}}
+{"HAREM": {"guesses": ["OLATE", "APGAR", "RAVEN", "HAREM"], "n": 4}}
+{"HARPY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "HARPY"], "n": 4}}
+{"HARRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "HARRY"], "n": 4}}
+{"HARSH": {"guesses": ["OLATE", "RYNDS", "SCRAM", "HARSH"], "n": 4}}
+{"HASTE": {"guesses": ["OLATE", "BUCHU", "HASTE"], "n": 3}}
+{"HASTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "HASTY"], "n": 4}}
+{"HATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "BAWDS", "HATCH"], "n": 5}}
+{"HATER": {"guesses": ["OLATE", "TWEET", "CARAP", "HATER"], "n": 4}}
+{"HAUNT": {"guesses": ["OLATE", "TACIT", "DIGHT", "HAUNT"], "n": 4}}
+{"HAUTE": {"guesses": ["OLATE", "BUCHU", "HAUTE"], "n": 3}}
+{"HAVEN": {"guesses": ["OLATE", "APGAR", "BANDH", "HAVEN"], "n": 4}}
+{"HAVOC": {"guesses": ["OLATE", "MARON", "BAYOU", "HAVOC"], "n": 4}}
+{"HAZEL": {"guesses": ["OLATE", "GENAL", "BACHS", "HAZEL"], "n": 4}}
+{"HEADY": {"guesses": ["OLATE", "DERBY", "HEADY"], "n": 3}}
+{"HEARD": {"guesses": ["OLATE", "DERBY", "HEARD"], "n": 3}}
+{"HEART": {"guesses": ["OLATE", "MERCY", "HEART"], "n": 3}}
+{"HEATH": {"guesses": ["OLATE", "DEATH", "HEATH"], "n": 3}}
+{"HEAVE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "HEAVE"], "n": 4}}
+{"HEAVY": {"guesses": ["OLATE", "DERBY", "HEAVY"], "n": 3}}
+{"HEDGE": {"guesses": ["OLATE", "SIRUP", "ACHED", "HEDGE"], "n": 4}}
+{"HEFTY": {"guesses": ["OLATE", "TENTH", "HEFTY"], "n": 3}}
+{"HEIST": {"guesses": ["OLATE", "SEFER", "HEIST"], "n": 3}}
+{"HELIX": {"guesses": ["OLATE", "REBEL", "WELCH", "HELIX"], "n": 4}}
+{"HELLO": {"guesses": ["OLATE", "LOWND", "HELLO"], "n": 3}}
+{"HENCE": {"guesses": ["OLATE", "SIRUP", "ACHED", "HENCE"], "n": 4}}
+{"HERON": {"guesses": ["OLATE", "RYNDS", "HERON"], "n": 3}}
+{"HILLY": {"guesses": ["OLATE", "SILLY", "BANDH", "HILLY"], "n": 4}}
+{"HINGE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "HINGE"], "n": 4}}
+{"HIPPO": {"guesses": ["OLATE", "CRONY", "JUMBO", "HIPPO"], "n": 4}}
+{"HIPPY": {"guesses": ["OLATE", "PIRNS", "HIPPY"], "n": 3}}
+{"HITCH": {"guesses": ["OLATE", "SHIRT", "DEPTH", "BAWDS", "HITCH"], "n": 5}}
+{"HOARD": {"guesses": ["OLATE", "CHIRP", "HOARD"], "n": 3}}
+{"HOBBY": {"guesses": ["OLATE", "CRONY", "BAWDS", "HOBBY"], "n": 4}}
+{"HOIST": {"guesses": ["OLATE", "SHIRT", "HOIST"], "n": 3}}
+{"HOLLY": {"guesses": ["OLATE", "GILLY", "FJELD", "HOLLY"], "n": 4}}
+{"HOMER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MOVER", "HOMER"], "n": 5}}
+{"HONEY": {"guesses": ["OLATE", "RYNDS", "BANDH", "HONEY"], "n": 4}}
+{"HONOR": {"guesses": ["OLATE", "CRONY", "BIDON", "HONOR"], "n": 4}}
+{"HORDE": {"guesses": ["OLATE", "CORPS", "GENAL", "HORDE"], "n": 4}}
+{"HORNY": {"guesses": ["OLATE", "CRONY", "HORNY"], "n": 3}}
+{"HORSE": {"guesses": ["OLATE", "CORPS", "HORSE"], "n": 3}}
+{"HOTEL": {"guesses": ["OLATE", "MOTEL", "HOTEL"], "n": 3}}
+{"HOTLY": {"guesses": ["OLATE", "MOULT", "HOTLY"], "n": 3}}
+{"HOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "HOUND"], "n": 4}}
+{"HOUSE": {"guesses": ["OLATE", "CORPS", "AMONG", "HOUSE"], "n": 4}}
+{"HOVEL": {"guesses": ["OLATE", "LOWND", "GOLEM", "HOVEL"], "n": 4}}
+{"HOVER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MOVER", "HOVER"], "n": 5}}
+{"HOWDY": {"guesses": ["OLATE", "CRONY", "BAWDS", "HOWDY"], "n": 4}}
+{"HUMAN": {"guesses": ["OLATE", "RYNDS", "AGING", "HUMAN"], "n": 4}}
+{"HUMID": {"guesses": ["OLATE", "PIRNS", "CHICK", "HUMID"], "n": 4}}
+{"HUMOR": {"guesses": ["OLATE", "CRONY", "FURRS", "HUMOR"], "n": 4}}
+{"HUMPH": {"guesses": ["OLATE", "PIRNS", "JUMPY", "HUMPH"], "n": 4}}
+{"HUMUS": {"guesses": ["OLATE", "PIRNS", "MUCUS", "HUMUS"], "n": 4}}
+{"HUNCH": {"guesses": ["OLATE", "PIRNS", "BIMAH", "HUNCH"], "n": 4}}
+{"HUNKY": {"guesses": ["OLATE", "PIRNS", "BIMAH", "HUNKY"], "n": 4}}
+{"HURRY": {"guesses": ["OLATE", "PIRNS", "CHURN", "HURRY"], "n": 4}}
+{"HUSKY": {"guesses": ["OLATE", "PIRNS", "CHASM", "HUSKY"], "n": 4}}
+{"HUSSY": {"guesses": ["OLATE", "PIRNS", "CHASM", "HUSSY"], "n": 4}}
+{"HUTCH": {"guesses": ["OLATE", "SHIRT", "BALDY", "HUTCH"], "n": 4}}
+{"HYDRO": {"guesses": ["OLATE", "CRONY", "HYDRO"], "n": 3}}
+{"HYENA": {"guesses": ["OLATE", "APGAR", "BANDH", "HYENA"], "n": 4}}
+{"HYMEN": {"guesses": ["OLATE", "CIDER", "BUMPH", "HYMEN"], "n": 4}}
+{"HYPER": {"guesses": ["OLATE", "CIDER", "SEFER", "HYPER"], "n": 4}}
+{"ICILY": {"guesses": ["OLATE", "SILLY", "IMPLY", "ICILY"], "n": 4}}
+{"ICING": {"guesses": ["OLATE", "PIRNS", "DYING", "ICING"], "n": 4}}
+{"IDEAL": {"guesses": ["OLATE", "GENAL", "EQUAL", "IDEAL"], "n": 4}}
+{"IDIOM": {"guesses": ["OLATE", "CRONY", "JUMBO", "IDIOM"], "n": 4}}
+{"IDIOT": {"guesses": ["OLATE", "SHIRT", "JOINT", "IDIOT"], "n": 4}}
+{"IDLER": {"guesses": ["OLATE", "REBEL", "LIVER", "IDLER"], "n": 4}}
+{"IDYLL": {"guesses": ["OLATE", "SILLY", "IDYLL"], "n": 3}}
+{"IGLOO": {"guesses": ["OLATE", "GILLY", "IGLOO"], "n": 3}}
+{"ILIAC": {"guesses": ["OLATE", "AALII", "ILIAC"], "n": 3}}
+{"IMAGE": {"guesses": ["OLATE", "CRIPS", "INANE", "IMAGE"], "n": 4}}
+{"IMBUE": {"guesses": ["OLATE", "SIRUP", "IMBUE"], "n": 3}}
+{"IMPEL": {"guesses": ["OLATE", "REBEL", "CAMPS", "IMPEL"], "n": 4}}
+{"IMPLY": {"guesses": ["OLATE", "SILLY", "IMPLY"], "n": 3}}
+{"INANE": {"guesses": ["OLATE", "CRIPS", "INANE"], "n": 3}}
+{"INBOX": {"guesses": ["OLATE", "CRONY", "BINGO", "INBOX"], "n": 4}}
+{"INCUR": {"guesses": ["OLATE", "PIRNS", "INCUR"], "n": 3}}
+{"INDEX": {"guesses": ["OLATE", "CIDER", "INDEX"], "n": 3}}
+{"INEPT": {"guesses": ["OLATE", "SEFER", "EDICT", "INEPT"], "n": 4}}
+{"INERT": {"guesses": ["OLATE", "SEFER", "INERT"], "n": 3}}
+{"INFER": {"guesses": ["OLATE", "CIDER", "INNER", "INFER"], "n": 4}}
+{"INGOT": {"guesses": ["OLATE", "SHIRT", "BIGOT", "INGOT"], "n": 4}}
+{"INLAY": {"guesses": ["OLATE", "NAILS", "ANVIL", "INLAY"], "n": 4}}
+{"INLET": {"guesses": ["OLATE", "MIDST", "INLET"], "n": 3}}
+{"INNER": {"guesses": ["OLATE", "CIDER", "INNER"], "n": 3}}
+{"INPUT": {"guesses": ["OLATE", "SHIRT", "UNFIT", "INPUT"], "n": 4}}
+{"INTER": {"guesses": ["OLATE", "SEFER", "BRING", "INTER"], "n": 4}}
+{"INTRO": {"guesses": ["OLATE", "SHIRT", "INTRO"], "n": 3}}
+{"IONIC": {"guesses": ["OLATE", "CRONY", "SCION", "IONIC"], "n": 4}}
+{"IRATE": {"guesses": ["OLATE", "STRIG", "IRATE"], "n": 3}}
+{"IRONY": {"guesses": ["OLATE", "CRONY", "IRONY"], "n": 3}}
+{"ISLET": {"guesses": ["OLATE", "MIDST", "ISLET"], "n": 3}}
+{"ISSUE": {"guesses": ["OLATE", "SIRUP", "ISSUE"], "n": 3}}
+{"ITCHY": {"guesses": ["OLATE", "SHIRT", "DEPTH", "ITCHY"], "n": 4}}
+{"IVORY": {"guesses": ["OLATE", "CRONY", "ROOMY", "IVORY"], "n": 4}}
+{"JAUNT": {"guesses": ["OLATE", "TACIT", "DIGHT", "JAUNT"], "n": 4}}
+{"JAZZY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "MAMMY", "JAZZY"], "n": 5}}
+{"JELLY": {"guesses": ["OLATE", "REBEL", "WELCH", "JELLY"], "n": 4}}
+{"JERKY": {"guesses": ["OLATE", "CIDER", "FURRS", "JERKY"], "n": 4}}
+{"JETTY": {"guesses": ["OLATE", "TENTH", "PETTY", "JETTY"], "n": 4}}
+{"JEWEL": {"guesses": ["OLATE", "REBEL", "LEVEL", "JEWEL"], "n": 4}}
+{"JIFFY": {"guesses": ["OLATE", "PIRNS", "VIFDA", "JIFFY"], "n": 4}}
+{"JOINT": {"guesses": ["OLATE", "SHIRT", "JOINT"], "n": 3}}
+{"JOIST": {"guesses": ["OLATE", "SHIRT", "MAJOR", "JOIST"], "n": 4}}
+{"JOKER": {"guesses": ["OLATE", "RYNDS", "WRECK", "POKER", "JOKER"], "n": 5}}
+{"JOLLY": {"guesses": ["OLATE", "GILLY", "FJELD", "JOLLY"], "n": 4}}
+{"JOUST": {"guesses": ["OLATE", "SHIRT", "BALER", "JOUST"], "n": 4}}
+{"JUDGE": {"guesses": ["OLATE", "SIRUP", "BENJI", "JUDGE"], "n": 4}}
+{"JUICE": {"guesses": ["OLATE", "SIRUP", "JUICE"], "n": 3}}
+{"JUICY": {"guesses": ["OLATE", "PIRNS", "CHICK", "JUICY"], "n": 4}}
+{"JUMBO": {"guesses": ["OLATE", "CRONY", "JUMBO"], "n": 3}}
+{"JUMPY": {"guesses": ["OLATE", "PIRNS", "JUMPY"], "n": 3}}
+{"JUNTA": {"guesses": ["OLATE", "PIRNS", "JUNTA"], "n": 3}}
+{"JUNTO": {"guesses": ["OLATE", "SHORN", "SAUCE", "JUNTO"], "n": 4}}
+{"JUROR": {"guesses": ["OLATE", "CRONY", "FURRS", "JUROR"], "n": 4}}
+{"KAPPA": {"guesses": ["OLATE", "RYNDS", "MAMMA", "KAPPA"], "n": 4}}
+{"KARMA": {"guesses": ["OLATE", "RYNDS", "CRUMB", "KARMA"], "n": 4}}
+{"KAYAK": {"guesses": ["OLATE", "RYNDS", "BEKAH", "KAYAK"], "n": 4}}
+{"KEBAB": {"guesses": ["OLATE", "APGAR", "SNEAK", "KEBAB"], "n": 4}}
+{"KHAKI": {"guesses": ["OLATE", "CHURN", "SHAKY", "KHAKI"], "n": 4}}
+{"KINKY": {"guesses": ["OLATE", "PIRNS", "CADDY", "KINKY"], "n": 4}}
+{"KIOSK": {"guesses": ["OLATE", "CRONY", "SPOOF", "KIOSK"], "n": 4}}
+{"KITTY": {"guesses": ["OLATE", "HINDS", "BATIK", "KITTY"], "n": 4}}
+{"KNACK": {"guesses": ["OLATE", "CHURN", "KNACK"], "n": 3}}
+{"KNAVE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "KNAVE"], "n": 4}}
+{"KNEAD": {"guesses": ["OLATE", "APGAR", "SNEAK", "KNEAD"], "n": 4}}
+{"KNEED": {"guesses": ["OLATE", "CIDER", "BUFOS", "KNEED"], "n": 4}}
+{"KNEEL": {"guesses": ["OLATE", "REBEL", "WACKY", "KNEEL"], "n": 4}}
+{"KNELT": {"guesses": ["OLATE", "MIDST", "MARON", "KNELT"], "n": 4}}
+{"KNIFE": {"guesses": ["OLATE", "SIRUP", "CHIDE", "KNIFE"], "n": 4}}
+{"KNOCK": {"guesses": ["OLATE", "CRONY", "KNOCK"], "n": 3}}
+{"KNOLL": {"guesses": ["OLATE", "GILLY", "KNOLL"], "n": 3}}
+{"KNOWN": {"guesses": ["OLATE", "CRONY", "SPOON", "KNOWN"], "n": 4}}
+{"KOALA": {"guesses": ["OLATE", "KOALA"], "n": 2}}
+{"KRILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "KRILL"], "n": 4}}
+{"LABEL": {"guesses": ["OLATE", "GENAL", "BACHS", "LABEL"], "n": 4}}
+{"LABOR": {"guesses": ["OLATE", "SCRAM", "VALOR", "LABOR"], "n": 4}}
+{"LADEN": {"guesses": ["OLATE", "GENAL", "LADEN"], "n": 3}}
+{"LADLE": {"guesses": ["OLATE", "BANGS", "MULCH", "LADLE"], "n": 4}}
+{"LAGER": {"guesses": ["OLATE", "GENAL", "LAGER"], "n": 3}}
+{"LANCE": {"guesses": ["OLATE", "BANGS", "LANCE"], "n": 3}}
+{"LANKY": {"guesses": ["OLATE", "NAILS", "CANAL", "LANKY"], "n": 4}}
+{"LAPEL": {"guesses": ["OLATE", "GENAL", "BACHS", "LAPEL"], "n": 4}}
+{"LAPSE": {"guesses": ["OLATE", "BANGS", "SALVE", "LAPSE"], "n": 4}}
+{"LARGE": {"guesses": ["OLATE", "BANGS", "LARGE"], "n": 3}}
+{"LARVA": {"guesses": ["OLATE", "NAILS", "RALPH", "LARVA"], "n": 4}}
+{"LASSO": {"guesses": ["OLATE", "SCRAM", "LASSO"], "n": 3}}
+{"LATCH": {"guesses": ["OLATE", "FAULT", "MARON", "LATCH"], "n": 4}}
+{"LATER": {"guesses": ["OLATE", "PALMS", "LATER"], "n": 3}}
+{"LATHE": {"guesses": ["OLATE", "TABLE", "LATHE"], "n": 3}}
+{"LATTE": {"guesses": ["OLATE", "LATTE"], "n": 2}}
+{"LAUGH": {"guesses": ["OLATE", "NAILS", "RALPH", "LAUGH"], "n": 4}}
+{"LAYER": {"guesses": ["OLATE", "GENAL", "BALER", "LAYER"], "n": 4}}
+{"LEACH": {"guesses": ["OLATE", "MERCY", "LEACH"], "n": 3}}
+{"LEAFY": {"guesses": ["OLATE", "MERCY", "LEAKY", "LEAFY"], "n": 4}}
+{"LEAKY": {"guesses": ["OLATE", "MERCY", "LEAKY"], "n": 3}}
+{"LEANT": {"guesses": ["OLATE", "BENDS", "LEANT"], "n": 3}}
+{"LEAPT": {"guesses": ["OLATE", "BENDS", "LEAPT"], "n": 3}}
+{"LEARN": {"guesses": ["OLATE", "MERCY", "PEARL", "LEARN"], "n": 4}}
+{"LEASE": {"guesses": ["OLATE", "SCALE", "LEASE"], "n": 3}}
+{"LEASH": {"guesses": ["OLATE", "MERCY", "LEASH"], "n": 3}}
+{"LEAST": {"guesses": ["OLATE", "BENDS", "LEAST"], "n": 3}}
+{"LEAVE": {"guesses": ["OLATE", "SCALE", "LEAVE"], "n": 3}}
+{"LEDGE": {"guesses": ["OLATE", "GILDS", "LEDGE"], "n": 3}}
+{"LEECH": {"guesses": ["OLATE", "REBEL", "LEECH"], "n": 3}}
+{"LEERY": {"guesses": ["OLATE", "REBEL", "LEERY"], "n": 3}}
+{"LEFTY": {"guesses": ["OLATE", "LEFTY"], "n": 2}}
+{"LEGAL": {"guesses": ["OLATE", "GENAL", "LEGAL"], "n": 3}}
+{"LEGGY": {"guesses": ["OLATE", "REBEL", "WELCH", "LEGGY"], "n": 4}}
+{"LEMON": {"guesses": ["OLATE", "LOWND", "LEMON"], "n": 3}}
+{"LEMUR": {"guesses": ["OLATE", "REBEL", "LEMUR"], "n": 3}}
+{"LEPER": {"guesses": ["OLATE", "REBEL", "LEVER", "LEPER"], "n": 4}}
+{"LEVEL": {"guesses": ["OLATE", "REBEL", "LEVEL"], "n": 3}}
+{"LEVER": {"guesses": ["OLATE", "REBEL", "LEVER"], "n": 3}}
+{"LIBEL": {"guesses": ["OLATE", "REBEL", "LIBEL"], "n": 3}}
+{"LIEGE": {"guesses": ["OLATE", "GILDS", "LIEGE"], "n": 3}}
+{"LIGHT": {"guesses": ["OLATE", "GUILT", "LIGHT"], "n": 3}}
+{"LIKEN": {"guesses": ["OLATE", "REBEL", "LIKEN"], "n": 3}}
+{"LILAC": {"guesses": ["OLATE", "NAILS", "RIVAL", "LILAC"], "n": 4}}
+{"LIMBO": {"guesses": ["OLATE", "GILLY", "LIMBO"], "n": 3}}
+{"LIMIT": {"guesses": ["OLATE", "GUILT", "SPLIT", "LIMIT"], "n": 4}}
+{"LINEN": {"guesses": ["OLATE", "REBEL", "LIKEN", "LINEN"], "n": 4}}
+{"LINER": {"guesses": ["OLATE", "REBEL", "LIVER", "LINER"], "n": 4}}
+{"LINGO": {"guesses": ["OLATE", "GILLY", "LINGO"], "n": 3}}
+{"LIPID": {"guesses": ["OLATE", "SILLY", "VIGIL", "LIPID"], "n": 4}}
+{"LITHE": {"guesses": ["OLATE", "TITLE", "LITHE"], "n": 3}}
+{"LIVER": {"guesses": ["OLATE", "REBEL", "LIVER"], "n": 3}}
+{"LIVID": {"guesses": ["OLATE", "SILLY", "VIGIL", "LIVID"], "n": 4}}
+{"LLAMA": {"guesses": ["OLATE", "NICKS", "ALARM", "LLAMA"], "n": 4}}
+{"LOAMY": {"guesses": ["OLATE", "KOALA", "LOAMY"], "n": 3}}
+{"LOATH": {"guesses": ["OLATE", "LOATH"], "n": 2}}
+{"LOBBY": {"guesses": ["OLATE", "GILLY", "ABOUT", "LOBBY"], "n": 4}}
+{"LOCAL": {"guesses": ["OLATE", "SCRAM", "FALLS", "LOCAL"], "n": 4}}
+{"LOCUS": {"guesses": ["OLATE", "GILLY", "SPOOL", "LOCUS"], "n": 4}}
+{"LODGE": {"guesses": ["OLATE", "LOUSE", "LODGE"], "n": 3}}
+{"LOFTY": {"guesses": ["OLATE", "LOFTY"], "n": 2}}
+{"LOGIC": {"guesses": ["OLATE", "GILLY", "LOGIC"], "n": 3}}
+{"LOGIN": {"guesses": ["OLATE", "GILLY", "LOGIC", "LOGIN"], "n": 4}}
+{"LOOPY": {"guesses": ["OLATE", "GILLY", "ABOUT", "LOOPY"], "n": 4}}
+{"LOOSE": {"guesses": ["OLATE", "LOUSE", "LOOSE"], "n": 3}}
+{"LORRY": {"guesses": ["OLATE", "GILLY", "ABOUT", "LORRY"], "n": 4}}
+{"LOSER": {"guesses": ["OLATE", "LOWND", "LOVER", "LOSER"], "n": 4}}
+{"LOUSE": {"guesses": ["OLATE", "LOUSE"], "n": 2}}
+{"LOUSY": {"guesses": ["OLATE", "GILLY", "ABOUT", "LOUSY"], "n": 4}}
+{"LOVER": {"guesses": ["OLATE", "LOWND", "LOVER"], "n": 3}}
+{"LOWER": {"guesses": ["OLATE", "LOWND", "LOWER"], "n": 3}}
+{"LOWLY": {"guesses": ["OLATE", "GILLY", "LOWLY"], "n": 3}}
+{"LOYAL": {"guesses": ["OLATE", "SCRAM", "MARON", "LOYAL"], "n": 4}}
+{"LUCID": {"guesses": ["OLATE", "SILLY", "LURID", "LUCID"], "n": 4}}
+{"LUCKY": {"guesses": ["OLATE", "SILLY", "LUMPY", "LUCKY"], "n": 4}}
+{"LUMEN": {"guesses": ["OLATE", "REBEL", "LIKEN", "LUMEN"], "n": 4}}
+{"LUMPY": {"guesses": ["OLATE", "SILLY", "LUMPY"], "n": 3}}
+{"LUNAR": {"guesses": ["OLATE", "NAILS", "LUNAR"], "n": 3}}
+{"LUNCH": {"guesses": ["OLATE", "SILLY", "LURCH", "LUNCH"], "n": 4}}
+{"LUNGE": {"guesses": ["OLATE", "GILDS", "LUNGE"], "n": 3}}
+{"LUPUS": {"guesses": ["OLATE", "SILLY", "LUPUS"], "n": 3}}
+{"LURCH": {"guesses": ["OLATE", "SILLY", "LURCH"], "n": 3}}
+{"LURID": {"guesses": ["OLATE", "SILLY", "LURID"], "n": 3}}
+{"LUSTY": {"guesses": ["OLATE", "LUSTY"], "n": 2}}
+{"LYING": {"guesses": ["OLATE", "SILLY", "LYING"], "n": 3}}
+{"LYMPH": {"guesses": ["OLATE", "SILLY", "LYMPH"], "n": 3}}
+{"LYNCH": {"guesses": ["OLATE", "SILLY", "LYMPH", "LYNCH"], "n": 4}}
+{"LYRIC": {"guesses": ["OLATE", "SILLY", "LYING", "LYRIC"], "n": 4}}
+{"MACAW": {"guesses": ["OLATE", "RYNDS", "MAMMA", "MACAW"], "n": 4}}
+{"MACHO": {"guesses": ["OLATE", "MARON", "MAMBO", "MACHO"], "n": 4}}
+{"MACRO": {"guesses": ["OLATE", "MARON", "MACRO"], "n": 3}}
+{"MADAM": {"guesses": ["OLATE", "RYNDS", "APHID", "MADAM"], "n": 4}}
+{"MADLY": {"guesses": ["OLATE", "NAILS", "BALDY", "MADLY"], "n": 4}}
+{"MAFIA": {"guesses": ["OLATE", "RYNDS", "MAMMA", "MAFIA"], "n": 4}}
+{"MAGIC": {"guesses": ["OLATE", "RYNDS", "MAMMA", "MAGIC"], "n": 4}}
+{"MAGMA": {"guesses": ["OLATE", "RYNDS", "MAMMA", "MAGMA"], "n": 4}}
+{"MAIZE": {"guesses": ["OLATE", "MURGI", "MAIZE"], "n": 3}}
+{"MAJOR": {"guesses": ["OLATE", "MARON", "MAJOR"], "n": 3}}
+{"MAKER": {"guesses": ["OLATE", "APGAR", "ROCKS", "MAKER"], "n": 4}}
+{"MAMBO": {"guesses": ["OLATE", "MARON", "MAMBO"], "n": 3}}
+{"MAMMA": {"guesses": ["OLATE", "RYNDS", "MAMMA"], "n": 3}}
+{"MAMMY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "MAMMY"], "n": 4}}
+{"MANGA": {"guesses": ["OLATE", "RYNDS", "MANIC", "MANGA"], "n": 4}}
+{"MANGE": {"guesses": ["OLATE", "MURGI", "MANGE"], "n": 3}}
+{"MANGO": {"guesses": ["OLATE", "MARON", "MANGO"], "n": 3}}
+{"MANGY": {"guesses": ["OLATE", "RYNDS", "AFANC", "MANGY"], "n": 4}}
+{"MANIA": {"guesses": ["OLATE", "RYNDS", "MANIC", "MANIA"], "n": 4}}
+{"MANIC": {"guesses": ["OLATE", "RYNDS", "MANIC"], "n": 3}}
+{"MANLY": {"guesses": ["OLATE", "NAILS", "MANLY"], "n": 3}}
+{"MANOR": {"guesses": ["OLATE", "MARON", "MANOR"], "n": 3}}
+{"MAPLE": {"guesses": ["OLATE", "BANGS", "MULCH", "MAPLE"], "n": 4}}
+{"MARCH": {"guesses": ["OLATE", "RYNDS", "CRUMB", "MARCH"], "n": 4}}
+{"MARRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "MARRY"], "n": 4}}
+{"MARSH": {"guesses": ["OLATE", "RYNDS", "SCRAM", "MARSH"], "n": 4}}
+{"MASON": {"guesses": ["OLATE", "MARON", "MASON"], "n": 3}}
+{"MASSE": {"guesses": ["OLATE", "MURGI", "MAYBE", "MASSE"], "n": 4}}
+{"MATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "MATCH"], "n": 4}}
+{"MATEY": {"guesses": ["OLATE", "TWEET", "CARAP", "MATEY"], "n": 4}}
+{"MAUVE": {"guesses": ["OLATE", "MURGI", "MAUVE"], "n": 3}}
+{"MAXIM": {"guesses": ["OLATE", "RYNDS", "MAMMA", "MAXIM"], "n": 4}}
+{"MAYBE": {"guesses": ["OLATE", "MURGI", "MAYBE"], "n": 3}}
+{"MAYOR": {"guesses": ["OLATE", "MARON", "MAJOR", "MAYOR"], "n": 4}}
+{"MEALY": {"guesses": ["OLATE", "MERCY", "MEALY"], "n": 3}}
+{"MEANT": {"guesses": ["OLATE", "MERCY", "MEANT"], "n": 3}}
+{"MEATY": {"guesses": ["OLATE", "DEATH", "MEATY"], "n": 3}}
+{"MECCA": {"guesses": ["OLATE", "APGAR", "BANDH", "MECCA"], "n": 4}}
+{"MEDAL": {"guesses": ["OLATE", "GENAL", "CAPED", "MEDAL"], "n": 4}}
+{"MEDIA": {"guesses": ["OLATE", "APGAR", "BANDH", "MEDIA"], "n": 4}}
+{"MEDIC": {"guesses": ["OLATE", "CIDER", "MEDIC"], "n": 3}}
+{"MELEE": {"guesses": ["OLATE", "GILDS", "MELEE"], "n": 3}}
+{"MELON": {"guesses": ["OLATE", "LOWND", "MELON"], "n": 3}}
+{"MERCY": {"guesses": ["OLATE", "CIDER", "MERCY"], "n": 3}}
+{"MERGE": {"guesses": ["OLATE", "SIRUP", "VERVE", "MERGE"], "n": 4}}
+{"MERIT": {"guesses": ["OLATE", "SEFER", "RECUT", "MERIT"], "n": 4}}
+{"MERRY": {"guesses": ["OLATE", "CIDER", "FURRS", "MARON", "MERRY"], "n": 5}}
+{"METAL": {"guesses": ["OLATE", "PALMS", "METAL"], "n": 3}}
+{"METER": {"guesses": ["OLATE", "SEFER", "DETER", "METER"], "n": 4}}
+{"METRO": {"guesses": ["OLATE", "TOTEM", "METRO"], "n": 3}}
+{"MICRO": {"guesses": ["OLATE", "CRONY", "PORCH", "MICRO"], "n": 4}}
+{"MIDGE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "MIDGE"], "n": 4}}
+{"MIDST": {"guesses": ["OLATE", "SHIRT", "MIDST"], "n": 3}}
+{"MIGHT": {"guesses": ["OLATE", "SHIRT", "FLOWN", "MIGHT"], "n": 4}}
+{"MILKY": {"guesses": ["OLATE", "SILLY", "FILMY", "MILKY"], "n": 4}}
+{"MIMIC": {"guesses": ["OLATE", "PIRNS", "VIFDA", "MIMIC"], "n": 4}}
+{"MINCE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "MINCE"], "n": 4}}
+{"MINER": {"guesses": ["OLATE", "CIDER", "PAINS", "MINER"], "n": 4}}
+{"MINIM": {"guesses": ["OLATE", "PIRNS", "CADDY", "MINIM"], "n": 4}}
+{"MINOR": {"guesses": ["OLATE", "CRONY", "BIDON", "MINOR"], "n": 4}}
+{"MINTY": {"guesses": ["OLATE", "HINDS", "MINTY"], "n": 3}}
+{"MINUS": {"guesses": ["OLATE", "PIRNS", "MINUS"], "n": 3}}
+{"MIRTH": {"guesses": ["OLATE", "HINDS", "ABRAM", "MIRTH"], "n": 4}}
+{"MISER": {"guesses": ["OLATE", "CIDER", "PAINS", "HAWMS", "MISER"], "n": 5}}
+{"MISSY": {"guesses": ["OLATE", "PIRNS", "SISSY", "MISSY"], "n": 4}}
+{"MOCHA": {"guesses": ["OLATE", "MARON", "MOCHA"], "n": 3}}
+{"MODAL": {"guesses": ["OLATE", "SCRAM", "MODAL"], "n": 3}}
+{"MODEL": {"guesses": ["OLATE", "LOWND", "MODEL"], "n": 3}}
+{"MODEM": {"guesses": ["OLATE", "RYNDS", "MARON", "MODEM"], "n": 4}}
+{"MOGUL": {"guesses": ["OLATE", "GILLY", "MOGUL"], "n": 3}}
+{"MOIST": {"guesses": ["OLATE", "SHIRT", "MAJOR", "MOIST"], "n": 4}}
+{"MOLAR": {"guesses": ["OLATE", "SCRAM", "MOLAR"], "n": 3}}
+{"MOLDY": {"guesses": ["OLATE", "GILLY", "MOLDY"], "n": 3}}
+{"MONEY": {"guesses": ["OLATE", "RYNDS", "BANDH", "MONEY"], "n": 4}}
+{"MONTH": {"guesses": ["OLATE", "SHORN", "MONTH"], "n": 3}}
+{"MOODY": {"guesses": ["OLATE", "CRONY", "BAWDS", "GOODY", "MOODY"], "n": 5}}
+{"MOOSE": {"guesses": ["OLATE", "CORPS", "AMONG", "MOOSE"], "n": 4}}
+{"MORAL": {"guesses": ["OLATE", "SCRAM", "MORAL"], "n": 3}}
+{"MORON": {"guesses": ["OLATE", "CRONY", "BIDON", "MORON"], "n": 4}}
+{"MORPH": {"guesses": ["OLATE", "CRONY", "FURRS", "MORPH"], "n": 4}}
+{"MOSSY": {"guesses": ["OLATE", "CRONY", "BAWDS", "MOSSY"], "n": 4}}
+{"MOTEL": {"guesses": ["OLATE", "MOTEL"], "n": 2}}
+{"MOTIF": {"guesses": ["OLATE", "SHIRT", "PECAN", "MOTIF"], "n": 4}}
+{"MOTOR": {"guesses": ["OLATE", "SHIRT", "ROTOR", "MOTOR"], "n": 4}}
+{"MOTTO": {"guesses": ["OLATE", "SHORN", "DITTO", "MOTTO"], "n": 4}}
+{"MOULT": {"guesses": ["OLATE", "MOULT"], "n": 2}}
+{"MOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "MOUND"], "n": 4}}
+{"MOUNT": {"guesses": ["OLATE", "SHIRT", "MOUNT"], "n": 3}}
+{"MOURN": {"guesses": ["OLATE", "CRONY", "BIDON", "MOURN"], "n": 4}}
+{"MOUSE": {"guesses": ["OLATE", "CORPS", "AMONG", "MOUSE"], "n": 4}}
+{"MOUTH": {"guesses": ["OLATE", "SHORN", "YOUTH", "MOUTH"], "n": 4}}
+{"MOVER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MOVER"], "n": 4}}
+{"MOVIE": {"guesses": ["OLATE", "CORPS", "VOGUE", "MOVIE"], "n": 4}}
+{"MOWER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MARON", "MOWER"], "n": 5}}
+{"MUCKY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "MUCKY"], "n": 4}}
+{"MUCUS": {"guesses": ["OLATE", "PIRNS", "MUCUS"], "n": 3}}
+{"MUDDY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "MUDDY"], "n": 4}}
+{"MULCH": {"guesses": ["OLATE", "SILLY", "MULCH"], "n": 3}}
+{"MUMMY": {"guesses": ["OLATE", "PIRNS", "MEDIC", "MUMMY"], "n": 4}}
+{"MUNCH": {"guesses": ["OLATE", "PIRNS", "BIMAH", "MUNCH"], "n": 4}}
+{"MURAL": {"guesses": ["OLATE", "NAILS", "RURAL", "MURAL"], "n": 4}}
+{"MURKY": {"guesses": ["OLATE", "PIRNS", "CHURN", "MURKY"], "n": 4}}
+{"MUSHY": {"guesses": ["OLATE", "PIRNS", "CHASM", "MUSHY"], "n": 4}}
+{"MUSIC": {"guesses": ["OLATE", "PIRNS", "SWISH", "MUSIC"], "n": 4}}
+{"MUSKY": {"guesses": ["OLATE", "PIRNS", "CHASM", "MUSKY"], "n": 4}}
+{"MUSTY": {"guesses": ["OLATE", "HINDS", "MARON", "MUSTY"], "n": 4}}
+{"MYRRH": {"guesses": ["OLATE", "PIRNS", "CHURN", "MYRRH"], "n": 4}}
+{"NADIR": {"guesses": ["OLATE", "RYNDS", "NADIR"], "n": 3}}
+{"NAIVE": {"guesses": ["OLATE", "MURGI", "NAILS", "NAIVE"], "n": 4}}
+{"NANNY": {"guesses": ["OLATE", "RYNDS", "AFANC", "NANNY"], "n": 4}}
+{"NASAL": {"guesses": ["OLATE", "NAILS", "NASAL"], "n": 3}}
+{"NASTY": {"guesses": ["OLATE", "PIRNS", "NASTY"], "n": 3}}
+{"NATAL": {"guesses": ["OLATE", "FAULT", "MARON", "NATAL"], "n": 4}}
+{"NAVAL": {"guesses": ["OLATE", "NAILS", "NAVAL"], "n": 3}}
+{"NAVEL": {"guesses": ["OLATE", "GENAL", "NAVEL"], "n": 3}}
+{"NEEDY": {"guesses": ["OLATE", "CIDER", "BANGS", "NEEDY"], "n": 4}}
+{"NEIGH": {"guesses": ["OLATE", "CIDER", "EKING", "MARON", "NEIGH"], "n": 5}}
+{"NERDY": {"guesses": ["OLATE", "CIDER", "DERBY", "NERDY"], "n": 4}}
+{"NERVE": {"guesses": ["OLATE", "SIRUP", "VERVE", "NERVE"], "n": 4}}
+{"NEVER": {"guesses": ["OLATE", "CIDER", "SEFER", "NEWER", "NEVER"], "n": 5}}
+{"NEWER": {"guesses": ["OLATE", "CIDER", "SEFER", "NEWER"], "n": 4}}
+{"NEWLY": {"guesses": ["OLATE", "REBEL", "WELCH", "NEWLY"], "n": 4}}
+{"NICER": {"guesses": ["OLATE", "CIDER", "NICER"], "n": 3}}
+{"NICHE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "NICHE"], "n": 4}}
+{"NIECE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "NIECE"], "n": 4}}
+{"NIGHT": {"guesses": ["OLATE", "SHIRT", "FLOWN", "NIGHT"], "n": 4}}
+{"NINJA": {"guesses": ["OLATE", "RYNDS", "MANIC", "NINJA"], "n": 4}}
+{"NINNY": {"guesses": ["OLATE", "PIRNS", "NINNY"], "n": 3}}
+{"NINTH": {"guesses": ["OLATE", "HINDS", "NINTH"], "n": 3}}
+{"NOBLE": {"guesses": ["OLATE", "LOUSE", "NOBLE"], "n": 3}}
+{"NOBLY": {"guesses": ["OLATE", "GILLY", "CANAL", "NOBLY"], "n": 4}}
+{"NOISE": {"guesses": ["OLATE", "CORPS", "AMONG", "NOISE"], "n": 4}}
+{"NOISY": {"guesses": ["OLATE", "CRONY", "NOISY"], "n": 3}}
+{"NOMAD": {"guesses": ["OLATE", "MARON", "NOMAD"], "n": 3}}
+{"NOOSE": {"guesses": ["OLATE", "CORPS", "AMONG", "NOOSE"], "n": 4}}
+{"NORTH": {"guesses": ["OLATE", "SHORN", "NORTH"], "n": 3}}
+{"NOSEY": {"guesses": ["OLATE", "RYNDS", "NOSEY"], "n": 3}}
+{"NOTCH": {"guesses": ["OLATE", "SHIRT", "BANGS", "NOTCH"], "n": 4}}
+{"NOVEL": {"guesses": ["OLATE", "LOWND", "NOVEL"], "n": 3}}
+{"NUDGE": {"guesses": ["OLATE", "SIRUP", "BENJI", "NUDGE"], "n": 4}}
+{"NURSE": {"guesses": ["OLATE", "SIRUP", "NURSE"], "n": 3}}
+{"NUTTY": {"guesses": ["OLATE", "HINDS", "NUTTY"], "n": 3}}
+{"NYLON": {"guesses": ["OLATE", "GILLY", "POLYP", "NYLON"], "n": 4}}
+{"NYMPH": {"guesses": ["OLATE", "PIRNS", "NYMPH"], "n": 3}}
+{"OAKEN": {"guesses": ["OLATE", "OMEGA", "OAKEN"], "n": 3}}
+{"OBESE": {"guesses": ["OLATE", "PAINS", "OBESE"], "n": 3}}
+{"OCCUR": {"guesses": ["OLATE", "ONION", "OCCUR"], "n": 3}}
+{"OCEAN": {"guesses": ["OLATE", "OMEGA", "OCEAN"], "n": 3}}
+{"OCTAL": {"guesses": ["OLATE", "OCTAL"], "n": 2}}
+{"OCTET": {"guesses": ["OLATE", "OTTER", "OCTET"], "n": 3}}
+{"ODDER": {"guesses": ["OLATE", "ADORN", "ODDER"], "n": 3}}
+{"ODDLY": {"guesses": ["OLATE", "ODDLY"], "n": 2}}
+{"OFFAL": {"guesses": ["OLATE", "OFFAL"], "n": 2}}
+{"OFFER": {"guesses": ["OLATE", "ADORN", "OFFER"], "n": 3}}
+{"OFTEN": {"guesses": ["OLATE", "OTTER", "OFTEN"], "n": 3}}
+{"OLDEN": {"guesses": ["OLATE", "OLDEN"], "n": 2}}
+{"OLDER": {"guesses": ["OLATE", "OLDEN", "OLDER"], "n": 3}}
+{"OLIVE": {"guesses": ["OLATE", "OLIVE"], "n": 2}}
+{"OMBRE": {"guesses": ["OLATE", "PAINS", "OMBRE"], "n": 3}}
+{"OMEGA": {"guesses": ["OLATE", "OMEGA"], "n": 2}}
+{"ONION": {"guesses": ["OLATE", "ONION"], "n": 2}}
+{"ONSET": {"guesses": ["OLATE", "OTTER", "ONSET"], "n": 3}}
+{"OPERA": {"guesses": ["OLATE", "OMEGA", "OPERA"], "n": 3}}
+{"OPINE": {"guesses": ["OLATE", "PAINS", "OPINE"], "n": 3}}
+{"OPIUM": {"guesses": ["OLATE", "ONION", "OPIUM"], "n": 3}}
+{"OPTIC": {"guesses": ["OLATE", "OUTDO", "OPTIC"], "n": 3}}
+{"ORBIT": {"guesses": ["OLATE", "OUTDO", "ORBIT"], "n": 3}}
+{"ORDER": {"guesses": ["OLATE", "ADORN", "ORDER"], "n": 3}}
+{"ORGAN": {"guesses": ["OLATE", "ORGAN"], "n": 2}}
+{"OTHER": {"guesses": ["OLATE", "OTTER", "OTHER"], "n": 3}}
+{"OTTER": {"guesses": ["OLATE", "OTTER"], "n": 2}}
+{"OUGHT": {"guesses": ["OLATE", "OUTDO", "OUGHT"], "n": 3}}
+{"OUNCE": {"guesses": ["OLATE", "PAINS", "OUNCE"], "n": 3}}
+{"OUTDO": {"guesses": ["OLATE", "OUTDO"], "n": 2}}
+{"OUTER": {"guesses": ["OLATE", "OTTER", "OUTER"], "n": 3}}
+{"OUTGO": {"guesses": ["OLATE", "OUTDO", "OUTGO"], "n": 3}}
+{"OVARY": {"guesses": ["OLATE", "OVARY"], "n": 2}}
+{"OVATE": {"guesses": ["OLATE", "OVATE"], "n": 2}}
+{"OVERT": {"guesses": ["OLATE", "OTTER", "OVERT"], "n": 3}}
+{"OVINE": {"guesses": ["OLATE", "PAINS", "OVINE"], "n": 3}}
+{"OVOID": {"guesses": ["OLATE", "ONION", "OVOID"], "n": 3}}
+{"OWING": {"guesses": ["OLATE", "ONION", "OWING"], "n": 3}}
+{"OWNER": {"guesses": ["OLATE", "ADORN", "OWNER"], "n": 3}}
+{"OXIDE": {"guesses": ["OLATE", "PAINS", "OXIDE"], "n": 3}}
+{"OZONE": {"guesses": ["OLATE", "PAINS", "OZONE"], "n": 3}}
+{"PADDY": {"guesses": ["OLATE", "RYNDS", "DUPED", "PADDY"], "n": 4}}
+{"PAGAN": {"guesses": ["OLATE", "RYNDS", "AGING", "PAGAN"], "n": 4}}
+{"PAINT": {"guesses": ["OLATE", "TACIT", "PAINS", "PAINT"], "n": 4}}
+{"PALER": {"guesses": ["OLATE", "GENAL", "BALER", "PALER"], "n": 4}}
+{"PALSY": {"guesses": ["OLATE", "NAILS", "SALAD", "PALSY"], "n": 4}}
+{"PANEL": {"guesses": ["OLATE", "GENAL", "PANEL"], "n": 3}}
+{"PANIC": {"guesses": ["OLATE", "RYNDS", "MANIC", "PANIC"], "n": 4}}
+{"PANSY": {"guesses": ["OLATE", "RYNDS", "PANSY"], "n": 3}}
+{"PAPAL": {"guesses": ["OLATE", "NAILS", "RALPH", "PAPAL"], "n": 4}}
+{"PAPER": {"guesses": ["OLATE", "APGAR", "ACRYL", "PAPER"], "n": 4}}
+{"PARER": {"guesses": ["OLATE", "APGAR", "ACRYL", "PARER"], "n": 4}}
+{"PARKA": {"guesses": ["OLATE", "RYNDS", "CRUMB", "PARKA"], "n": 4}}
+{"PARRY": {"guesses": ["OLATE", "RYNDS", "CHIMP", "PARRY"], "n": 4}}
+{"PARSE": {"guesses": ["OLATE", "MURGI", "CARVE", "PARSE"], "n": 4}}
+{"PARTY": {"guesses": ["OLATE", "PIRNS", "PARTY"], "n": 3}}
+{"PASTA": {"guesses": ["OLATE", "PIRNS", "MAMMA", "PASTA"], "n": 4}}
+{"PASTE": {"guesses": ["OLATE", "BUCHU", "TEPID", "PASTE"], "n": 4}}
+{"PASTY": {"guesses": ["OLATE", "PIRNS", "MAMMA", "PASTY"], "n": 4}}
+{"PATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "PATCH"], "n": 4}}
+{"PATIO": {"guesses": ["OLATE", "BORGO", "PATIO"], "n": 3}}
+{"PATSY": {"guesses": ["OLATE", "TACIT", "SATYR", "PATSY"], "n": 4}}
+{"PATTY": {"guesses": ["OLATE", "PIRNS", "PATTY"], "n": 3}}
+{"PAUSE": {"guesses": ["OLATE", "MURGI", "SAUCE", "PAUSE"], "n": 4}}
+{"PAYEE": {"guesses": ["OLATE", "MURGI", "DANCE", "PAYEE"], "n": 4}}
+{"PAYER": {"guesses": ["OLATE", "APGAR", "ACRYL", "PAYER"], "n": 4}}
+{"PEACE": {"guesses": ["OLATE", "CRIPS", "PEACE"], "n": 3}}
+{"PEACH": {"guesses": ["OLATE", "DERBY", "PEACH"], "n": 3}}
+{"PEARL": {"guesses": ["OLATE", "MERCY", "PEARL"], "n": 3}}
+{"PECAN": {"guesses": ["OLATE", "APGAR", "PECAN"], "n": 3}}
+{"PEDAL": {"guesses": ["OLATE", "GENAL", "CAPED", "PEDAL"], "n": 4}}
+{"PENAL": {"guesses": ["OLATE", "GENAL", "RENAL", "PENAL"], "n": 4}}
+{"PENCE": {"guesses": ["OLATE", "SIRUP", "PENCE"], "n": 3}}
+{"PENNE": {"guesses": ["OLATE", "SIRUP", "PENCE", "PENNE"], "n": 4}}
+{"PENNY": {"guesses": ["OLATE", "CIDER", "BANGS", "PENNY"], "n": 4}}
+{"PERCH": {"guesses": ["OLATE", "CIDER", "MERCY", "PERCH"], "n": 4}}
+{"PERIL": {"guesses": ["OLATE", "REBEL", "PERIL"], "n": 3}}
+{"PERKY": {"guesses": ["OLATE", "CIDER", "FURRS", "JERKY", "PERKY"], "n": 5}}
+{"PESKY": {"guesses": ["OLATE", "CIDER", "BANGS", "PESKY"], "n": 4}}
+{"PESTO": {"guesses": ["OLATE", "PESTO"], "n": 2}}
+{"PETAL": {"guesses": ["OLATE", "PALMS", "PETAL"], "n": 3}}
+{"PETTY": {"guesses": ["OLATE", "TENTH", "PETTY"], "n": 3}}
+{"PHASE": {"guesses": ["OLATE", "CRIPS", "SPADE", "PHASE"], "n": 4}}
+{"PHONE": {"guesses": ["OLATE", "CORPS", "PHONE"], "n": 3}}
+{"PHONY": {"guesses": ["OLATE", "CRONY", "PHONY"], "n": 3}}
+{"PHOTO": {"guesses": ["OLATE", "SHORN", "PHOTO"], "n": 3}}
+{"PIANO": {"guesses": ["OLATE", "CHIRP", "PIANO"], "n": 3}}
+{"PICKY": {"guesses": ["OLATE", "PIRNS", "PIGGY", "PICKY"], "n": 4}}
+{"PIECE": {"guesses": ["OLATE", "SIRUP", "PIECE"], "n": 3}}
+{"PIETY": {"guesses": ["OLATE", "TENTH", "EMPTY", "PIETY"], "n": 4}}
+{"PIGGY": {"guesses": ["OLATE", "PIRNS", "PIGGY"], "n": 3}}
+{"PILOT": {"guesses": ["OLATE", "MOULT", "PILOT"], "n": 3}}
+{"PINCH": {"guesses": ["OLATE", "PIRNS", "PINCH"], "n": 3}}
+{"PINEY": {"guesses": ["OLATE", "CIDER", "PAGAN", "PINEY"], "n": 4}}
+{"PINKY": {"guesses": ["OLATE", "PIRNS", "PINCH", "PINKY"], "n": 4}}
+{"PINTO": {"guesses": ["OLATE", "SHORN", "SAUCE", "PINTO"], "n": 4}}
+{"PIPER": {"guesses": ["OLATE", "CIDER", "PAINS", "PIPER"], "n": 4}}
+{"PIQUE": {"guesses": ["OLATE", "SIRUP", "PIQUE"], "n": 3}}
+{"PITCH": {"guesses": ["OLATE", "SHIRT", "DEPTH", "PITCH"], "n": 4}}
+{"PITHY": {"guesses": ["OLATE", "SHIRT", "DEPTH", "PITHY"], "n": 4}}
+{"PIVOT": {"guesses": ["OLATE", "SHIRT", "BIGOT", "PIVOT"], "n": 4}}
+{"PIXEL": {"guesses": ["OLATE", "REBEL", "CAMPS", "PIXEL"], "n": 4}}
+{"PIXIE": {"guesses": ["OLATE", "SIRUP", "PIECE", "PIXIE"], "n": 4}}
+{"PIZZA": {"guesses": ["OLATE", "RYNDS", "MAMMA", "PIZZA"], "n": 4}}
+{"PLACE": {"guesses": ["OLATE", "BRING", "CAMPS", "PLACE"], "n": 4}}
+{"PLAID": {"guesses": ["OLATE", "NICKS", "FLAIR", "PLAID"], "n": 4}}
+{"PLAIN": {"guesses": ["OLATE", "NICKS", "PLAIN"], "n": 3}}
+{"PLAIT": {"guesses": ["OLATE", "PLANT", "PLAIT"], "n": 3}}
+{"PLANE": {"guesses": ["OLATE", "BRING", "PLANE"], "n": 3}}
+{"PLANK": {"guesses": ["OLATE", "NICKS", "ABAFT", "PLANK"], "n": 4}}
+{"PLANT": {"guesses": ["OLATE", "PLANT"], "n": 2}}
+{"PLATE": {"guesses": ["OLATE", "CAMPS", "PLATE"], "n": 3}}
+{"PLAZA": {"guesses": ["OLATE", "NICKS", "ALARM", "PLAZA"], "n": 4}}
+{"PLEAD": {"guesses": ["OLATE", "KRENG", "PLEAD"], "n": 3}}
+{"PLEAT": {"guesses": ["OLATE", "ABCEE", "PLEAT"], "n": 3}}
+{"PLIED": {"guesses": ["OLATE", "FUSED", "PLIED"], "n": 3}}
+{"PLIER": {"guesses": ["OLATE", "FUSED", "BLEEP", "PLIER"], "n": 4}}
+{"PLUCK": {"guesses": ["OLATE", "SNUCK", "CARAP", "PLUCK"], "n": 4}}
+{"PLUMB": {"guesses": ["OLATE", "SNUCK", "BLUFF", "PLUMB"], "n": 4}}
+{"PLUME": {"guesses": ["OLATE", "MIDST", "FLUME", "PLUME"], "n": 4}}
+{"PLUMP": {"guesses": ["OLATE", "SNUCK", "BLUFF", "PLUMP"], "n": 4}}
+{"PLUNK": {"guesses": ["OLATE", "SNUCK", "CARAP", "PLUNK"], "n": 4}}
+{"PLUSH": {"guesses": ["OLATE", "SNUCK", "ABAFT", "PLUSH"], "n": 4}}
+{"POESY": {"guesses": ["OLATE", "RYNDS", "POESY"], "n": 3}}
+{"POINT": {"guesses": ["OLATE", "SHIRT", "JOINT", "POINT"], "n": 4}}
+{"POISE": {"guesses": ["OLATE", "CORPS", "POISE"], "n": 3}}
+{"POKER": {"guesses": ["OLATE", "RYNDS", "WRECK", "POKER"], "n": 4}}
+{"POLAR": {"guesses": ["OLATE", "SCRAM", "BALER", "POLAR"], "n": 4}}
+{"POLKA": {"guesses": ["OLATE", "SCRAM", "VIOLA", "POLKA"], "n": 4}}
+{"POLYP": {"guesses": ["OLATE", "GILLY", "POLYP"], "n": 3}}
+{"POOCH": {"guesses": ["OLATE", "CRONY", "POOCH"], "n": 3}}
+{"POPPY": {"guesses": ["OLATE", "CRONY", "BAWDS", "FOGGY", "POPPY"], "n": 5}}
+{"PORCH": {"guesses": ["OLATE", "CRONY", "PORCH"], "n": 3}}
+{"POSER": {"guesses": ["OLATE", "RYNDS", "SOBER", "POSER"], "n": 4}}
+{"POSIT": {"guesses": ["OLATE", "SHIRT", "POSIT"], "n": 3}}
+{"POSSE": {"guesses": ["OLATE", "CORPS", "POISE", "POSSE"], "n": 4}}
+{"POUCH": {"guesses": ["OLATE", "CRONY", "VOUCH", "POUCH"], "n": 4}}
+{"POUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "POUND"], "n": 4}}
+{"POUTY": {"guesses": ["OLATE", "SHORN", "DITTO", "POUTY"], "n": 4}}
+{"POWER": {"guesses": ["OLATE", "RYNDS", "WRECK", "MARON", "POWER"], "n": 5}}
+{"PRANK": {"guesses": ["OLATE", "CHURN", "BIFID", "PRANK"], "n": 4}}
+{"PRAWN": {"guesses": ["OLATE", "CHURN", "BAWDS", "PRAWN"], "n": 4}}
+{"PREEN": {"guesses": ["OLATE", "CIDER", "PAGAN", "PREEN"], "n": 4}}
+{"PRESS": {"guesses": ["OLATE", "CIDER", "FURRS", "PRESS"], "n": 4}}
+{"PRICE": {"guesses": ["OLATE", "SIRUP", "CADGE", "PRICE"], "n": 4}}
+{"PRICK": {"guesses": ["OLATE", "PIRNS", "PRICK"], "n": 3}}
+{"PRIDE": {"guesses": ["OLATE", "SIRUP", "CADGE", "PRIDE"], "n": 4}}
+{"PRIED": {"guesses": ["OLATE", "CIDER", "DEPTH", "PRIED"], "n": 4}}
+{"PRIME": {"guesses": ["OLATE", "SIRUP", "CADGE", "PRIZE", "PRIME"], "n": 5}}
+{"PRIMO": {"guesses": ["OLATE", "CRONY", "PRIMO"], "n": 3}}
+{"PRINT": {"guesses": ["OLATE", "SHIRT", "MARON", "PRINT"], "n": 4}}
+{"PRIOR": {"guesses": ["OLATE", "CRONY", "PRIMO", "PRIOR"], "n": 4}}
+{"PRISM": {"guesses": ["OLATE", "PIRNS", "PRISM"], "n": 3}}
+{"PRIVY": {"guesses": ["OLATE", "PIRNS", "PRICK", "PRIVY"], "n": 4}}
+{"PRIZE": {"guesses": ["OLATE", "SIRUP", "CADGE", "PRIZE"], "n": 4}}
+{"PROBE": {"guesses": ["OLATE", "CORPS", "BANDH", "PROBE"], "n": 4}}
+{"PRONE": {"guesses": ["OLATE", "CORPS", "BANDH", "PRONE"], "n": 4}}
+{"PRONG": {"guesses": ["OLATE", "CRONY", "WRONG", "PRONG"], "n": 4}}
+{"PROOF": {"guesses": ["OLATE", "CRONY", "DUMBS", "PROOF"], "n": 4}}
+{"PROSE": {"guesses": ["OLATE", "CORPS", "PROSE"], "n": 3}}
+{"PROUD": {"guesses": ["OLATE", "CRONY", "DUMBS", "PROUD"], "n": 4}}
+{"PROVE": {"guesses": ["OLATE", "CORPS", "BANDH", "PROVE"], "n": 4}}
+{"PROWL": {"guesses": ["OLATE", "GILLY", "SPOOL", "PROWL"], "n": 4}}
+{"PROXY": {"guesses": ["OLATE", "CRONY", "PROXY"], "n": 3}}
+{"PRUDE": {"guesses": ["OLATE", "SIRUP", "PRUDE"], "n": 3}}
+{"PRUNE": {"guesses": ["OLATE", "SIRUP", "PRUDE", "PRUNE"], "n": 4}}
+{"PSALM": {"guesses": ["OLATE", "CRIPS", "PSALM"], "n": 3}}
+{"PUBIC": {"guesses": ["OLATE", "PIRNS", "PUBIC"], "n": 3}}
+{"PUDGY": {"guesses": ["OLATE", "PIRNS", "FLUNG", "PUDGY"], "n": 4}}
+{"PUFFY": {"guesses": ["OLATE", "PIRNS", "FLUNG", "PUFFY"], "n": 4}}
+{"PULPY": {"guesses": ["OLATE", "SILLY", "PULPY"], "n": 3}}
+{"PULSE": {"guesses": ["OLATE", "GILDS", "PULSE"], "n": 3}}
+{"PUNCH": {"guesses": ["OLATE", "PIRNS", "PUNCH"], "n": 3}}
+{"PUPAL": {"guesses": ["OLATE", "NAILS", "RURAL", "PUPAL"], "n": 4}}
+{"PUPIL": {"guesses": ["OLATE", "SILLY", "LURID", "PUPIL"], "n": 4}}
+{"PUPPY": {"guesses": ["OLATE", "PIRNS", "FLUNG", "PUPPY"], "n": 4}}
+{"PUREE": {"guesses": ["OLATE", "SIRUP", "PURGE", "PUREE"], "n": 4}}
+{"PURER": {"guesses": ["OLATE", "CIDER", "SEFER", "HYPER", "PURER"], "n": 5}}
+{"PURGE": {"guesses": ["OLATE", "SIRUP", "PURGE"], "n": 3}}
+{"PURSE": {"guesses": ["OLATE", "SIRUP", "PURSE"], "n": 3}}
+{"PUSHY": {"guesses": ["OLATE", "PIRNS", "PUSHY"], "n": 3}}
+{"PUTTY": {"guesses": ["OLATE", "HINDS", "PUTTY"], "n": 3}}
+{"PYGMY": {"guesses": ["OLATE", "PIRNS", "FLUNG", "PYGMY"], "n": 4}}
+{"QUACK": {"guesses": ["OLATE", "CHURN", "QUACK"], "n": 3}}
+{"QUAIL": {"guesses": ["OLATE", "CRIPS", "SAUCE", "QUAIL"], "n": 4}}
+{"QUAKE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "QUAKE"], "n": 4}}
+{"QUALM": {"guesses": ["OLATE", "CRIPS", "QUALM"], "n": 3}}
+{"QUARK": {"guesses": ["OLATE", "CHURN", "GUARD", "QUARK"], "n": 4}}
+{"QUART": {"guesses": ["OLATE", "FRISK", "SAUCE", "QUART"], "n": 4}}
+{"QUASH": {"guesses": ["OLATE", "CHURN", "QUASH"], "n": 3}}
+{"QUASI": {"guesses": ["OLATE", "CHURN", "QUASI"], "n": 3}}
+{"QUEEN": {"guesses": ["OLATE", "CIDER", "BUMPH", "QUEEN"], "n": 4}}
+{"QUEER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "QUEER"], "n": 5}}
+{"QUELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "QUELL"], "n": 4}}
+{"QUERY": {"guesses": ["OLATE", "CIDER", "FURRS", "QUERY"], "n": 4}}
+{"QUEST": {"guesses": ["OLATE", "SEFER", "GUEST", "QUEST"], "n": 4}}
+{"QUEUE": {"guesses": ["OLATE", "SIRUP", "FUGUE", "QUEUE"], "n": 4}}
+{"QUICK": {"guesses": ["OLATE", "PIRNS", "CHICK", "QUICK"], "n": 4}}
+{"QUIET": {"guesses": ["OLATE", "SEFER", "DUVET", "QUIET"], "n": 4}}
+{"QUILL": {"guesses": ["OLATE", "SILLY", "DRUNK", "QUILL"], "n": 4}}
+{"QUILT": {"guesses": ["OLATE", "GUILT", "QUILT"], "n": 3}}
+{"QUIRK": {"guesses": ["OLATE", "PIRNS", "CRICK", "QUIRK"], "n": 4}}
+{"QUITE": {"guesses": ["OLATE", "BUMPH", "SAUCE", "QUITE"], "n": 4}}
+{"QUOTA": {"guesses": ["OLATE", "AORTA", "QUOTA"], "n": 3}}
+{"QUOTE": {"guesses": ["OLATE", "ROUTE", "QUOTE"], "n": 3}}
+{"QUOTH": {"guesses": ["OLATE", "SHORN", "TOOTH", "QUOTH"], "n": 4}}
+{"RABBI": {"guesses": ["OLATE", "RYNDS", "RAJAH", "RABBI"], "n": 4}}
+{"RABID": {"guesses": ["OLATE", "RYNDS", "RAPID", "RABID"], "n": 4}}
+{"RACER": {"guesses": ["OLATE", "APGAR", "ROCKS", "RACER"], "n": 4}}
+{"RADAR": {"guesses": ["OLATE", "RYNDS", "RAPID", "RADAR"], "n": 4}}
+{"RADII": {"guesses": ["OLATE", "RYNDS", "RAPID", "RADII"], "n": 4}}
+{"RADIO": {"guesses": ["OLATE", "MARON", "RADIO"], "n": 3}}
+{"RAINY": {"guesses": ["OLATE", "RYNDS", "RAINY"], "n": 3}}
+{"RAISE": {"guesses": ["OLATE", "MURGI", "AFIRE", "RAISE"], "n": 4}}
+{"RAJAH": {"guesses": ["OLATE", "RYNDS", "RAJAH"], "n": 3}}
+{"RALLY": {"guesses": ["OLATE", "NAILS", "BALDY", "RALLY"], "n": 4}}
+{"RALPH": {"guesses": ["OLATE", "NAILS", "RALPH"], "n": 3}}
+{"RAMEN": {"guesses": ["OLATE", "APGAR", "RAVEN", "RAMEN"], "n": 4}}
+{"RANCH": {"guesses": ["OLATE", "RYNDS", "RANCH"], "n": 3}}
+{"RANDY": {"guesses": ["OLATE", "RYNDS", "RANDY"], "n": 3}}
+{"RANGE": {"guesses": ["OLATE", "MURGI", "RANGE"], "n": 3}}
+{"RAPID": {"guesses": ["OLATE", "RYNDS", "RAPID"], "n": 3}}
+{"RARER": {"guesses": ["OLATE", "APGAR", "ROCKS", "RARER"], "n": 4}}
+{"RASPY": {"guesses": ["OLATE", "RYNDS", "RASPY"], "n": 3}}
+{"RATIO": {"guesses": ["OLATE", "BORGO", "RATIO"], "n": 3}}
+{"RATTY": {"guesses": ["OLATE", "PIRNS", "RATTY"], "n": 3}}
+{"RAVEN": {"guesses": ["OLATE", "APGAR", "RAVEN"], "n": 3}}
+{"RAYON": {"guesses": ["OLATE", "MARON", "RAYON"], "n": 3}}
+{"RAZOR": {"guesses": ["OLATE", "MARON", "SAVOR", "RAZOR"], "n": 4}}
+{"REACH": {"guesses": ["OLATE", "DERBY", "REARM", "REACH"], "n": 4}}
+{"REACT": {"guesses": ["OLATE", "MERCY", "REACT"], "n": 3}}
+{"READY": {"guesses": ["OLATE", "DERBY", "READY"], "n": 3}}
+{"REALM": {"guesses": ["OLATE", "MERCY", "REALM"], "n": 3}}
+{"REARM": {"guesses": ["OLATE", "DERBY", "REARM"], "n": 3}}
+{"REBAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "REBAR"], "n": 4}}
+{"REBEL": {"guesses": ["OLATE", "REBEL"], "n": 2}}
+{"REBUS": {"guesses": ["OLATE", "CIDER", "FURRS", "REBUS"], "n": 4}}
+{"REBUT": {"guesses": ["OLATE", "SEFER", "RECUT", "REBUT"], "n": 4}}
+{"RECAP": {"guesses": ["OLATE", "APGAR", "REPAY", "RECAP"], "n": 4}}
+{"RECUR": {"guesses": ["OLATE", "CIDER", "RECUR"], "n": 3}}
+{"RECUT": {"guesses": ["OLATE", "SEFER", "RECUT"], "n": 3}}
+{"REEDY": {"guesses": ["OLATE", "CIDER", "DERBY", "REEDY"], "n": 4}}
+{"REFER": {"guesses": ["OLATE", "CIDER", "SEFER", "REFER"], "n": 4}}
+{"REFIT": {"guesses": ["OLATE", "SEFER", "REFIT"], "n": 3}}
+{"REGAL": {"guesses": ["OLATE", "GENAL", "LEGAL", "REGAL"], "n": 4}}
+{"REHAB": {"guesses": ["OLATE", "APGAR", "BADAM", "REHAB"], "n": 4}}
+{"REIGN": {"guesses": ["OLATE", "CIDER", "SAUCE", "REIGN"], "n": 4}}
+{"RELAX": {"guesses": ["OLATE", "GENAL", "RELAY", "RELAX"], "n": 4}}
+{"RELAY": {"guesses": ["OLATE", "GENAL", "RELAY"], "n": 3}}
+{"RELIC": {"guesses": ["OLATE", "REBEL", "RELIC"], "n": 3}}
+{"REMIT": {"guesses": ["OLATE", "SEFER", "RECUT", "REMIT"], "n": 4}}
+{"RENAL": {"guesses": ["OLATE", "GENAL", "RENAL"], "n": 3}}
+{"RENEW": {"guesses": ["OLATE", "CIDER", "PAGAN", "RENEW"], "n": 4}}
+{"REPAY": {"guesses": ["OLATE", "APGAR", "REPAY"], "n": 3}}
+{"REPEL": {"guesses": ["OLATE", "REBEL", "REVEL", "REPEL"], "n": 4}}
+{"REPLY": {"guesses": ["OLATE", "REBEL", "RELIC", "REPLY"], "n": 4}}
+{"RERUN": {"guesses": ["OLATE", "CIDER", "FURRS", "RERUN"], "n": 4}}
+{"RESET": {"guesses": ["OLATE", "SEFER", "RESET"], "n": 3}}
+{"RESIN": {"guesses": ["OLATE", "CIDER", "SAUCE", "RESIN"], "n": 4}}
+{"RETCH": {"guesses": ["OLATE", "SEFER", "RECUT", "RETCH"], "n": 4}}
+{"RETRO": {"guesses": ["OLATE", "TOTEM", "RETRO"], "n": 3}}
+{"RETRY": {"guesses": ["OLATE", "SEFER", "RECUT", "RETRY"], "n": 4}}
+{"REUSE": {"guesses": ["OLATE", "SIRUP", "REUSE"], "n": 3}}
+{"REVEL": {"guesses": ["OLATE", "REBEL", "REVEL"], "n": 3}}
+{"REVUE": {"guesses": ["OLATE", "SIRUP", "REVUE"], "n": 3}}
+{"RHINO": {"guesses": ["OLATE", "CRONY", "ROUND", "RHINO"], "n": 4}}
+{"RHYME": {"guesses": ["OLATE", "SIRUP", "RHYME"], "n": 3}}
+{"RIDER": {"guesses": ["OLATE", "CIDER", "RALPH", "RIDER"], "n": 4}}
+{"RIDGE": {"guesses": ["OLATE", "SIRUP", "RIDGE"], "n": 3}}
+{"RIFLE": {"guesses": ["OLATE", "GILDS", "RIFLE"], "n": 3}}
+{"RIGHT": {"guesses": ["OLATE", "SHIRT", "RIGHT"], "n": 3}}
+{"RIGID": {"guesses": ["OLATE", "PIRNS", "RIGID"], "n": 3}}
+{"RIGOR": {"guesses": ["OLATE", "CRONY", "FURRS", "RIGOR"], "n": 4}}
+{"RINSE": {"guesses": ["OLATE", "SIRUP", "RINSE"], "n": 3}}
+{"RIPEN": {"guesses": ["OLATE", "CIDER", "SAUCE", "RIPEN"], "n": 4}}
+{"RIPER": {"guesses": ["OLATE", "CIDER", "PAINS", "RALPH", "RIPER"], "n": 5}}
+{"RISEN": {"guesses": ["OLATE", "CIDER", "SAUCE", "RISEN"], "n": 4}}
+{"RISER": {"guesses": ["OLATE", "CIDER", "PAINS", "HAWMS", "RISER"], "n": 5}}
+{"RISKY": {"guesses": ["OLATE", "PIRNS", "RISKY"], "n": 3}}
+{"RIVAL": {"guesses": ["OLATE", "NAILS", "RIVAL"], "n": 3}}
+{"RIVER": {"guesses": ["OLATE", "CIDER", "PAINS", "FIBER", "PAGAN", "RIVER"], "n": 6}}
+{"RIVET": {"guesses": ["OLATE", "SEFER", "THREW", "RIVET"], "n": 4}}
+{"ROACH": {"guesses": ["OLATE", "CHIRP", "ROACH"], "n": 3}}
+{"ROAST": {"guesses": ["OLATE", "ACERB", "ROAST"], "n": 3}}
+{"ROBIN": {"guesses": ["OLATE", "CRONY", "BIDON", "ROBIN"], "n": 4}}
+{"ROBOT": {"guesses": ["OLATE", "SHIRT", "BANGS", "ROBOT"], "n": 4}}
+{"ROCKY": {"guesses": ["OLATE", "CRONY", "ROCKY"], "n": 3}}
+{"RODEO": {"guesses": ["OLATE", "RYNDS", "RODEO"], "n": 3}}
+{"ROGER": {"guesses": ["OLATE", "RYNDS", "WAGER", "ROGER"], "n": 4}}
+{"ROGUE": {"guesses": ["OLATE", "CORPS", "ROUGE", "ROGUE"], "n": 4}}
+{"ROOMY": {"guesses": ["OLATE", "CRONY", "ROOMY"], "n": 3}}
+{"ROOST": {"guesses": ["OLATE", "SHIRT", "ROOST"], "n": 3}}
+{"ROTOR": {"guesses": ["OLATE", "SHIRT", "ROTOR"], "n": 3}}
+{"ROUGE": {"guesses": ["OLATE", "CORPS", "ROUGE"], "n": 3}}
+{"ROUGH": {"guesses": ["OLATE", "CRONY", "FURRS", "ROUGH"], "n": 4}}
+{"ROUND": {"guesses": ["OLATE", "CRONY", "ROUND"], "n": 3}}
+{"ROUSE": {"guesses": ["OLATE", "CORPS", "ROUSE"], "n": 3}}
+{"ROUTE": {"guesses": ["OLATE", "ROUTE"], "n": 2}}
+{"ROVER": {"guesses": ["OLATE", "RYNDS", "WAGER", "ROVER"], "n": 4}}
+{"ROWDY": {"guesses": ["OLATE", "CRONY", "DOWRY", "ROWDY"], "n": 4}}
+{"ROWER": {"guesses": ["OLATE", "RYNDS", "WAGER", "ROWER"], "n": 4}}
+{"ROYAL": {"guesses": ["OLATE", "SCRAM", "BALER", "ROYAL"], "n": 4}}
+{"RUDDY": {"guesses": ["OLATE", "PIRNS", "CRUMB", "RUDDY"], "n": 4}}
+{"RUDER": {"guesses": ["OLATE", "CIDER", "UDDER", "RUDER"], "n": 4}}
+{"RUGBY": {"guesses": ["OLATE", "PIRNS", "CRUMB", "RUGBY"], "n": 4}}
+{"RULER": {"guesses": ["OLATE", "REBEL", "RULER"], "n": 3}}
+{"RUMBA": {"guesses": ["OLATE", "RYNDS", "RAJAH", "RUMBA"], "n": 4}}
+{"RUMOR": {"guesses": ["OLATE", "CRONY", "FURRS", "RUMOR"], "n": 4}}
+{"RUPEE": {"guesses": ["OLATE", "SIRUP", "PRUDE", "RUPEE"], "n": 4}}
+{"RURAL": {"guesses": ["OLATE", "NAILS", "RURAL"], "n": 3}}
+{"RUSTY": {"guesses": ["OLATE", "HINDS", "MARON", "RUSTY"], "n": 4}}
+{"SADLY": {"guesses": ["OLATE", "NAILS", "SADLY"], "n": 3}}
+{"SAFER": {"guesses": ["OLATE", "APGAR", "ROCKS", "SAFER"], "n": 4}}
+{"SAINT": {"guesses": ["OLATE", "TACIT", "PAINS", "SAINT"], "n": 4}}
+{"SALAD": {"guesses": ["OLATE", "NAILS", "SALAD"], "n": 3}}
+{"SALLY": {"guesses": ["OLATE", "NAILS", "SADLY", "SALLY"], "n": 4}}
+{"SALON": {"guesses": ["OLATE", "SCRAM", "MARON", "SALON"], "n": 4}}
+{"SALSA": {"guesses": ["OLATE", "NAILS", "SALAD", "SALSA"], "n": 4}}
+{"SALTY": {"guesses": ["OLATE", "WALTZ", "SALTY"], "n": 3}}
+{"SALVE": {"guesses": ["OLATE", "BANGS", "SALVE"], "n": 3}}
+{"SALVO": {"guesses": ["OLATE", "SCRAM", "MARON", "SALVO"], "n": 4}}
+{"SANDY": {"guesses": ["OLATE", "RYNDS", "SANDY"], "n": 3}}
+{"SANER": {"guesses": ["OLATE", "APGAR", "ROCKS", "SAFER", "SANER"], "n": 5}}
+{"SAPPY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "SAPPY"], "n": 4}}
+{"SASSY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "SASSY"], "n": 4}}
+{"SATIN": {"guesses": ["OLATE", "TACIT", "SATIN"], "n": 3}}
+{"SATYR": {"guesses": ["OLATE", "TACIT", "SATYR"], "n": 3}}
+{"SAUCE": {"guesses": ["OLATE", "MURGI", "SAUCE"], "n": 3}}
+{"SAUCY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "SAUCY"], "n": 4}}
+{"SAUNA": {"guesses": ["OLATE", "RYNDS", "BASIN", "SAUNA"], "n": 4}}
+{"SAUTE": {"guesses": ["OLATE", "BUCHU", "SAUTE"], "n": 3}}
+{"SAVOR": {"guesses": ["OLATE", "MARON", "SAVOR"], "n": 3}}
+{"SAVOY": {"guesses": ["OLATE", "MARON", "BAYOU", "SAVOY"], "n": 4}}
+{"SAVVY": {"guesses": ["OLATE", "RYNDS", "SPUGS", "SAVVY"], "n": 4}}
+{"SCALD": {"guesses": ["OLATE", "CRIPS", "AAHED", "SCALD"], "n": 4}}
+{"SCALE": {"guesses": ["OLATE", "SCALE"], "n": 2}}
+{"SCALP": {"guesses": ["OLATE", "CRIPS", "SCALP"], "n": 3}}
+{"SCALY": {"guesses": ["OLATE", "CRIPS", "AAHED", "SCALY"], "n": 4}}
+{"SCAMP": {"guesses": ["OLATE", "CHURN", "ABACK", "SCAMP"], "n": 4}}
+{"SCANT": {"guesses": ["OLATE", "FRISK", "STAND", "SCANT"], "n": 4}}
+{"SCARE": {"guesses": ["OLATE", "CRIPS", "SCARE"], "n": 3}}
+{"SCARF": {"guesses": ["OLATE", "CHURN", "SCARY", "SCARF"], "n": 4}}
+{"SCARY": {"guesses": ["OLATE", "CHURN", "SCARY"], "n": 3}}
+{"SCENE": {"guesses": ["OLATE", "SIRUP", "SCENE"], "n": 3}}
+{"SCENT": {"guesses": ["OLATE", "SEFER", "SWEPT", "SCENT"], "n": 4}}
+{"SCION": {"guesses": ["OLATE", "CRONY", "SCION"], "n": 3}}
+{"SCOFF": {"guesses": ["OLATE", "CRONY", "POOCH", "SCOFF"], "n": 4}}
+{"SCOLD": {"guesses": ["OLATE", "GILLY", "WOULD", "SCOLD"], "n": 4}}
+{"SCONE": {"guesses": ["OLATE", "CORPS", "SCONE"], "n": 3}}
+{"SCOOP": {"guesses": ["OLATE", "CRONY", "POOCH", "SCOOP"], "n": 4}}
+{"SCOPE": {"guesses": ["OLATE", "CORPS", "SCOPE"], "n": 3}}
+{"SCORE": {"guesses": ["OLATE", "CORPS", "SCORE"], "n": 3}}
+{"SCORN": {"guesses": ["OLATE", "CRONY", "SCORN"], "n": 3}}
+{"SCOUR": {"guesses": ["OLATE", "CRONY", "SCOUR"], "n": 3}}
+{"SCOUT": {"guesses": ["OLATE", "SHIRT", "PECAN", "SCOUT"], "n": 4}}
+{"SCOWL": {"guesses": ["OLATE", "GILLY", "SPOOL", "SCOWL"], "n": 4}}
+{"SCRAM": {"guesses": ["OLATE", "RYNDS", "SCRAM"], "n": 3}}
+{"SCRAP": {"guesses": ["OLATE", "RYNDS", "SCRAM", "SCRAP"], "n": 4}}
+{"SCREE": {"guesses": ["OLATE", "SIRUP", "SCREE"], "n": 3}}
+{"SCREW": {"guesses": ["OLATE", "CIDER", "SCREW"], "n": 3}}
+{"SCRUB": {"guesses": ["OLATE", "PIRNS", "SHRUB", "SCRUB"], "n": 4}}
+{"SCRUM": {"guesses": ["OLATE", "PIRNS", "SHRUB", "SCRUM"], "n": 4}}
+{"SCUBA": {"guesses": ["OLATE", "RYNDS", "SUMAC", "SCUBA"], "n": 4}}
+{"SEDAN": {"guesses": ["OLATE", "APGAR", "SNEAK", "SEDAN"], "n": 4}}
+{"SEEDY": {"guesses": ["OLATE", "CIDER", "BANGS", "SEEDY"], "n": 4}}
+{"SEGUE": {"guesses": ["OLATE", "SIRUP", "SEGUE"], "n": 3}}
+{"SEIZE": {"guesses": ["OLATE", "SIRUP", "SHINE", "SEIZE"], "n": 4}}
+{"SEMEN": {"guesses": ["OLATE", "CIDER", "BUMPH", "SEMEN"], "n": 4}}
+{"SENSE": {"guesses": ["OLATE", "SIRUP", "SCENE", "SENSE"], "n": 4}}
+{"SEPIA": {"guesses": ["OLATE", "APGAR", "SEPIA"], "n": 3}}
+{"SERIF": {"guesses": ["OLATE", "CIDER", "SAUCE", "SERIF"], "n": 4}}
+{"SERUM": {"guesses": ["OLATE", "CIDER", "FURRS", "SERUM"], "n": 4}}
+{"SERVE": {"guesses": ["OLATE", "SIRUP", "SCREE", "SERVE"], "n": 4}}
+{"SETUP": {"guesses": ["OLATE", "SEFER", "SETUP"], "n": 3}}
+{"SEVEN": {"guesses": ["OLATE", "CIDER", "BUMPH", "SEVEN"], "n": 4}}
+{"SEVER": {"guesses": ["OLATE", "CIDER", "SEFER", "BAWDS", "SEVER"], "n": 5}}
+{"SEWER": {"guesses": ["OLATE", "CIDER", "SEFER", "BAWDS", "SEWER"], "n": 5}}
+{"SHACK": {"guesses": ["OLATE", "CHURN", "SHACK"], "n": 3}}
+{"SHADE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "SHADE"], "n": 4}}
+{"SHADY": {"guesses": ["OLATE", "CHURN", "SHAKY", "SHADY"], "n": 4}}
+{"SHAFT": {"guesses": ["OLATE", "FRISK", "SHAFT"], "n": 3}}
+{"SHAKE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "SNAKE", "SHAKE"], "n": 5}}
+{"SHAKY": {"guesses": ["OLATE", "CHURN", "SHAKY"], "n": 3}}
+{"SHALE": {"guesses": ["OLATE", "SCALE", "SHALE"], "n": 3}}
+{"SHALL": {"guesses": ["OLATE", "CRIPS", "SMALL", "SHALL"], "n": 4}}
+{"SHALT": {"guesses": ["OLATE", "CHILL", "SHALT"], "n": 3}}
+{"SHAME": {"guesses": ["OLATE", "CRIPS", "ADUKI", "SHAME"], "n": 4}}
+{"SHANK": {"guesses": ["OLATE", "CHURN", "SHANK"], "n": 3}}
+{"SHAPE": {"guesses": ["OLATE", "CRIPS", "SHAPE"], "n": 3}}
+{"SHARD": {"guesses": ["OLATE", "CHURN", "AKSED", "SHARD"], "n": 4}}
+{"SHARE": {"guesses": ["OLATE", "CRIPS", "SHARE"], "n": 3}}
+{"SHARK": {"guesses": ["OLATE", "CHURN", "AKSED", "SHARK"], "n": 4}}
+{"SHARP": {"guesses": ["OLATE", "CHURN", "AKSED", "SHARP"], "n": 4}}
+{"SHAVE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "SHAME", "SHAVE"], "n": 5}}
+{"SHAWL": {"guesses": ["OLATE", "CRIPS", "SMALL", "SHAWL"], "n": 4}}
+{"SHEAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "SHEAR"], "n": 4}}
+{"SHEEN": {"guesses": ["OLATE", "CIDER", "BUMPH", "SHEEN"], "n": 4}}
+{"SHEEP": {"guesses": ["OLATE", "CIDER", "BUMPH", "SHEEP"], "n": 4}}
+{"SHEER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "SHEER"], "n": 5}}
+{"SHEET": {"guesses": ["OLATE", "SEFER", "DEPTH", "SHEET"], "n": 4}}
+{"SHEIK": {"guesses": ["OLATE", "CIDER", "EKING", "SHEIK"], "n": 4}}
+{"SHELF": {"guesses": ["OLATE", "REBEL", "BAWDY", "SHELF"], "n": 4}}
+{"SHELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "SHELL"], "n": 4}}
+{"SHIED": {"guesses": ["OLATE", "CIDER", "SPIED", "SHIED"], "n": 4}}
+{"SHIFT": {"guesses": ["OLATE", "SHIRT", "SHIFT"], "n": 3}}
+{"SHINE": {"guesses": ["OLATE", "SIRUP", "SHINE"], "n": 3}}
+{"SHINY": {"guesses": ["OLATE", "PIRNS", "USING", "SHINY"], "n": 4}}
+{"SHIRE": {"guesses": ["OLATE", "SIRUP", "SHIRE"], "n": 3}}
+{"SHIRK": {"guesses": ["OLATE", "PIRNS", "ABASH", "SHIRK"], "n": 4}}
+{"SHIRT": {"guesses": ["OLATE", "SHIRT"], "n": 2}}
+{"SHOAL": {"guesses": ["OLATE", "SCRAM", "SHOAL"], "n": 3}}
+{"SHOCK": {"guesses": ["OLATE", "CRONY", "POOCH", "SHOCK"], "n": 4}}
+{"SHONE": {"guesses": ["OLATE", "CORPS", "SHONE"], "n": 3}}
+{"SHOOK": {"guesses": ["OLATE", "CRONY", "SPOOF", "SHOOK"], "n": 4}}
+{"SHOOT": {"guesses": ["OLATE", "SHIRT", "MARON", "SHOOT"], "n": 4}}
+{"SHORE": {"guesses": ["OLATE", "CORPS", "BANDH", "SHORE"], "n": 4}}
+{"SHORN": {"guesses": ["OLATE", "CRONY", "SHORN"], "n": 3}}
+{"SHORT": {"guesses": ["OLATE", "SHIRT", "SHORT"], "n": 3}}
+{"SHOUT": {"guesses": ["OLATE", "SHIRT", "MARON", "SHOUT"], "n": 4}}
+{"SHOVE": {"guesses": ["OLATE", "CORPS", "SHONE", "SHOVE"], "n": 4}}
+{"SHOWN": {"guesses": ["OLATE", "CRONY", "SPOON", "SHOWN"], "n": 4}}
+{"SHOWY": {"guesses": ["OLATE", "CRONY", "BAWDS", "SHOWY"], "n": 4}}
+{"SHREW": {"guesses": ["OLATE", "CIDER", "PAGAN", "SHREW"], "n": 4}}
+{"SHRUB": {"guesses": ["OLATE", "PIRNS", "SHRUB"], "n": 3}}
+{"SHRUG": {"guesses": ["OLATE", "PIRNS", "SHRUB", "SHRUG"], "n": 4}}
+{"SHUCK": {"guesses": ["OLATE", "PIRNS", "CHASM", "SHUCK"], "n": 4}}
+{"SHUNT": {"guesses": ["OLATE", "SHIRT", "SHUNT"], "n": 3}}
+{"SHUSH": {"guesses": ["OLATE", "PIRNS", "CHASM", "SHUSH"], "n": 4}}
+{"SHYLY": {"guesses": ["OLATE", "SILLY", "SURLY", "SHYLY"], "n": 4}}
+{"SIEGE": {"guesses": ["OLATE", "SIRUP", "SIEGE"], "n": 3}}
+{"SIEVE": {"guesses": ["OLATE", "SIRUP", "SIEGE", "SIEVE"], "n": 4}}
+{"SIGHT": {"guesses": ["OLATE", "SHIRT", "SIGHT"], "n": 3}}
+{"SIGMA": {"guesses": ["OLATE", "RYNDS", "SUMAC", "SIGMA"], "n": 4}}
+{"SILKY": {"guesses": ["OLATE", "SILLY", "SILKY"], "n": 3}}
+{"SILLY": {"guesses": ["OLATE", "SILLY"], "n": 2}}
+{"SINCE": {"guesses": ["OLATE", "SIRUP", "SIEGE", "SINCE"], "n": 4}}
+{"SINEW": {"guesses": ["OLATE", "CIDER", "PAGAN", "SINEW"], "n": 4}}
+{"SINGE": {"guesses": ["OLATE", "SIRUP", "SIEGE", "SINGE"], "n": 4}}
+{"SIREN": {"guesses": ["OLATE", "CIDER", "SAUCE", "SIREN"], "n": 4}}
+{"SISSY": {"guesses": ["OLATE", "PIRNS", "SISSY"], "n": 3}}
+{"SIXTH": {"guesses": ["OLATE", "HINDS", "SIXTH"], "n": 3}}
+{"SIXTY": {"guesses": ["OLATE", "HINDS", "SIXTY"], "n": 3}}
+{"SKATE": {"guesses": ["OLATE", "STRIG", "SKATE"], "n": 3}}
+{"SKIER": {"guesses": ["OLATE", "CIDER", "INNER", "SKIER"], "n": 4}}
+{"SKIFF": {"guesses": ["OLATE", "PIRNS", "SWISH", "SKIFF"], "n": 4}}
+{"SKILL": {"guesses": ["OLATE", "SILLY", "WACKY", "SKILL"], "n": 4}}
+{"SKIMP": {"guesses": ["OLATE", "PIRNS", "SKIMP"], "n": 3}}
+{"SKIRT": {"guesses": ["OLATE", "SHIRT", "SKIRT"], "n": 3}}
+{"SKULK": {"guesses": ["OLATE", "SILLY", "SKULK"], "n": 3}}
+{"SKULL": {"guesses": ["OLATE", "SILLY", "SKULL"], "n": 3}}
+{"SKUNK": {"guesses": ["OLATE", "PIRNS", "SKUNK"], "n": 3}}
+{"SLACK": {"guesses": ["OLATE", "NICKS", "SLACK"], "n": 3}}
+{"SLAIN": {"guesses": ["OLATE", "NICKS", "SLAIN"], "n": 3}}
+{"SLANG": {"guesses": ["OLATE", "NICKS", "SLANG"], "n": 3}}
+{"SLANT": {"guesses": ["OLATE", "PLANT", "SLANT"], "n": 3}}
+{"SLASH": {"guesses": ["OLATE", "NICKS", "SLASH"], "n": 3}}
+{"SLATE": {"guesses": ["OLATE", "CAMPS", "SLATE"], "n": 3}}
+{"SLAVE": {"guesses": ["OLATE", "BRING", "CAMPS", "SLAVE"], "n": 4}}
+{"SLEEK": {"guesses": ["OLATE", "FUSED", "SLEEP", "SLEEK"], "n": 4}}
+{"SLEEP": {"guesses": ["OLATE", "FUSED", "SLEEP"], "n": 3}}
+{"SLEET": {"guesses": ["OLATE", "FLEET", "SLEET"], "n": 3}}
+{"SLEPT": {"guesses": ["OLATE", "FLEET", "SLEPT"], "n": 3}}
+{"SLICE": {"guesses": ["OLATE", "MIDST", "SLICE"], "n": 3}}
+{"SLICK": {"guesses": ["OLATE", "SNUCK", "SLICK"], "n": 3}}
+{"SLIDE": {"guesses": ["OLATE", "MIDST", "SLIDE"], "n": 3}}
+{"SLIME": {"guesses": ["OLATE", "MIDST", "SLIME"], "n": 3}}
+{"SLIMY": {"guesses": ["OLATE", "SNUCK", "SLYLY", "SLIMY"], "n": 4}}
+{"SLING": {"guesses": ["OLATE", "SNUCK", "SLING"], "n": 3}}
+{"SLINK": {"guesses": ["OLATE", "SNUCK", "SLINK"], "n": 3}}
+{"SLOOP": {"guesses": ["OLATE", "BUFOS", "SLOOP"], "n": 3}}
+{"SLOPE": {"guesses": ["OLATE", "BANGS", "SAUCE", "SLOPE"], "n": 4}}
+{"SLOSH": {"guesses": ["OLATE", "BUFOS", "SLOSH"], "n": 3}}
+{"SLOTH": {"guesses": ["OLATE", "CLOTH", "SLOTH"], "n": 3}}
+{"SLUMP": {"guesses": ["OLATE", "SNUCK", "SLURP", "SLUMP"], "n": 4}}
+{"SLUNG": {"guesses": ["OLATE", "SNUCK", "SLUNG"], "n": 3}}
+{"SLUNK": {"guesses": ["OLATE", "SNUCK", "SLUNK"], "n": 3}}
+{"SLURP": {"guesses": ["OLATE", "SNUCK", "SLURP"], "n": 3}}
+{"SLUSH": {"guesses": ["OLATE", "SNUCK", "SLURP", "SLUSH"], "n": 4}}
+{"SLYLY": {"guesses": ["OLATE", "SNUCK", "SLYLY"], "n": 3}}
+{"SMACK": {"guesses": ["OLATE", "CHURN", "ABACK", "SMACK"], "n": 4}}
+{"SMALL": {"guesses": ["OLATE", "CRIPS", "SMALL"], "n": 3}}
+{"SMART": {"guesses": ["OLATE", "FRISK", "SMART"], "n": 3}}
+{"SMASH": {"guesses": ["OLATE", "CHURN", "SMASH"], "n": 3}}
+{"SMEAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "SMEAR"], "n": 4}}
+{"SMELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "SMELL"], "n": 4}}
+{"SMELT": {"guesses": ["OLATE", "MIDST", "SMELT"], "n": 3}}
+{"SMILE": {"guesses": ["OLATE", "GILDS", "SMILE"], "n": 3}}
+{"SMIRK": {"guesses": ["OLATE", "PIRNS", "ABASH", "SMIRK"], "n": 4}}
+{"SMITE": {"guesses": ["OLATE", "BUMPH", "SMITE"], "n": 3}}
+{"SMITH": {"guesses": ["OLATE", "HINDS", "SMITH"], "n": 3}}
+{"SMOCK": {"guesses": ["OLATE", "CRONY", "POOCH", "SMOCK"], "n": 4}}
+{"SMOKE": {"guesses": ["OLATE", "CORPS", "SHONE", "SMOKE"], "n": 4}}
+{"SMOKY": {"guesses": ["OLATE", "CRONY", "BAWDS", "SMOKY"], "n": 4}}
+{"SMOTE": {"guesses": ["OLATE", "ROUTE", "SMOTE"], "n": 3}}
+{"SNACK": {"guesses": ["OLATE", "CHURN", "KNACK", "SNACK"], "n": 4}}
+{"SNAIL": {"guesses": ["OLATE", "CRIPS", "SNAIL"], "n": 3}}
+{"SNAKE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "SNAKE"], "n": 4}}
+{"SNAKY": {"guesses": ["OLATE", "CHURN", "SPANK", "SNAKY"], "n": 4}}
+{"SNARE": {"guesses": ["OLATE", "CRIPS", "SHARE", "SNARE"], "n": 4}}
+{"SNARL": {"guesses": ["OLATE", "CRIPS", "SNARL"], "n": 3}}
+{"SNEAK": {"guesses": ["OLATE", "APGAR", "SNEAK"], "n": 3}}
+{"SNEER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "SNEER"], "n": 5}}
+{"SNIDE": {"guesses": ["OLATE", "SIRUP", "SHINE", "SNIDE"], "n": 4}}
+{"SNIFF": {"guesses": ["OLATE", "PIRNS", "SNIFF"], "n": 3}}
+{"SNIPE": {"guesses": ["OLATE", "SIRUP", "ACENE", "SNIPE"], "n": 4}}
+{"SNOOP": {"guesses": ["OLATE", "CRONY", "SPOON", "SNOOP"], "n": 4}}
+{"SNORE": {"guesses": ["OLATE", "CORPS", "BANDH", "SNORE"], "n": 4}}
+{"SNORT": {"guesses": ["OLATE", "SHIRT", "MARON", "SNORT"], "n": 4}}
+{"SNOUT": {"guesses": ["OLATE", "SHIRT", "PECAN", "SNOUT"], "n": 4}}
+{"SNOWY": {"guesses": ["OLATE", "CRONY", "SNOWY"], "n": 3}}
+{"SNUCK": {"guesses": ["OLATE", "PIRNS", "SNUCK"], "n": 3}}
+{"SNUFF": {"guesses": ["OLATE", "PIRNS", "SNUCK", "SNUFF"], "n": 4}}
+{"SOAPY": {"guesses": ["OLATE", "CHIRP", "SOAPY"], "n": 3}}
+{"SOBER": {"guesses": ["OLATE", "RYNDS", "SOBER"], "n": 3}}
+{"SOGGY": {"guesses": ["OLATE", "CRONY", "BAWDS", "MOSSY", "SOGGY"], "n": 5}}
+{"SOLAR": {"guesses": ["OLATE", "SCRAM", "SOLAR"], "n": 3}}
+{"SOLID": {"guesses": ["OLATE", "GILLY", "SOLID"], "n": 3}}
+{"SOLVE": {"guesses": ["OLATE", "LOUSE", "SOLVE"], "n": 3}}
+{"SONAR": {"guesses": ["OLATE", "MARON", "SONAR"], "n": 3}}
+{"SONIC": {"guesses": ["OLATE", "CRONY", "SCION", "SONIC"], "n": 4}}
+{"SOOTH": {"guesses": ["OLATE", "SHORN", "SOOTH"], "n": 3}}
+{"SOOTY": {"guesses": ["OLATE", "SHORN", "SOOTY"], "n": 3}}
+{"SORRY": {"guesses": ["OLATE", "CRONY", "DOWRY", "SORRY"], "n": 4}}
+{"SOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "BAWDS", "SOUND"], "n": 5}}
+{"SOUTH": {"guesses": ["OLATE", "SHORN", "SOUTH"], "n": 3}}
+{"SOWER": {"guesses": ["OLATE", "RYNDS", "SOBER", "SOWER"], "n": 4}}
+{"SPACE": {"guesses": ["OLATE", "CRIPS", "SPACE"], "n": 3}}
+{"SPADE": {"guesses": ["OLATE", "CRIPS", "SPADE"], "n": 3}}
+{"SPANK": {"guesses": ["OLATE", "CHURN", "SPANK"], "n": 3}}
+{"SPARE": {"guesses": ["OLATE", "CRIPS", "SPARE"], "n": 3}}
+{"SPARK": {"guesses": ["OLATE", "CHURN", "DWARF", "SPARK"], "n": 4}}
+{"SPASM": {"guesses": ["OLATE", "CHURN", "SWAMI", "SPASM"], "n": 4}}
+{"SPAWN": {"guesses": ["OLATE", "CHURN", "AGAIN", "SPAWN"], "n": 4}}
+{"SPEAK": {"guesses": ["OLATE", "APGAR", "SPEAK"], "n": 3}}
+{"SPEAR": {"guesses": ["OLATE", "APGAR", "SPEAR"], "n": 3}}
+{"SPECK": {"guesses": ["OLATE", "CIDER", "BEECH", "SPECK"], "n": 4}}
+{"SPEED": {"guesses": ["OLATE", "CIDER", "BUFOS", "SPEED"], "n": 4}}
+{"SPELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "SPELL"], "n": 4}}
+{"SPELT": {"guesses": ["OLATE", "MIDST", "SPELT"], "n": 3}}
+{"SPEND": {"guesses": ["OLATE", "CIDER", "BANGS", "SPEND"], "n": 4}}
+{"SPENT": {"guesses": ["OLATE", "SEFER", "SWEPT", "SPENT"], "n": 4}}
+{"SPERM": {"guesses": ["OLATE", "CIDER", "FURRS", "SPERM"], "n": 4}}
+{"SPICE": {"guesses": ["OLATE", "SIRUP", "ACENE", "SPICE"], "n": 4}}
+{"SPICY": {"guesses": ["OLATE", "PIRNS", "SKIMP", "SPICY"], "n": 4}}
+{"SPIED": {"guesses": ["OLATE", "CIDER", "SPIED"], "n": 3}}
+{"SPIEL": {"guesses": ["OLATE", "REBEL", "CAMPS", "SPIEL"], "n": 4}}
+{"SPIKE": {"guesses": ["OLATE", "SIRUP", "ACENE", "SPIKE"], "n": 4}}
+{"SPIKY": {"guesses": ["OLATE", "PIRNS", "SKIMP", "SPIKY"], "n": 4}}
+{"SPILL": {"guesses": ["OLATE", "SILLY", "WACKY", "SPILL"], "n": 4}}
+{"SPILT": {"guesses": ["OLATE", "GUILT", "SPILT"], "n": 3}}
+{"SPINE": {"guesses": ["OLATE", "SIRUP", "ACENE", "SPINE"], "n": 4}}
+{"SPINY": {"guesses": ["OLATE", "PIRNS", "SPINY"], "n": 3}}
+{"SPIRE": {"guesses": ["OLATE", "SIRUP", "SPIRE"], "n": 3}}
+{"SPITE": {"guesses": ["OLATE", "BUMPH", "SPITE"], "n": 3}}
+{"SPLAT": {"guesses": ["OLATE", "FAULT", "SPLAT"], "n": 3}}
+{"SPLIT": {"guesses": ["OLATE", "GUILT", "SPLIT"], "n": 3}}
+{"SPOIL": {"guesses": ["OLATE", "GILLY", "SPOIL"], "n": 3}}
+{"SPOKE": {"guesses": ["OLATE", "CORPS", "SPOKE"], "n": 3}}
+{"SPOOF": {"guesses": ["OLATE", "CRONY", "SPOOF"], "n": 3}}
+{"SPOOK": {"guesses": ["OLATE", "CRONY", "SPOOF", "SPOOK"], "n": 4}}
+{"SPOOL": {"guesses": ["OLATE", "GILLY", "SPOOL"], "n": 3}}
+{"SPOON": {"guesses": ["OLATE", "CRONY", "SPOON"], "n": 3}}
+{"SPORE": {"guesses": ["OLATE", "CORPS", "PROSE", "SPORE"], "n": 4}}
+{"SPORT": {"guesses": ["OLATE", "SHIRT", "MARON", "SPORT"], "n": 4}}
+{"SPOUT": {"guesses": ["OLATE", "SHIRT", "PECAN", "SPOUT"], "n": 4}}
+{"SPRAY": {"guesses": ["OLATE", "RYNDS", "SPRAY"], "n": 3}}
+{"SPREE": {"guesses": ["OLATE", "SIRUP", "SPREE"], "n": 3}}
+{"SPRIG": {"guesses": ["OLATE", "PIRNS", "SPRIG"], "n": 3}}
+{"SPUNK": {"guesses": ["OLATE", "PIRNS", "SPUNK"], "n": 3}}
+{"SPURN": {"guesses": ["OLATE", "PIRNS", "SPURN"], "n": 3}}
+{"SPURT": {"guesses": ["OLATE", "SHIRT", "SPURT"], "n": 3}}
+{"SQUAD": {"guesses": ["OLATE", "RYNDS", "SQUAD"], "n": 3}}
+{"SQUAT": {"guesses": ["OLATE", "TACIT", "SQUAT"], "n": 3}}
+{"SQUIB": {"guesses": ["OLATE", "PIRNS", "SWISH", "SQUIB"], "n": 4}}
+{"STACK": {"guesses": ["OLATE", "FRISK", "STACK"], "n": 3}}
+{"STAFF": {"guesses": ["OLATE", "FRISK", "SHAFT", "STAFF"], "n": 4}}
+{"STAGE": {"guesses": ["OLATE", "CREEK", "PAGAN", "STAGE"], "n": 4}}
+{"STAID": {"guesses": ["OLATE", "FRISK", "STAID"], "n": 3}}
+{"STAIN": {"guesses": ["OLATE", "FRISK", "STAID", "STAIN"], "n": 4}}
+{"STAIR": {"guesses": ["OLATE", "FRISK", "STAIR"], "n": 3}}
+{"STAKE": {"guesses": ["OLATE", "CREEK", "STAKE"], "n": 3}}
+{"STALE": {"guesses": ["OLATE", "STALE"], "n": 2}}
+{"STALK": {"guesses": ["OLATE", "CHILL", "STALK"], "n": 3}}
+{"STALL": {"guesses": ["OLATE", "CHILL", "STALL"], "n": 3}}
+{"STAMP": {"guesses": ["OLATE", "FRISK", "STAND", "STAMP"], "n": 4}}
+{"STAND": {"guesses": ["OLATE", "FRISK", "STAND"], "n": 3}}
+{"STANK": {"guesses": ["OLATE", "FRISK", "STACK", "STANK"], "n": 4}}
+{"STARE": {"guesses": ["OLATE", "CREEK", "STARE"], "n": 3}}
+{"STARK": {"guesses": ["OLATE", "FRISK", "STARK"], "n": 3}}
+{"START": {"guesses": ["OLATE", "FRISK", "SMART", "START"], "n": 4}}
+{"STASH": {"guesses": ["OLATE", "FRISK", "STASH"], "n": 3}}
+{"STATE": {"guesses": ["OLATE", "STRIG", "STATE"], "n": 3}}
+{"STAVE": {"guesses": ["OLATE", "CREEK", "PAGAN", "STAVE"], "n": 4}}
+{"STEAD": {"guesses": ["OLATE", "TWEET", "MAKER", "STEAD"], "n": 4}}
+{"STEAK": {"guesses": ["OLATE", "TWEET", "MAKER", "STEAK"], "n": 4}}
+{"STEAL": {"guesses": ["OLATE", "PALMS", "STEAL"], "n": 3}}
+{"STEAM": {"guesses": ["OLATE", "TWEET", "MAKER", "STEAM"], "n": 4}}
+{"STEED": {"guesses": ["OLATE", "SEFER", "DEPTH", "STEED"], "n": 4}}
+{"STEEL": {"guesses": ["OLATE", "MIDST", "STEEL"], "n": 3}}
+{"STEEP": {"guesses": ["OLATE", "SEFER", "DEPTH", "STEEP"], "n": 4}}
+{"STEER": {"guesses": ["OLATE", "SEFER", "STEER"], "n": 3}}
+{"STEIN": {"guesses": ["OLATE", "SEFER", "SWEPT", "STEIN"], "n": 4}}
+{"STERN": {"guesses": ["OLATE", "SEFER", "STERN"], "n": 3}}
+{"STICK": {"guesses": ["OLATE", "SHIRT", "THINK", "STICK"], "n": 4}}
+{"STIFF": {"guesses": ["OLATE", "SHIRT", "THINK", "STIFF"], "n": 4}}
+{"STILL": {"guesses": ["OLATE", "GUILT", "STILL"], "n": 3}}
+{"STILT": {"guesses": ["OLATE", "GUILT", "SPILT", "STILT"], "n": 4}}
+{"STING": {"guesses": ["OLATE", "SHIRT", "THINK", "STING"], "n": 4}}
+{"STINK": {"guesses": ["OLATE", "SHIRT", "THINK", "STINK"], "n": 4}}
+{"STINT": {"guesses": ["OLATE", "SHIRT", "MARON", "STINT"], "n": 4}}
+{"STOCK": {"guesses": ["OLATE", "SHIRT", "POOCH", "STOCK"], "n": 4}}
+{"STOIC": {"guesses": ["OLATE", "SHIRT", "STOIC"], "n": 3}}
+{"STOKE": {"guesses": ["OLATE", "TROVE", "STONE", "STOKE"], "n": 4}}
+{"STOLE": {"guesses": ["OLATE", "STOLE"], "n": 2}}
+{"STOMP": {"guesses": ["OLATE", "SHIRT", "POOCH", "STOMP"], "n": 4}}
+{"STONE": {"guesses": ["OLATE", "TROVE", "STONE"], "n": 3}}
+{"STONY": {"guesses": ["OLATE", "SHIRT", "POOCH", "STONY"], "n": 4}}
+{"STOOD": {"guesses": ["OLATE", "SHIRT", "POOCH", "STOOD"], "n": 4}}
+{"STOOL": {"guesses": ["OLATE", "MOULT", "STOOL"], "n": 3}}
+{"STOOP": {"guesses": ["OLATE", "SHIRT", "POOCH", "STOOP"], "n": 4}}
+{"STORE": {"guesses": ["OLATE", "TROVE", "STORE"], "n": 3}}
+{"STORK": {"guesses": ["OLATE", "SHIRT", "MAKER", "STORK"], "n": 4}}
+{"STORM": {"guesses": ["OLATE", "SHIRT", "MAKER", "STORM"], "n": 4}}
+{"STORY": {"guesses": ["OLATE", "SHIRT", "MAKER", "STORY"], "n": 4}}
+{"STOUT": {"guesses": ["OLATE", "SHIRT", "PECAN", "STOUT"], "n": 4}}
+{"STOVE": {"guesses": ["OLATE", "TROVE", "STOVE"], "n": 3}}
+{"STRAP": {"guesses": ["OLATE", "TACIT", "WARTY", "STRAP"], "n": 4}}
+{"STRAW": {"guesses": ["OLATE", "TACIT", "WARTY", "STRAW"], "n": 4}}
+{"STRAY": {"guesses": ["OLATE", "TACIT", "WARTY", "STRAY"], "n": 4}}
+{"STRIP": {"guesses": ["OLATE", "SHIRT", "STRIP"], "n": 3}}
+{"STRUT": {"guesses": ["OLATE", "SHIRT", "STRUT"], "n": 3}}
+{"STUCK": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUCK"], "n": 4}}
+{"STUDY": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUDY"], "n": 4}}
+{"STUFF": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUFF"], "n": 4}}
+{"STUMP": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUMP"], "n": 4}}
+{"STUNG": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUNG"], "n": 4}}
+{"STUNK": {"guesses": ["OLATE", "SHIRT", "FUNKY", "STUNK"], "n": 4}}
+{"STUNT": {"guesses": ["OLATE", "SHIRT", "STUNT"], "n": 3}}
+{"STYLE": {"guesses": ["OLATE", "TITLE", "STYLE"], "n": 3}}
+{"SUAVE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "USAGE", "SUAVE"], "n": 5}}
+{"SUGAR": {"guesses": ["OLATE", "RYNDS", "SCRAM", "SUGAR"], "n": 4}}
+{"SUING": {"guesses": ["OLATE", "PIRNS", "USING", "SUING"], "n": 4}}
+{"SUITE": {"guesses": ["OLATE", "BUMPH", "SAUCE", "SUITE"], "n": 4}}
+{"SULKY": {"guesses": ["OLATE", "SILLY", "SULKY"], "n": 3}}
+{"SULLY": {"guesses": ["OLATE", "SILLY", "SULLY"], "n": 3}}
+{"SUMAC": {"guesses": ["OLATE", "RYNDS", "SUMAC"], "n": 3}}
+{"SUNNY": {"guesses": ["OLATE", "PIRNS", "SKUNK", "SUNNY"], "n": 4}}
+{"SUPER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "SUPER"], "n": 5}}
+{"SURER": {"guesses": ["OLATE", "CIDER", "SEFER", "MARON", "SURER"], "n": 5}}
+{"SURGE": {"guesses": ["OLATE", "SIRUP", "SURGE"], "n": 3}}
+{"SURLY": {"guesses": ["OLATE", "SILLY", "SURLY"], "n": 3}}
+{"SUSHI": {"guesses": ["OLATE", "PIRNS", "SWISH", "SUSHI"], "n": 4}}
+{"SWAMI": {"guesses": ["OLATE", "CHURN", "SWAMI"], "n": 3}}
+{"SWAMP": {"guesses": ["OLATE", "CHURN", "SWAMI", "SWAMP"], "n": 4}}
+{"SWARM": {"guesses": ["OLATE", "CHURN", "DWARF", "SWARM"], "n": 4}}
+{"SWASH": {"guesses": ["OLATE", "CHURN", "SMASH", "SWASH"], "n": 4}}
+{"SWATH": {"guesses": ["OLATE", "WRATH", "SWATH"], "n": 3}}
+{"SWEAR": {"guesses": ["OLATE", "APGAR", "DHOWS", "SWEAR"], "n": 4}}
+{"SWEAT": {"guesses": ["OLATE", "TWEET", "SWEAT"], "n": 3}}
+{"SWEEP": {"guesses": ["OLATE", "CIDER", "BUMPH", "SWEEP"], "n": 4}}
+{"SWEET": {"guesses": ["OLATE", "SEFER", "DEPTH", "SWEET"], "n": 4}}
+{"SWELL": {"guesses": ["OLATE", "REBEL", "HAWMS", "SWELL"], "n": 4}}
+{"SWEPT": {"guesses": ["OLATE", "SEFER", "SWEPT"], "n": 3}}
+{"SWIFT": {"guesses": ["OLATE", "SHIRT", "MARON", "SWIFT"], "n": 4}}
+{"SWILL": {"guesses": ["OLATE", "SILLY", "WACKY", "SWILL"], "n": 4}}
+{"SWINE": {"guesses": ["OLATE", "SIRUP", "SHINE", "SWINE"], "n": 4}}
+{"SWING": {"guesses": ["OLATE", "PIRNS", "USING", "SWING"], "n": 4}}
+{"SWIRL": {"guesses": ["OLATE", "SILLY", "SWIRL"], "n": 3}}
+{"SWISH": {"guesses": ["OLATE", "PIRNS", "SWISH"], "n": 3}}
+{"SWOON": {"guesses": ["OLATE", "CRONY", "SPOON", "SWOON"], "n": 4}}
+{"SWOOP": {"guesses": ["OLATE", "CRONY", "SPOOF", "SWOOP"], "n": 4}}
+{"SWORD": {"guesses": ["OLATE", "CRONY", "SWORD"], "n": 3}}
+{"SWORE": {"guesses": ["OLATE", "CORPS", "BANDH", "SWORE"], "n": 4}}
+{"SWORN": {"guesses": ["OLATE", "CRONY", "SHORN", "SWORN"], "n": 4}}
+{"SWUNG": {"guesses": ["OLATE", "PIRNS", "SKUNK", "SWUNG"], "n": 4}}
+{"SYNOD": {"guesses": ["OLATE", "CRONY", "SYNOD"], "n": 3}}
+{"SYRUP": {"guesses": ["OLATE", "PIRNS", "SYRUP"], "n": 3}}
+{"TABBY": {"guesses": ["OLATE", "TACIT", "BANDH", "TABBY"], "n": 4}}
+{"TABLE": {"guesses": ["OLATE", "TABLE"], "n": 2}}
+{"TABOO": {"guesses": ["OLATE", "BORGO", "TABOO"], "n": 3}}
+{"TACIT": {"guesses": ["OLATE", "TACIT"], "n": 2}}
+{"TACKY": {"guesses": ["OLATE", "TACIT", "TACKY"], "n": 3}}
+{"TAFFY": {"guesses": ["OLATE", "TACIT", "BANDH", "TAFFY"], "n": 4}}
+{"TAINT": {"guesses": ["OLATE", "TACIT", "TAINT"], "n": 3}}
+{"TAKEN": {"guesses": ["OLATE", "TWEET", "MAKER", "TAKEN"], "n": 4}}
+{"TAKER": {"guesses": ["OLATE", "TWEET", "MAKER", "TAKER"], "n": 4}}
+{"TALLY": {"guesses": ["OLATE", "FAULT", "TALLY"], "n": 3}}
+{"TALON": {"guesses": ["OLATE", "TOTAL", "TALON"], "n": 3}}
+{"TAMER": {"guesses": ["OLATE", "TWEET", "MAKER", "TAMER"], "n": 4}}
+{"TANGO": {"guesses": ["OLATE", "BORGO", "TANGO"], "n": 3}}
+{"TANGY": {"guesses": ["OLATE", "TACIT", "BANDH", "TANGY"], "n": 4}}
+{"TAPER": {"guesses": ["OLATE", "TWEET", "MAKER", "TAPER"], "n": 4}}
+{"TAPIR": {"guesses": ["OLATE", "TACIT", "TAPIR"], "n": 3}}
+{"TARDY": {"guesses": ["OLATE", "TACIT", "BANDH", "TARDY"], "n": 4}}
+{"TAROT": {"guesses": ["OLATE", "BORGO", "TAROT"], "n": 3}}
+{"TASTE": {"guesses": ["OLATE", "BUCHU", "TEPID", "TASTE"], "n": 4}}
+{"TASTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "TASTY"], "n": 4}}
+{"TATTY": {"guesses": ["OLATE", "PIRNS", "TACIT", "TATTY"], "n": 4}}
+{"TAUNT": {"guesses": ["OLATE", "TACIT", "TAUNT"], "n": 3}}
+{"TAWNY": {"guesses": ["OLATE", "TACIT", "BANDH", "TAWNY"], "n": 4}}
+{"TEACH": {"guesses": ["OLATE", "MERCY", "TEACH"], "n": 3}}
+{"TEARY": {"guesses": ["OLATE", "MERCY", "TEARY"], "n": 3}}
+{"TEASE": {"guesses": ["OLATE", "CREEK", "TEASE"], "n": 3}}
+{"TEDDY": {"guesses": ["OLATE", "SEFER", "TEPID", "TEDDY"], "n": 4}}
+{"TEETH": {"guesses": ["OLATE", "TENTH", "TEETH"], "n": 3}}
+{"TEMPO": {"guesses": ["OLATE", "TOTEM", "TEMPO"], "n": 3}}
+{"TENET": {"guesses": ["OLATE", "SEFER", "BEGET", "TENET"], "n": 4}}
+{"TENOR": {"guesses": ["OLATE", "TOTEM", "TENOR"], "n": 3}}
+{"TENSE": {"guesses": ["OLATE", "CHIRP", "TENSE"], "n": 3}}
+{"TENTH": {"guesses": ["OLATE", "TENTH"], "n": 2}}
+{"TEPEE": {"guesses": ["OLATE", "CHIRP", "TEPEE"], "n": 3}}
+{"TEPID": {"guesses": ["OLATE", "SEFER", "TEPID"], "n": 3}}
+{"TERRA": {"guesses": ["OLATE", "TWEET", "TERRA"], "n": 3}}
+{"TERSE": {"guesses": ["OLATE", "CHIRP", "TERSE"], "n": 3}}
+{"TESTY": {"guesses": ["OLATE", "TENTH", "TESTY"], "n": 3}}
+{"THANK": {"guesses": ["OLATE", "FRISK", "THANK"], "n": 3}}
+{"THEFT": {"guesses": ["OLATE", "SEFER", "THEFT"], "n": 3}}
+{"THEIR": {"guesses": ["OLATE", "SEFER", "THEIR"], "n": 3}}
+{"THEME": {"guesses": ["OLATE", "CHIRP", "THESE", "THEME"], "n": 4}}
+{"THERE": {"guesses": ["OLATE", "CHIRP", "THERE"], "n": 3}}
+{"THESE": {"guesses": ["OLATE", "CHIRP", "THESE"], "n": 3}}
+{"THETA": {"guesses": ["OLATE", "EARTH", "THETA"], "n": 3}}
+{"THICK": {"guesses": ["OLATE", "SHIRT", "THINK", "THICK"], "n": 4}}
+{"THIEF": {"guesses": ["OLATE", "SEFER", "THIEF"], "n": 3}}
+{"THIGH": {"guesses": ["OLATE", "SHIRT", "THINK", "THIGH"], "n": 4}}
+{"THING": {"guesses": ["OLATE", "SHIRT", "THINK", "THING"], "n": 4}}
+{"THINK": {"guesses": ["OLATE", "SHIRT", "THINK"], "n": 3}}
+{"THIRD": {"guesses": ["OLATE", "SHIRT", "THIRD"], "n": 3}}
+{"THONG": {"guesses": ["OLATE", "SHIRT", "THONG"], "n": 3}}
+{"THORN": {"guesses": ["OLATE", "SHIRT", "THORN"], "n": 3}}
+{"THOSE": {"guesses": ["OLATE", "TROVE", "THOSE"], "n": 3}}
+{"THREE": {"guesses": ["OLATE", "CHIRP", "THREE"], "n": 3}}
+{"THREW": {"guesses": ["OLATE", "SEFER", "THREW"], "n": 3}}
+{"THROB": {"guesses": ["OLATE", "SHIRT", "BALER", "THROB"], "n": 4}}
+{"THROW": {"guesses": ["OLATE", "SHIRT", "BALER", "THROW"], "n": 4}}
+{"THRUM": {"guesses": ["OLATE", "SHIRT", "THRUM"], "n": 3}}
+{"THUMB": {"guesses": ["OLATE", "SHIRT", "BALER", "THUMB"], "n": 4}}
+{"THUMP": {"guesses": ["OLATE", "SHIRT", "BALER", "THUMP"], "n": 4}}
+{"THYME": {"guesses": ["OLATE", "CHIRP", "THESE", "THYME"], "n": 4}}
+{"TIARA": {"guesses": ["OLATE", "FRISK", "TIARA"], "n": 3}}
+{"TIBIA": {"guesses": ["OLATE", "TACIT", "TIBIA"], "n": 3}}
+{"TIDAL": {"guesses": ["OLATE", "FAULT", "VITAL", "TIDAL"], "n": 4}}
+{"TIGER": {"guesses": ["OLATE", "SEFER", "BRING", "TIGER"], "n": 4}}
+{"TIGHT": {"guesses": ["OLATE", "SHIRT", "FLOWN", "MIGHT", "TIGHT"], "n": 5}}
+{"TILDE": {"guesses": ["OLATE", "TITLE", "TILDE"], "n": 3}}
+{"TIMER": {"guesses": ["OLATE", "SEFER", "BRING", "TIMER"], "n": 4}}
+{"TIMID": {"guesses": ["OLATE", "SHIRT", "TUNIC", "TIMID"], "n": 4}}
+{"TIPSY": {"guesses": ["OLATE", "SHIRT", "TIPSY"], "n": 3}}
+{"TITAN": {"guesses": ["OLATE", "TACIT", "TITAN"], "n": 3}}
+{"TITHE": {"guesses": ["OLATE", "CHIRP", "TITHE"], "n": 3}}
+{"TITLE": {"guesses": ["OLATE", "TITLE"], "n": 2}}
+{"TOAST": {"guesses": ["OLATE", "ACERB", "TOAST"], "n": 3}}
+{"TODAY": {"guesses": ["OLATE", "BORGO", "TOPAZ", "TODAY"], "n": 4}}
+{"TODDY": {"guesses": ["OLATE", "SHIRT", "TODDY"], "n": 3}}
+{"TOKEN": {"guesses": ["OLATE", "TOTEM", "TOKEN"], "n": 3}}
+{"TONAL": {"guesses": ["OLATE", "TOTAL", "TONAL"], "n": 3}}
+{"TONGA": {"guesses": ["OLATE", "BORGO", "TONGA"], "n": 3}}
+{"TONIC": {"guesses": ["OLATE", "SHIRT", "PECAN", "TONIC"], "n": 4}}
+{"TOOTH": {"guesses": ["OLATE", "SHORN", "TOOTH"], "n": 3}}
+{"TOPAZ": {"guesses": ["OLATE", "BORGO", "TOPAZ"], "n": 3}}
+{"TOPIC": {"guesses": ["OLATE", "SHIRT", "PECAN", "TOPIC"], "n": 4}}
+{"TORCH": {"guesses": ["OLATE", "SHIRT", "TORCH"], "n": 3}}
+{"TORSO": {"guesses": ["OLATE", "SHIRT", "SAUCE", "TORSO"], "n": 4}}
+{"TORUS": {"guesses": ["OLATE", "SHIRT", "SAUCE", "TORUS"], "n": 4}}
+{"TOTAL": {"guesses": ["OLATE", "TOTAL"], "n": 2}}
+{"TOTEM": {"guesses": ["OLATE", "TOTEM"], "n": 2}}
+{"TOUCH": {"guesses": ["OLATE", "SHIRT", "BANGS", "TOUCH"], "n": 4}}
+{"TOUGH": {"guesses": ["OLATE", "SHIRT", "BANGS", "TOUGH"], "n": 4}}
+{"TOWEL": {"guesses": ["OLATE", "MOTEL", "TOWEL"], "n": 3}}
+{"TOWER": {"guesses": ["OLATE", "TOTEM", "TOKEN", "TOWER"], "n": 4}}
+{"TOXIC": {"guesses": ["OLATE", "SHIRT", "PECAN", "TOXIC"], "n": 4}}
+{"TOXIN": {"guesses": ["OLATE", "SHIRT", "PECAN", "TOXIN"], "n": 4}}
+{"TRACE": {"guesses": ["OLATE", "CREEK", "TRACE"], "n": 3}}
+{"TRACK": {"guesses": ["OLATE", "FRISK", "TRACK"], "n": 3}}
+{"TRACT": {"guesses": ["OLATE", "FRISK", "TRACT"], "n": 3}}
+{"TRADE": {"guesses": ["OLATE", "CREEK", "TRADE"], "n": 3}}
+{"TRAIL": {"guesses": ["OLATE", "CHILL", "TRAIL"], "n": 3}}
+{"TRAIN": {"guesses": ["OLATE", "FRISK", "TRAIT", "TRAIN"], "n": 4}}
+{"TRAIT": {"guesses": ["OLATE", "FRISK", "TRAIT"], "n": 3}}
+{"TRAMP": {"guesses": ["OLATE", "FRISK", "TRACT", "TRAMP"], "n": 4}}
+{"TRASH": {"guesses": ["OLATE", "FRISK", "TRASH"], "n": 3}}
+{"TRAWL": {"guesses": ["OLATE", "CHILL", "TRAWL"], "n": 3}}
+{"TREAD": {"guesses": ["OLATE", "TWEET", "TREAD"], "n": 3}}
+{"TREAT": {"guesses": ["OLATE", "TWEET", "TREAT"], "n": 3}}
+{"TREND": {"guesses": ["OLATE", "SEFER", "INERT", "TREND"], "n": 4}}
+{"TRIAD": {"guesses": ["OLATE", "TACIT", "TRIAD"], "n": 3}}
+{"TRIAL": {"guesses": ["OLATE", "FAULT", "VITAL", "TRIAL"], "n": 4}}
+{"TRIBE": {"guesses": ["OLATE", "CHIRP", "TRIBE"], "n": 3}}
+{"TRICE": {"guesses": ["OLATE", "CHIRP", "TRICE"], "n": 3}}
+{"TRICK": {"guesses": ["OLATE", "SHIRT", "TRICK"], "n": 3}}
+{"TRIED": {"guesses": ["OLATE", "SEFER", "THREW", "TRIED"], "n": 4}}
+{"TRIPE": {"guesses": ["OLATE", "CHIRP", "TRIPE"], "n": 3}}
+{"TRITE": {"guesses": ["OLATE", "BUMPH", "WRITE", "TRITE"], "n": 4}}
+{"TROLL": {"guesses": ["OLATE", "MOULT", "TROLL"], "n": 3}}
+{"TROOP": {"guesses": ["OLATE", "SHIRT", "ROTOR", "TROOP"], "n": 4}}
+{"TROPE": {"guesses": ["OLATE", "TROVE", "TROPE"], "n": 3}}
+{"TROUT": {"guesses": ["OLATE", "SHIRT", "BANGS", "TROUT"], "n": 4}}
+{"TROVE": {"guesses": ["OLATE", "TROVE"], "n": 2}}
+{"TRUCE": {"guesses": ["OLATE", "CHIRP", "TRUCE"], "n": 3}}
+{"TRUCK": {"guesses": ["OLATE", "SHIRT", "TRUCK"], "n": 3}}
+{"TRUER": {"guesses": ["OLATE", "SEFER", "BRING", "TRUER"], "n": 4}}
+{"TRULY": {"guesses": ["OLATE", "GUILT", "TRULY"], "n": 3}}
+{"TRUMP": {"guesses": ["OLATE", "SHIRT", "TRUCK", "TRUMP"], "n": 4}}
+{"TRUNK": {"guesses": ["OLATE", "SHIRT", "TRUCK", "TRUNK"], "n": 4}}
+{"TRUSS": {"guesses": ["OLATE", "SHIRT", "TRUSS"], "n": 3}}
+{"TRUST": {"guesses": ["OLATE", "SHIRT", "CRUST", "TRUST"], "n": 4}}
+{"TRUTH": {"guesses": ["OLATE", "HINDS", "TRUTH"], "n": 3}}
+{"TRYST": {"guesses": ["OLATE", "SHIRT", "CRUST", "TRYST"], "n": 4}}
+{"TUBAL": {"guesses": ["OLATE", "FAULT", "TUBAL"], "n": 3}}
+{"TUBER": {"guesses": ["OLATE", "SEFER", "BRING", "TUBER"], "n": 4}}
+{"TULIP": {"guesses": ["OLATE", "GUILT", "TULIP"], "n": 3}}
+{"TULLE": {"guesses": ["OLATE", "TITLE", "TULLE"], "n": 3}}
+{"TUMOR": {"guesses": ["OLATE", "SHIRT", "ROTOR", "TUMOR"], "n": 4}}
+{"TUNIC": {"guesses": ["OLATE", "SHIRT", "TUNIC"], "n": 3}}
+{"TURBO": {"guesses": ["OLATE", "SHIRT", "ROTOR", "TURBO"], "n": 4}}
+{"TUTOR": {"guesses": ["OLATE", "SHIRT", "ROTOR", "TUTOR"], "n": 4}}
+{"TWANG": {"guesses": ["OLATE", "FRISK", "ADAPT", "TWANG"], "n": 4}}
+{"TWEAK": {"guesses": ["OLATE", "TWEET", "TWEAK"], "n": 3}}
+{"TWEED": {"guesses": ["OLATE", "SEFER", "TWEET", "TWEED"], "n": 4}}
+{"TWEET": {"guesses": ["OLATE", "SEFER", "TWEET"], "n": 3}}
+{"TWICE": {"guesses": ["OLATE", "CHIRP", "TWICE"], "n": 3}}
+{"TWINE": {"guesses": ["OLATE", "CHIRP", "TWINE"], "n": 3}}
+{"TWIRL": {"guesses": ["OLATE", "GUILT", "TWIRL"], "n": 3}}
+{"TWIST": {"guesses": ["OLATE", "SHIRT", "TWIST"], "n": 3}}
+{"TWIXT": {"guesses": ["OLATE", "SHIRT", "TWIXT"], "n": 3}}
+{"TYING": {"guesses": ["OLATE", "SHIRT", "TYING"], "n": 3}}
+{"UDDER": {"guesses": ["OLATE", "CIDER", "UDDER"], "n": 3}}
+{"ULCER": {"guesses": ["OLATE", "FUSED", "ULCER"], "n": 3}}
+{"ULTRA": {"guesses": ["OLATE", "ULTRA"], "n": 2}}
+{"UMBRA": {"guesses": ["OLATE", "RYNDS", "CRUMB", "UMBRA"], "n": 4}}
+{"UNCLE": {"guesses": ["OLATE", "GILDS", "UNCLE"], "n": 3}}
+{"UNCUT": {"guesses": ["OLATE", "SHIRT", "UNCUT"], "n": 3}}
+{"UNDER": {"guesses": ["OLATE", "CIDER", "UDDER", "UNDER"], "n": 4}}
+{"UNDID": {"guesses": ["OLATE", "PIRNS", "UNIFY", "UNDID"], "n": 4}}
+{"UNDUE": {"guesses": ["OLATE", "SIRUP", "FUGUE", "UNDUE"], "n": 4}}
+{"UNFED": {"guesses": ["OLATE", "CIDER", "BUFOS", "UNFED"], "n": 4}}
+{"UNFIT": {"guesses": ["OLATE", "SHIRT", "UNFIT"], "n": 3}}
+{"UNIFY": {"guesses": ["OLATE", "PIRNS", "UNIFY"], "n": 3}}
+{"UNION": {"guesses": ["OLATE", "CRONY", "BINGO", "UNION"], "n": 4}}
+{"UNITE": {"guesses": ["OLATE", "BUMPH", "UNITE"], "n": 3}}
+{"UNITY": {"guesses": ["OLATE", "HINDS", "UNITY"], "n": 3}}
+{"UNLIT": {"guesses": ["OLATE", "GUILT", "UNLIT"], "n": 3}}
+{"UNMET": {"guesses": ["OLATE", "SEFER", "DUVET", "UNMET"], "n": 4}}
+{"UNSET": {"guesses": ["OLATE", "SEFER", "UNSET"], "n": 3}}
+{"UNTIE": {"guesses": ["OLATE", "CHIRP", "UNTIE"], "n": 3}}
+{"UNTIL": {"guesses": ["OLATE", "GUILT", "UNTIL"], "n": 3}}
+{"UNWED": {"guesses": ["OLATE", "CIDER", "BUFOS", "UNWED"], "n": 4}}
+{"UNZIP": {"guesses": ["OLATE", "PIRNS", "UNZIP"], "n": 3}}
+{"UPPER": {"guesses": ["OLATE", "CIDER", "SEFER", "HYPER", "UPPER"], "n": 5}}
+{"UPSET": {"guesses": ["OLATE", "SEFER", "UNSET", "UPSET"], "n": 4}}
+{"URBAN": {"guesses": ["OLATE", "RYNDS", "URBAN"], "n": 3}}
+{"URINE": {"guesses": ["OLATE", "SIRUP", "URINE"], "n": 3}}
+{"USAGE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "USAGE"], "n": 4}}
+{"USHER": {"guesses": ["OLATE", "CIDER", "SEFER", "USHER"], "n": 4}}
+{"USING": {"guesses": ["OLATE", "PIRNS", "USING"], "n": 3}}
+{"USUAL": {"guesses": ["OLATE", "NAILS", "USUAL"], "n": 3}}
+{"USURP": {"guesses": ["OLATE", "PIRNS", "USURP"], "n": 3}}
+{"UTILE": {"guesses": ["OLATE", "TITLE", "UTILE"], "n": 3}}
+{"UTTER": {"guesses": ["OLATE", "SEFER", "BRING", "UTTER"], "n": 4}}
+{"VAGUE": {"guesses": ["OLATE", "MURGI", "VAGUE"], "n": 3}}
+{"VALET": {"guesses": ["OLATE", "PALMS", "VALET"], "n": 3}}
+{"VALID": {"guesses": ["OLATE", "NAILS", "CAVIL", "VALID"], "n": 4}}
+{"VALOR": {"guesses": ["OLATE", "SCRAM", "VALOR"], "n": 3}}
+{"VALUE": {"guesses": ["OLATE", "BANGS", "MULCH", "VALUE"], "n": 4}}
+{"VALVE": {"guesses": ["OLATE", "BANGS", "MULCH", "VALVE"], "n": 4}}
+{"VAPID": {"guesses": ["OLATE", "RYNDS", "APHID", "VAPID"], "n": 4}}
+{"VAPOR": {"guesses": ["OLATE", "MARON", "SAVOR", "VAPOR"], "n": 4}}
+{"VAULT": {"guesses": ["OLATE", "FAULT", "VAULT"], "n": 3}}
+{"VAUNT": {"guesses": ["OLATE", "TACIT", "DIGHT", "JAUNT", "VAUNT"], "n": 5}}
+{"VEGAN": {"guesses": ["OLATE", "APGAR", "BEGAN", "VEGAN"], "n": 4}}
+{"VENOM": {"guesses": ["OLATE", "RYNDS", "VENOM"], "n": 3}}
+{"VENUE": {"guesses": ["OLATE", "SIRUP", "FUGUE", "VENUE"], "n": 4}}
+{"VERGE": {"guesses": ["OLATE", "SIRUP", "VERVE", "VERGE"], "n": 4}}
+{"VERSE": {"guesses": ["OLATE", "SIRUP", "VERSE"], "n": 3}}
+{"VERSO": {"guesses": ["OLATE", "RYNDS", "SOBER", "VERSO"], "n": 4}}
+{"VERVE": {"guesses": ["OLATE", "SIRUP", "VERVE"], "n": 3}}
+{"VICAR": {"guesses": ["OLATE", "RYNDS", "CRUMB", "VICAR"], "n": 4}}
+{"VIDEO": {"guesses": ["OLATE", "RYNDS", "MARON", "VIDEO"], "n": 4}}
+{"VIGIL": {"guesses": ["OLATE", "SILLY", "VIGIL"], "n": 3}}
+{"VIGOR": {"guesses": ["OLATE", "CRONY", "FURRS", "VIGOR"], "n": 4}}
+{"VILLA": {"guesses": ["OLATE", "NAILS", "VILLA"], "n": 3}}
+{"VINYL": {"guesses": ["OLATE", "SILLY", "VINYL"], "n": 3}}
+{"VIOLA": {"guesses": ["OLATE", "SCRAM", "VIOLA"], "n": 3}}
+{"VIPER": {"guesses": ["OLATE", "CIDER", "PAINS", "RALPH", "VIPER"], "n": 5}}
+{"VIRAL": {"guesses": ["OLATE", "NAILS", "RIVAL", "VIRAL"], "n": 4}}
+{"VIRUS": {"guesses": ["OLATE", "PIRNS", "VIRUS"], "n": 3}}
+{"VISIT": {"guesses": ["OLATE", "SHIRT", "MIDST", "VISIT"], "n": 4}}
+{"VISOR": {"guesses": ["OLATE", "CRONY", "FURRS", "VISOR"], "n": 4}}
+{"VISTA": {"guesses": ["OLATE", "PIRNS", "VISTA"], "n": 3}}
+{"VITAL": {"guesses": ["OLATE", "FAULT", "VITAL"], "n": 3}}
+{"VIVID": {"guesses": ["OLATE", "PIRNS", "VIFDA", "VIVID"], "n": 4}}
+{"VIXEN": {"guesses": ["OLATE", "CIDER", "PAGAN", "VIXEN"], "n": 4}}
+{"VOCAL": {"guesses": ["OLATE", "SCRAM", "FALLS", "VOCAL"], "n": 4}}
+{"VODKA": {"guesses": ["OLATE", "MARON", "VODKA"], "n": 3}}
+{"VOGUE": {"guesses": ["OLATE", "CORPS", "VOGUE"], "n": 3}}
+{"VOICE": {"guesses": ["OLATE", "CORPS", "VOICE"], "n": 3}}
+{"VOILA": {"guesses": ["OLATE", "SCRAM", "VIOLA", "VOILA"], "n": 4}}
+{"VOMIT": {"guesses": ["OLATE", "SHIRT", "BIGOT", "VOMIT"], "n": 4}}
+{"VOTER": {"guesses": ["OLATE", "TOTEM", "VOTER"], "n": 3}}
+{"VOUCH": {"guesses": ["OLATE", "CRONY", "VOUCH"], "n": 3}}
+{"VOWEL": {"guesses": ["OLATE", "LOWND", "VOWEL"], "n": 3}}
+{"VYING": {"guesses": ["OLATE", "PIRNS", "DYING", "VYING"], "n": 4}}
+{"WACKY": {"guesses": ["OLATE", "RYNDS", "BEKAH", "WACKY"], "n": 4}}
+{"WAFER": {"guesses": ["OLATE", "APGAR", "ROCKS", "WAVER", "WAFER"], "n": 5}}
+{"WAGER": {"guesses": ["OLATE", "APGAR", "WAGER"], "n": 3}}
+{"WAGON": {"guesses": ["OLATE", "MARON", "BACON", "WAGON"], "n": 4}}
+{"WAIST": {"guesses": ["OLATE", "TACIT", "PAINS", "WAIST"], "n": 4}}
+{"WAIVE": {"guesses": ["OLATE", "MURGI", "NAILS", "WAIVE"], "n": 4}}
+{"WALTZ": {"guesses": ["OLATE", "WALTZ"], "n": 2}}
+{"WARTY": {"guesses": ["OLATE", "PIRNS", "WARTY"], "n": 3}}
+{"WASTE": {"guesses": ["OLATE", "BUCHU", "TEPID", "WASTE"], "n": 4}}
+{"WATCH": {"guesses": ["OLATE", "TACIT", "CAMPS", "BAWDS", "WATCH"], "n": 5}}
+{"WATER": {"guesses": ["OLATE", "TWEET", "WATER"], "n": 3}}
+{"WAVER": {"guesses": ["OLATE", "APGAR", "ROCKS", "WAVER"], "n": 4}}
+{"WAXEN": {"guesses": ["OLATE", "APGAR", "BANDH", "WAXEN"], "n": 4}}
+{"WEARY": {"guesses": ["OLATE", "DERBY", "WEARY"], "n": 3}}
+{"WEAVE": {"guesses": ["OLATE", "CRIPS", "ADUKI", "HEAVE", "WEAVE"], "n": 5}}
+{"WEDGE": {"guesses": ["OLATE", "SIRUP", "ACHED", "WEDGE"], "n": 4}}
+{"WEEDY": {"guesses": ["OLATE", "CIDER", "BANGS", "WEEDY"], "n": 4}}
+{"WEIGH": {"guesses": ["OLATE", "CIDER", "EKING", "WEIGH"], "n": 4}}
+{"WEIRD": {"guesses": ["OLATE", "CIDER", "WEIRD"], "n": 3}}
+{"WELCH": {"guesses": ["OLATE", "REBEL", "WELCH"], "n": 3}}
+{"WELSH": {"guesses": ["OLATE", "REBEL", "WELCH", "WELSH"], "n": 4}}
+{"WENCH": {"guesses": ["OLATE", "CIDER", "BEECH", "WENCH"], "n": 4}}
+{"WHACK": {"guesses": ["OLATE", "CHURN", "SHACK", "WHACK"], "n": 4}}
+{"WHALE": {"guesses": ["OLATE", "SCALE", "WHALE"], "n": 3}}
+{"WHARF": {"guesses": ["OLATE", "CHURN", "AKSED", "WHARF"], "n": 4}}
+{"WHEAT": {"guesses": ["OLATE", "TWEET", "WHEAT"], "n": 3}}
+{"WHEEL": {"guesses": ["OLATE", "REBEL", "WACKY", "WHEEL"], "n": 4}}
+{"WHELP": {"guesses": ["OLATE", "REBEL", "BAWDY", "WHELP"], "n": 4}}
+{"WHERE": {"guesses": ["OLATE", "SIRUP", "RHYME", "WHERE"], "n": 4}}
+{"WHICH": {"guesses": ["OLATE", "PIRNS", "CHICK", "WHICH"], "n": 4}}
+{"WHIFF": {"guesses": ["OLATE", "PIRNS", "CHICK", "WHIFF"], "n": 4}}
+{"WHILE": {"guesses": ["OLATE", "GILDS", "EXILE", "WHILE"], "n": 4}}
+{"WHINE": {"guesses": ["OLATE", "SIRUP", "CHIDE", "WHINE"], "n": 4}}
+{"WHINY": {"guesses": ["OLATE", "PIRNS", "DYING", "WHINY"], "n": 4}}
+{"WHIRL": {"guesses": ["OLATE", "SILLY", "LURID", "WHIRL"], "n": 4}}
+{"WHISK": {"guesses": ["OLATE", "PIRNS", "SWISH", "WHISK"], "n": 4}}
+{"WHITE": {"guesses": ["OLATE", "BUMPH", "WHITE"], "n": 3}}
+{"WHOLE": {"guesses": ["OLATE", "LOUSE", "WHOLE"], "n": 3}}
+{"WHOOP": {"guesses": ["OLATE", "CRONY", "SPOOF", "WHOOP"], "n": 4}}
+{"WHOSE": {"guesses": ["OLATE", "CORPS", "SHONE", "WHOSE"], "n": 4}}
+{"WIDEN": {"guesses": ["OLATE", "CIDER", "WIDEN"], "n": 3}}
+{"WIDER": {"guesses": ["OLATE", "CIDER", "RALPH", "WIDER"], "n": 4}}
+{"WIDOW": {"guesses": ["OLATE", "CRONY", "JUMBO", "WIDOW"], "n": 4}}
+{"WIDTH": {"guesses": ["OLATE", "HINDS", "WIDTH"], "n": 3}}
+{"WIELD": {"guesses": ["OLATE", "REBEL", "BAWDY", "WIELD"], "n": 4}}
+{"WIGHT": {"guesses": ["OLATE", "SHIRT", "FLOWN", "WIGHT"], "n": 4}}
+{"WILLY": {"guesses": ["OLATE", "SILLY", "BANDH", "WILLY"], "n": 4}}
+{"WIMPY": {"guesses": ["OLATE", "PIRNS", "HIPPY", "WIMPY"], "n": 4}}
+{"WINCE": {"guesses": ["OLATE", "SIRUP", "CHEMO", "WINCE"], "n": 4}}
+{"WINCH": {"guesses": ["OLATE", "PIRNS", "CADDY", "FINCH", "WINCH"], "n": 5}}
+{"WINDY": {"guesses": ["OLATE", "PIRNS", "CADDY", "WINDY"], "n": 4}}
+{"WISER": {"guesses": ["OLATE", "CIDER", "PAINS", "HAWMS", "WISER"], "n": 5}}
+{"WISPY": {"guesses": ["OLATE", "PIRNS", "WISPY"], "n": 3}}
+{"WITCH": {"guesses": ["OLATE", "SHIRT", "DEPTH", "BAWDS", "WITCH"], "n": 5}}
+{"WITTY": {"guesses": ["OLATE", "HINDS", "BATIK", "WITTY"], "n": 4}}
+{"WOKEN": {"guesses": ["OLATE", "RYNDS", "COVEN", "WOMEN", "WOKEN"], "n": 5}}
+{"WOMAN": {"guesses": ["OLATE", "MARON", "WOMAN"], "n": 3}}
+{"WOMEN": {"guesses": ["OLATE", "RYNDS", "COVEN", "WOMEN"], "n": 4}}
+{"WOODY": {"guesses": ["OLATE", "CRONY", "BAWDS", "WOODY"], "n": 4}}
+{"WOOER": {"guesses": ["OLATE", "RYNDS", "WRECK", "WOOER"], "n": 4}}
+{"WOOLY": {"guesses": ["OLATE", "GILLY", "CANAL", "WOOLY"], "n": 4}}
+{"WOOZY": {"guesses": ["OLATE", "CRONY", "BAWDS", "WOOZY"], "n": 4}}
+{"WORDY": {"guesses": ["OLATE", "CRONY", "DOWRY", "WORDY"], "n": 4}}
+{"WORLD": {"guesses": ["OLATE", "GILLY", "WOULD", "WORLD"], "n": 4}}
+{"WORRY": {"guesses": ["OLATE", "CRONY", "DOWRY", "WORRY"], "n": 4}}
+{"WORSE": {"guesses": ["OLATE", "CORPS", "HORSE", "WORSE"], "n": 4}}
+{"WORST": {"guesses": ["OLATE", "SHIRT", "ROOST", "WORST"], "n": 4}}
+{"WORTH": {"guesses": ["OLATE", "SHORN", "FAITH", "WORTH"], "n": 4}}
+{"WOULD": {"guesses": ["OLATE", "GILLY", "WOULD"], "n": 3}}
+{"WOUND": {"guesses": ["OLATE", "CRONY", "BUMPH", "BAWDS", "WOUND"], "n": 5}}
+{"WOVEN": {"guesses": ["OLATE", "RYNDS", "COVEN", "WOVEN"], "n": 4}}
+{"WRACK": {"guesses": ["OLATE", "CHURN", "WRACK"], "n": 3}}
+{"WRATH": {"guesses": ["OLATE", "WRATH"], "n": 2}}
+{"WREAK": {"guesses": ["OLATE", "APGAR", "BADAM", "CAHOW", "WREAK"], "n": 5}}
+{"WRECK": {"guesses": ["OLATE", "CIDER", "MERCY", "WRECK"], "n": 4}}
+{"WREST": {"guesses": ["OLATE", "SEFER", "CREST", "WREST"], "n": 4}}
+{"WRING": {"guesses": ["OLATE", "PIRNS", "BODGY", "WRING"], "n": 4}}
+{"WRIST": {"guesses": ["OLATE", "SHIRT", "WRIST"], "n": 3}}
+{"WRITE": {"guesses": ["OLATE", "BUMPH", "WRITE"], "n": 3}}
+{"WRONG": {"guesses": ["OLATE", "CRONY", "WRONG"], "n": 3}}
+{"WROTE": {"guesses": ["OLATE", "ROUTE", "WROTE"], "n": 3}}
+{"WRUNG": {"guesses": ["OLATE", "PIRNS", "DRUNK", "WRUNG"], "n": 4}}
+{"WRYLY": {"guesses": ["OLATE", "SILLY", "BAWDS", "WRYLY"], "n": 4}}
+{"YACHT": {"guesses": ["OLATE", "TACIT", "YACHT"], "n": 3}}
+{"YEARN": {"guesses": ["OLATE", "DERBY", "YEARN"], "n": 3}}
+{"YEAST": {"guesses": ["OLATE", "MERCY", "YEAST"], "n": 3}}
+{"YIELD": {"guesses": ["OLATE", "REBEL", "BAWDY", "YIELD"], "n": 4}}
+{"YOUNG": {"guesses": ["OLATE", "CRONY", "YOUNG"], "n": 3}}
+{"YOUTH": {"guesses": ["OLATE", "SHORN", "YOUTH"], "n": 3}}
+{"ZEBRA": {"guesses": ["OLATE", "APGAR", "RAVEN", "ZEBRA"], "n": 4}}
+{"ZESTY": {"guesses": ["OLATE", "TENTH", "ZESTY"], "n": 3}}
+{"ZONAL": {"guesses": ["OLATE", "SCRAM", "MARON", "ZONAL"], "n": 4}}
